@@ -1,0 +1,307 @@
+
+AGRICULTURAL OTC FORWARD CONTRACT
+Contract ID: OTC-IN-14DAD9E8
+Jurisdiction: India
+Execution Venue: OTC
+Effective Date: 2026-03-24
+Maturity Date: 2026-07-29
+Commodity: Rice
+Buyer: GreenRoute Agro Procurement Pvt Ltd
+Seller: Krishna Agro Producers Ltd
+
+1. Risk Allocation  
+  1.1 Physical Forward Character  
+  The Parties confirm that OTC-IN-14DAD9E8 is a bilateral, non-cleared, physically deliverable forward contract for rice, entered into for commercial supply/hedging purposes, under which Seller is obligated to deliver and Buyer is obligated to take and pay for the Commodity on the terms of this Contract; neither Party has any unilateral right to elect cash settlement, to avoid delivery, or to convert performance into a financial-only obligation.
+
+  1.2 Title and Risk of Loss  
+  Risk of loss of, and damage to, the Commodity shall pass from Seller to Buyer at the delivery point and in the manner specified in Clause 12 (Delivery). Title to the Commodity shall pass upon completion of delivery and issuance/endorsement of customary delivery documentation at the WDRA-accredited warehouse identified in Clause 12 (Delivery), unless Clause 12 provides otherwise. Pending such transfer, Seller bears all risks of loss and deterioration not attributable to Buyer’s breach; after such transfer, Buyer bears such risks.
+
+  1.3 Quantity and Quality Risk  
+  The Commodity shall conform to the specifications set out in Clause 6 (Commodity) and shall be subject to inspection/testing as set out in Clause 15 (Inspection). Any risk of non-conformity (including shortage within any permitted tolerance, contamination, infestation, moisture variation, foreign matter, or other quality defects) shall be allocated in accordance with Clauses 6 and 15, and the remedies (including rejection, replacement, price adjustment and/or damages) shall be as provided in Clause 15 (Inspection) and Clause 11 (Default and Remedies), as applicable.
+
+  1.4 Pricing and Basis Risk  
+  Each Party acknowledges that changes in market price, basis, freight, storage, taxes, duties, and other cost components between the Effective Date (24/03/2026) and the Maturity Date (29/07/2026) may affect the economic outcome of this Contract. Such market and basis risks are borne by each Party for its own account and do not excuse performance. The price formation and payment mechanics are as stated in Clause 5 (Pricing and Payment).
+
+  1.5 Credit and Performance Risk  
+  Each Party bears the risk of the other Party’s creditworthiness and timely performance. Failure by a Party to perform any material obligation (including delivery, acceptance, or payment) shall constitute a default to be addressed exclusively under Clause 11 (Default and Remedies) and Clause 8 (Termination), without prejudice to any mitigation duty.
+
+  1.6 No Daily Margining; Bilateral Credit Support Only  
+  The Parties agree that this Contract does not contemplate daily mark-to-market, daily variation margin, or any clearing-style margining mechanics. Any credit support, if agreed, shall be bilateral, documented, and applied solely as set out in Clause 3 (Margin), and shall not affect the Parties’ unconditional obligation to make or take physical delivery under Clause 12 (Delivery).
+
+  1.7 Regulatory and Reclassification Risk  
+  Each Party shall be responsible for its own compliance with applicable Indian laws, regulations, and directions relating to OTC commodity forwards. The Parties intend that the Contract remain a physically deliverable forward and shall not amend, operate, or perform it in a manner that introduces unilateral optionality, cash settlement by election, or clearing/market infrastructure features. Any required compliance actions and notifications shall be handled in accordance with Clause 9 (Regulatory Compliance).
+
+2. Parties
+
+  2.1 Contracting Parties  
+  This Agricultural OTC Forward Contract (Contract ID: OTC-IN-14DAD9E8) is entered into on 24/03/2026 (Effective Date) between: (a) GreenRoute Agro Procurement Pvt Ltd, an entity organised and existing under the laws of India, as buyer (the “Buyer”); and (b) Krishna Agro Producers Ltd, an entity organised and existing under the laws of India, as seller (the “Seller”). Buyer and Seller are each a “Party” and together the “Parties”. This is a bilateral, non-cleared OTC transaction providing for physical delivery of the Commodity in accordance with Clause 12 (Delivery) and physical settlement in accordance with Clause 14 (Settlement), with no unilateral optionality and no exchange or clearing house involvement.
+
+  2.2 Roles and Capacity  
+  The Buyer enters into this Contract as principal for the purpose of taking delivery of the Commodity for its commercial requirements, and the Seller enters into this Contract as principal for the purpose of making delivery of the Commodity from its commercial operations. Each Party represents that it has full power and authority to enter into and perform this Contract and that the execution and performance of this Contract have been duly authorised by all necessary corporate actions.
+
+  2.3 Delivery Location Identifier (India)  
+  For purposes of identifying the delivery location in India, the Parties designate the WDRA-accredited warehouse identified out in Clause 12 (Delivery).
+
+3. Margin
+
+  3.1 Margin Type  
+  The Parties agree that the collateral arrangements under this Contract are bilateral and are intended solely to secure performance of the physical delivery and payment obligations contemplated by this Contract (including the physical settlement described in Clause 14 (Settlement) and the delivery obligations described in Clause 12 (Delivery)). The Parties shall post (i) initial margin and (ii) non-daily variation margin, each as specified below, and neither Party shall have any unilateral right to waive, defer or elect not to comply with such obligations.
+
+  3.2 Margin Calculation  
+  (a) Initial Margin. On the Effective Date (24/03/2026), each Party shall deliver to the other Party initial margin in the amount of INR 12,50,000 (Indian Rupees Twelve lakh fifty thousand) (the “Initial Margin”).  
+  (b) Variation Margin. Variation margin shall be calculated on a weekly basis (each, a “Margin Calculation Date”, being each Monday, or if not a Business Day, the next Business Day) as the absolute value of the difference between (i) the Contract Price determined under Clause 5 (Pricing and Payment) and (ii) the then-current market price for the relevant Rice at the Delivery Location, in each case multiplied by the undelivered Contract quantity (as specified in Clause 6 (Commodity)), less any Initial Margin held by the receiving Party. The Parties agree that no daily mark-to-market or daily margining shall apply.
+
+  3.3 Collateral Type  
+  (a) Eligible Collateral. Collateral may be posted only as (i) cash in INR by electronic funds transfer to the account notified in writing by the receiving Party, or (ii) an unconditional and irrevocable bank guarantee denominated in INR, issued by a scheduled commercial bank in India with a minimum long-term credit rating of AA- (or equivalent) from CRISIL, ICRA or CARE, in a form reasonably acceptable to both Parties.  
+  (b) Haircuts. Cash shall be valued at par. A bank guarantee shall be valued at 95% of its face amount.
+
+  3.4 Margin Frequency  
+  Margin calls (if any) shall be made only on a Margin Calculation Date. A margin call notice shall specify the calculation and the amount required to be delivered (the “Margin Amount”). The Margin Amount shall be delivered by the close of business in Mumbai on the second Business Day following receipt of the margin call notice. No Party may demand or require margin more frequently than weekly under this Clause 3.
+
+  3.5 Return and Application of Collateral  
+  (a) Return. Subject to Clause 3.5(b), collateral held shall be returned to the posting Party within two Business Days after (i) completion of physical delivery and acceptance in accordance with Clause 12 (Delivery) and Clause 15 (Inspection), and (ii) full payment in accordance with Clause 5 (Pricing and Payment).  
+  (b) Application on Default. Upon the occurrence and continuance of an Event of Default under Clause 11 (Default and Remedies), the non-defaulting Party may apply collateral held solely to satisfy amounts properly due and payable under this Contract and/or the reasonable cost of cover for replacement physical supply or disposal, as applicable, and shall return any surplus promptly.
+
+  3.6 No Clearing; No Set-off to Avoid Delivery  
+  The Parties confirm that collateral posted under this Clause 3 is not intended to, and shall not, create any clearing, central counterparty, or exchange-traded arrangement, nor shall it be used to convert the Parties’ obligations into a cash-settled or optional contract. Collateral is security for performance and does not affect the Parties’ obligation to make and take physical delivery in accordance with Clause 12 (Delivery).
+
+4. Governing Law  
+  4.1 Applicable Law  
+    This Contract (OTC-IN-14DAD9E8) and any non-contractual obligations arising out of or in connection with it shall be governed by, and construed in accordance with, the laws of India.  
+
+  4.2 Courts  
+    Subject to Clause 7 (Dispute Resolution), the courts at Mumbai, Maharashtra shall have exclusive jurisdiction to grant interim, conservatory or injunctive relief and to entertain any application or proceeding arising out of or in connection with this Contract, to the extent such relief or proceeding is not required to be pursued by the dispute mechanism set out in Clause 7.  
+
+  4.3 Forward Character; Physical Delivery  
+    The Parties confirm that this is an over-the-counter forward for physical delivery of the Commodity (as specified in Clause 6 (Commodity)) and not an exchange-traded or cleared instrument; each Party’s obligations are bilateral and enforceable, and performance is to be effected by physical delivery in accordance with Clause 12 (Delivery) and physical settlement in accordance with Clause 14 (Settlement), with no unilateral right for either Party to elect cash settlement, substitute performance, or otherwise avoid delivery other than as expressly provided under Clause 8 (Termination) and Clause 11 (Default and Remedies).
+
+5. Pricing and Payment  
+  5.1 Price  
+  The Contract Price is a fixed price of INR 44,250 (Rupees forty-four thousand two hundred and fifty only) per MT of Rice meeting the specifications set out in Clause 6 (Commodity). The Contract Price is firm and is not subject to mark-to-market adjustment, daily settlement, or any variation margining.
+
+  5.2 Invoicing  
+  Seller shall issue a tax invoice for the Delivered Quantity (as determined under Clause 12 (Delivery)) promptly following completion of physical delivery into the WDRA-accredited warehouse and issuance of the delivery/warehouse receipt(s) for such Delivered Quantity. The invoice shall reference Contract ID OTC-IN-14DAD9E8 and state (i) unit price, (ii) Delivered Quantity, (iii) total contract amount payable, and (iv) applicable taxes, if any, as per law.
+
+  5.3 Payment Terms  
+  Buyer shall pay the invoiced amount in INR by NEFT/RTGS to the bank account nominated in writing by Seller, within seven (7) Business Days after the Payment Trigger. The “Payment Trigger” is the later of (a) Buyer’s receipt of Seller’s valid tax invoice and (b) Buyer’s receipt of the delivery/warehouse receipt(s) evidencing physical delivery in accordance with Clause 12 (Delivery), including the identified Warehouse ID specified there. Payment is bilateral and unconditional once the Payment Trigger has occurred, subject only to any rejection/adjustment rights expressly provided under Clause 15 (Inspection).
+
+  5.4 Taxes and Withholding  
+  Each Party shall be responsible for its own taxes arising from this Contract, and Buyer shall pay any GST and other indirect taxes properly chargeable on the supply against a valid tax invoice, in accordance with applicable Indian law. If Buyer is required by law to withhold any amount from a payment, Buyer shall (i) promptly notify Seller, (ii) pay the withheld amount to the relevant authority within the prescribed time, and (iii) provide Seller evidence of such withholding and deposit; the Parties shall cooperate in good faith to minimise withholding to the extent lawfully available.
+
+  5.5 Late Payment  
+  Any amount not paid when due shall accrue interest from (and including) the due date to (but excluding) the date of actual payment at 12.00% per annum, calculated on a daily basis on the overdue amount. Such interest is without prejudice to any rights and remedies under Clause 11 (Default and Remedies).
+
+  5.6 No Set-off  
+  Except as expressly permitted under Clause 11 (Default and Remedies) following an Event of Default, all payments under this Clause 5 shall be made in full, without set-off, counterclaim, or deduction (other than any deduction or withholding required by law).
+
+6. Commodity
+
+  6.1 Description  
+  The commodity under this Agricultural OTC Forward Contract (OTC-IN-14DAD9E8) is rice, being non-parboiled, white, long-grain, intended for human consumption and fit for sale in India, crop year 2025–2026, in sound merchantable condition, free from live infestation and abnormal odour.
+
+  6.2 Quantity and Unit  
+  The contract quantity is 500 MT (five hundred metric tonnes) of rice, with quantity tolerance of underfill up to 2.0% and overfill up to 2.0%, such tolerance to be applied to the foregoing quantity and not to any sub-lot; any permitted underfill or overfill shall be priced at the Contract Price pursuant to Clause 5 (Pricing and Payment).
+
+  6.3 Grade and Quality  
+  The rice shall be Indian origin, “Raw White Rice 5% Broken” (grade), and shall conform to the following quality parameters at the point of delivery (as further supported by the inspection regime under Clause 15 (Inspection)): moisture max 14.0% (w/w); foreign matter max 0.5% (w/w); damaged and discoloured grains max 2.0% (w/w); broken grains max 5.0% (w/w); weevilled grains max 1.0% (count/weight basis); admixture of other varieties max 5.0% (w/w); and shall be free from prohibited contaminants and otherwise compliant with applicable Food Safety and Standards Authority of India requirements for rice intended for human consumption.
+
+7. Dispute Resolution  
+  7.1 Good Faith Escalation  
+  Any dispute, controversy or claim arising out of or in connection with this Contract (including any question regarding its existence, validity, interpretation, performance, breach or termination) (a “Dispute”) shall first be referred for good faith resolution by the Parties’ authorised representatives. A Party shall give written notice of the Dispute with reasonable particulars. Within 5 (five) Business Days of such notice, each Party shall nominate one authorised representative, and the representatives shall meet (in person or by video conference) within a further 10 (ten) Business Days to attempt settlement.  
+
+  7.2 Arbitration  
+  If the Dispute is not resolved under Clause 7.1 within 20 (twenty) Business Days after the Dispute notice, the Dispute shall be finally resolved by arbitration seated at Mumbai, India, administered by the Mumbai Centre for International Arbitration (MCIA) in accordance with the MCIA Rules in force on the date of commencement of arbitration. The tribunal shall consist of 3 (three) arbitrators; each Party shall appoint one arbitrator within 10 (ten) Business Days of receipt of a request for arbitration, and the two appointed arbitrators shall appoint the presiding arbitrator within 15 (fifteen) Business Days thereafter. The language of the arbitration shall be English. The award shall be final and binding, and judgment on the award may be entered in any court of competent jurisdiction.  
+
+  7.3 Interim Relief and Specific Performance  
+  Nothing in this Clause 7 limits either Party’s right to seek interim, conservatory or injunctive relief (including orders for preservation, custody or inspection of goods) from any competent court at Mumbai, India, before constitution of the tribunal or thereafter. The Parties acknowledge that this Contract contemplates physical settlement and delivery (see Clause 14 (Settlement) and Clause 12 (Delivery)), and agree that specific performance and injunctive relief are appropriate remedies where damages are not an adequate remedy, including to compel performance of delivery and acceptance obligations at the designated delivery location (including the Warehouse ID specified in Clause 12 (Delivery)).  
+
+  7.4 Continuity of Performance  
+  Pending final resolution of any Dispute, the Parties shall continue to perform their respective undisputed obligations, including performance steps necessary to effect physical delivery and receipt in accordance with Clause 12 (Delivery) and Clause 14 (Settlement), without prejudice to their rights and remedies.  
+
+  7.5 Costs  
+  The tribunal shall have power to allocate the costs of the arbitration (including legal and expert fees) between the Parties, having regard to the conduct of the Parties and the outcome of the arbitration.
+
+8. Termination
+
+  8.1 Termination Events  
+  This Contract (OTC-IN-14DAD9E8) may be terminated prior to the Maturity Date (29/07/2026) only upon the occurrence and continuation of any of the following events (each, a “Termination Event”): (a) a material breach by a Party of its obligations under this Contract which, if capable of remedy, is not remedied within five (5) Business Days after written notice from the other Party specifying the breach; (b) failure by the Buyer to pay any undisputed amount when due under Clause 5 (Pricing and Payment), which failure continues for three (3) Business Days after written notice; (c) failure by the Seller to tender conforming Goods for physical delivery within the applicable delivery window under Clause 12 (Delivery), other than due to an event excused under Clause 13 (Force Majeure), which failure continues for three (3) Business Days after written notice; (d) any representation or statement made by a Party in connection with this Contract proving to have been materially untrue or misleading when made and, if capable of cure, not cured within five (5) Business Days after written notice; (e) the insolvency of a Party, including admission of inability to pay debts as they fall due, appointment of a receiver/administrator/liquidator, commencement of winding-up proceedings (other than a solvent reorganisation), or any analogous event under Applicable Law; or (f) it becomes unlawful for a Party to perform a material obligation under this Contract and such illegality is not avoided within ten (10) Business Days after notice (including by obtaining a consent, licence, or exemption), provided that illegality shall not be asserted to create cash-settlement or any non-delivery outcome.
+
+  8.2 Notice and Designation  
+  Upon a Termination Event, the Non-Defaulting Party may, by written notice to the Defaulting Party, designate an early termination date (the “Early Termination Date”) not earlier than the date of such notice and not later than ten (10) Business Days after such notice. Termination under this Clause 8 is effective only on the Early Termination Date so designated. No termination shall be effective by conduct, market practice, or any unilateral “walk-away” arrangement.
+
+  8.3 Effect of Termination and Physical Delivery Preservation  
+  Termination under this Clause 8 shall not convert this Contract into a cash-settled transaction and shall not introduce any option-style right for either Party. To the extent the Early Termination Date occurs after the Seller has already appropriated and identified the contract quantity of rice to this Contract and issued loading/delivery readiness documentation under Clause 12 (Delivery), the Parties shall, acting reasonably and in good faith, complete physical delivery and acceptance of such identified Goods as soon as practicable, and any termination consequences shall be limited to amounts arising from delay, shortfall, or other non-performance not cured, as determined under Clause 11 (Default and Remedies).
+
+  8.4 Close-Out Amount  
+  If an Early Termination Date is designated, the Parties shall determine, acting reasonably and in a commercially prudent manner, a single net amount (the “Close-Out Amount”) payable by one Party to the other, intended to place the Non-Defaulting Party in the position it would have been in had the Contract been performed through physical delivery on the scheduled delivery date(s) under Clause 12 (Delivery). The Close-Out Amount shall be calculated by reference to: (a) the contract price mechanics under Clause 5 (Pricing and Payment); (b) demonstrable replacement purchase/sale costs for an equivalent quantity of rice for delivery at the same delivery location and within the same delivery window contemplated by Clause 12 (Delivery), evidenced by bona fide third-party quotations or executed replacement transactions; and (c) documented, reasonable, and directly attributable costs of storage, handling, transport differentials, and inspection already incurred. For avoidance of doubt, no mark-to-market, daily variation margin, or exchange-style settlement methodology shall apply.
+
+  8.5 Payment Timing; Set-Off  
+  The Party owing the Close-Out Amount shall pay it in INR within seven (7) Business Days after receipt of a written statement setting out reasonable details of the calculation and supporting evidence. Any undisputed amount may be set off against undisputed amounts payable under Clause 5 (Pricing and Payment), provided that set-off shall not be used to withhold payment for conforming Goods already delivered and accepted under Clause 12 (Delivery) and Clause 15 (Inspection), as applicable.
+
+  8.6 Survival  
+  Termination shall be without prejudice to rights accrued prior to the Early Termination Date, including rights to damages and interest under Clause 11 (Default and Remedies) and any dispute resolution rights under Clause 7 (Dispute Resolution). Clauses intended by their nature to survive (including confidentiality and governing law under Clause 4 (Governing Law)) shall survive termination.
+
+9. Regulatory Compliance  
+  9.1 Forward Character  
+  The Parties confirm that this Contract (OTC-IN-14DAD9E8) is entered into as a bona fide commercial forward for the purchase and sale of Rice for physical delivery, and not for speculative trading or financial settlement. Settlement shall be by physical delivery only, as further set out in Clause 14 (Settlement) and Clause 12 (Delivery), and neither Party shall have any right to elect cash settlement, to avoid delivery, or to convert this Contract into an option or other instrument with unilateral optionality.
+
+  9.2 Delivery Identification (India)  
+  For purposes of Indian regulatory expectations applicable to agricultural forwards, the Parties agree that delivery shall be to/from an identifiable warehouse and within a defined delivery window, each as specified in Clause 12 (Delivery), including the warehouse identifier and accreditation particulars stated therein, and the delivery window referenced therein. The Parties shall perform all acts and execute all documents reasonably required to effect and evidence physical delivery (including weighment, gate entries, warehouse receipts (if applicable), and transport documentation) in accordance with Clause 12 (Delivery) and Clause 15 (Inspection).
+
+  9.3 Bilateral; No Clearing; Collateral Discipline  
+  This Contract is bilaterally negotiated and executed OTC and shall not be submitted for clearing, novation to any clearing corporation, or exchange processing. Any credit support or collateral arrangement (if any) between the Parties shall be strictly bilateral and shall not require, contemplate, or replicate exchange-style daily variation margining; the margin mechanics, if applicable, are addressed in Clause 3 (Margin).
+
+  9.4 Pricing Integrity; No Mark-to-Market  
+  The Parties intend that pricing under this Contract is fixed or formula-based and is not determined by daily mark-to-market or a futures-style settlement process; pricing and payment mechanics (including currency and payment triggers) are set out in Clause 5 (Pricing and Payment). No term of this Contract shall be interpreted to create a payment stream whose primary purpose is financial exposure to price movements divorced from delivery.
+
+  9.5 Representations and Ongoing Compliance  
+  Each Party represents, as of the Effective Date (24/03/2026) and on each day until the Maturity Date (29/07/2026), that: (a) it has full power and authority to enter into and perform this Contract; (b) its execution, delivery and performance do not violate any applicable law or binding order applicable to it in India; and (c) it will maintain such registrations, licences, permits and tax compliances as are required for the purchase/sale, storage, movement and delivery of agricultural commodities in India. Each Party shall promptly notify the other of any event that would make the foregoing statements materially inaccurate.
+
+  9.6 Reclassification Safeguard  
+  If any governmental authority in India asserts that any provision of this Contract could reasonably be construed to impair its character as a physically deliverable forward, the Parties shall, acting reasonably and in good faith, discuss and agree such amendments as are necessary to preserve physical delivery and bilateral performance economics, provided that no amendment shall (i) introduce cash settlement or unilateral optionality, (ii) require exchange trading or clearing, or (iii) impose daily margining; amendments, if any, shall be documented in accordance with Clause 16 (Amendment).
+
+10. Assignment
+
+  10.1 Permitted Transfers  
+  No Party may assign, transfer, novate or otherwise dispose of any of its rights or obligations under this Contract (OTC-IN-14DAD9E8), whether in whole or in part, without the prior written consent of the other Party. Any purported assignment or transfer made without such consent is void and of no effect.
+
+  10.2 Consent Standard  
+  Consent under Clause 10.1 shall not be unreasonably withheld or delayed where the proposed assignee or transferee is an Affiliate of the transferring Party and (i) is organised and regulated (if applicable) in India, (ii) has the operational capability to perform the transferring Party’s physical delivery or receipt obligations, and (iii) provides such credit support (if any) as the non-transferring Party may reasonably request following a credit review. For the avoidance of doubt, no transfer shall be effected in a manner that alters the physical delivery nature of the Contract as set out in Clause 14 (Settlement) and Clause 12 (Delivery).
+
+  10.3 Novation Mechanics  
+  Any transfer of obligations (including delivery, receipt, documentation and payment obligations) shall be effected only by a tripartite novation agreement executed by Seller, Buyer and the proposed new counterparty, under which the proposed new counterparty assumes, and the transferring Party is released from, the transferred obligations to the extent expressly stated in that novation agreement. No Party may effect a transfer of obligations by assignment alone.
+
+  10.4 Security Interests  
+  Neither Party may create or permit to subsist any security interest, encumbrance or similar arrangement over its rights under this Contract if such arrangement would (or could reasonably be expected to) interfere with or delay performance of the physical delivery and receipt obligations contemplated by Clause 12 (Delivery) or the payment obligations under Clause 5 (Pricing and Payment). Any permitted security arrangement (if agreed in writing by the other Party) shall be limited to a charge over receivables and shall not confer on any secured party any right to direct, defer or substitute delivery or receipt performance.
+
+  10.5 Notices and Effectiveness  
+  Any permitted assignment or novation shall be effective only upon (i) execution of the relevant written instrument, and (ii) written notice to the non-transferring Party identifying the assignee/novatee, its address for notices and payment particulars, and confirming that performance will occur in accordance with Clause 12 (Delivery) including delivery to the specified warehouse thereunder.
+
+11. Default and Remedies
+
+  11.1 Events of Default  
+  Each of the following constitutes an “Event of Default” with respect to a Party (the “Defaulting Party”): (a) failure by the Seller to make available for physical delivery, or to deliver, the Contract Commodity in accordance with the delivery obligations and timetable set out in Clause 12 (Delivery) and the physical settlement mechanics set out in Clause 14 (Settlement), and such failure is not cured within two (2) Business Days after written notice from the other Party; (b) failure by the Buyer to pay any amount when due under Clause 5 (Pricing and Payment), and such failure is not cured within two (2) Business Days after written notice; (c) repudiation in writing, or conduct clearly evidencing an intention, by the Defaulting Party not to perform any material obligation under this Contract, including any refusal to take delivery in accordance with Clause 12 (Delivery) (subject to any rejection rights expressly provided under Clause 15 (Inspection)); (d) any representation or undertaking made by the Defaulting Party in this Contract proving to have been materially incorrect when made and remaining uncured for five (5) Business Days after notice; (e) insolvency events: the Defaulting Party becomes unable to pay its debts as they fall due, enters into any arrangement or composition with creditors, has a receiver/liquidator/administrator appointed, or any insolvency, bankruptcy or winding-up proceeding is commenced by or against it (other than a solvent restructuring) and is not dismissed within ten (10) Business Days.
+
+  11.2 Notice and Cure  
+  Any notice of an Event of Default must be in writing and specify the nature of the default and the action required to cure (if capable of cure). Cure periods apply only where expressly stated in Clause 11.1. Time is of the essence for delivery and payment obligations.
+
+  11.3 Remedies  
+  Upon the occurrence and continuation of an Event of Default, the non-defaulting Party may, by written notice to the Defaulting Party: (a) suspend its own further performance (including withholding delivery or withholding acceptance, as applicable) to the extent commercially reasonable pending cure; (b) declare all further obligations for the remaining undelivered portion(s), if any, immediately due for performance and, if not performed, proceed to cover (in the case of Seller default) or resell (in the case of Buyer default) as set out below; and/or (c) terminate this Contract with effect from the date specified in such notice (the “Early Termination Date”), without prejudice to accrued rights and obligations.
+
+  11.4 Cover / Resale and Damages  
+  (a) Seller Default (Cover): If the Seller is the Defaulting Party in respect of delivery, the Buyer may procure substitute rice of substantially similar description for physical delivery needs (a “Cover Purchase”) acting in good faith and in a commercially reasonable manner. The Seller shall be liable to the Buyer for the positive difference (if any) between (i) the total cost of the Cover Purchase (including reasonable freight, handling, warehousing, and inspection costs necessarily incurred to place the substitute goods into the delivery position contemplated by Clause 12 (Delivery), including delivery to the WDRA-accredited warehouse identified in Clause 12) and (ii) the contract price payable for the corresponding undelivered quantity under Clause 5 (Pricing and Payment), together with any additional direct, reasonable costs of cover.  
+  (b) Buyer Default (Resale): If the Buyer is the Defaulting Party in respect of payment and/or taking delivery, the Seller may, acting in good faith and in a commercially reasonable manner, resell the rice (a “Resale”) and the Buyer shall be liable to the Seller for the positive difference (if any) between (i) the contract price payable for the affected quantity under Clause 5 (Pricing and Payment) and (ii) the net proceeds of Resale (after deducting reasonable costs of storage, handling, transport to the delivery point contemplated by Clause 12 (Delivery), and resale).  
+  (c) Evidence and mitigation: The non-defaulting Party shall use reasonable efforts to mitigate loss and shall provide, on request, reasonable documentary evidence of the Cover Purchase or Resale and associated costs.  
+  (d) Exclusions: Neither Party shall be liable to the other for indirect, special or consequential losses (including loss of profit), except to the extent such losses are recoverable as direct losses under applicable law and arise from fraud or wilful misconduct.
+
+  11.5 Early Termination Amount; Set-off  
+  Following an Early Termination Date, the non-defaulting Party shall calculate, in good faith and using commercially reasonable methods, a single net amount payable in respect of all outstanding obligations (the “Early Termination Amount”), taking into account: (a) any unpaid amounts due under Clause 5 (Pricing and Payment); (b) any amounts due under Clause 11.4 (Cover/Resale); and (c) any reasonable, documented costs incurred as a direct result of the default (including storage, preservation, and enforcement costs). The Early Termination Amount shall be payable within five (5) Business Days of written demand. Each Party may set off any undisputed amounts owed to it against any undisputed amounts it owes to the other Party under this Contract.
+
+  11.6 Interest and Costs  
+  Any overdue amount shall accrue interest from (and including) the due date to (but excluding) the date of actual payment at 12% per annum, calculated on a daily basis and compounded monthly. The Defaulting Party shall reimburse the non-defaulting Party for reasonable, documented out-of-pocket enforcement costs (including legal fees) incurred in connection with the Event of Default.
+
+  11.7 Adequate Assurance  
+  Where reasonable grounds arise to believe that a Party will not perform a material obligation when due, the other Party may demand adequate assurance of performance in writing. If such assurance is not provided within three (3) Business Days, the requesting Party may treat such failure as repudiation for purposes of Clause 11.1(c) and exercise remedies under this Clause 11.
+
+  11.8 Preservation of Physical Delivery Character  
+  The Parties confirm that this Contract is intended to be performed by physical delivery and receipt of rice in accordance with Clause 12 (Delivery) and Clause 14 (Settlement). Any remedy under this Clause 11 is intended to compensate for non-performance of physical delivery or payment obligations and shall not be construed as converting this Contract into a cash-settled derivative, nor shall either Party have any unilateral right to elect cash settlement in substitution for delivery.
+
+12. Delivery
+
+  12.1 Delivery Method  
+  Physical delivery of the Commodity shall be made by the Seller to the Buyer and accepted by the Buyer, and neither Party shall have any right to elect cash settlement or otherwise avoid performance of the physical delivery obligation.
+
+  12.2 Incoterm  
+  Delivery shall be DAP (Incoterms® 2020) at the Delivery Point specified in Clause 12.4, with the Seller bearing all costs and risks up to the point the Goods are placed at the Buyer’s disposal at the named place, ready for unloading.
+
+  12.3 Delivery Window  
+  Delivery shall occur during the period from 01/07/2026 to 29/07/2026 (inclusive). Time is of the essence for delivery within such window.
+
+  12.4 Delivery Locations and Warehouse  
+  The Delivery Point (discharge location) shall be: GreenRoute Agro Procurement Pvt Ltd, receiving bay at WDRA-accredited warehouse, Bhiwandi Logistics Park, Bhiwandi, Thane, Maharashtra, India. Warehouse ID: WDRA/MH/BHI/019874. Warehouse accreditation: WDRA (Warehousing Development and Regulatory Authority), India.
+
+  12.5 Mode of Transport  
+  Mode of transport shall be road in covered trucks suitable for foodgrain carriage, with loads adequately protected from moisture and contamination.
+
+  12.6 Delivery Documentation and Tender  
+  The Seller shall, at the time of delivery, provide (i) a delivery challan/invoice identifying Contract ID OTC-IN-14DAD9E8, (ii) e-way bill (as applicable), and (iii) weighment evidence issued at the Delivery Point weighbridge. Tender of delivery shall be effected by the Seller presenting the loaded vehicle at the Delivery Point within normal receiving hours (09:30 to 18:00 IST on Business Days) and making the Goods available for unloading.
+
+  12.7 Title and Risk  
+  Title to, and risk of loss of, the Goods shall pass from Seller to Buyer upon completion of delivery at the Delivery Point in accordance with Clause 12.2, evidenced by acceptance of the delivery documentation and completion of unloading/hand-over at the Delivery Point.
+
+  12.8 Partial Deliveries; Scheduling  
+  Partial deliveries are permitted within the Delivery Window, provided that each partial delivery is in a commercially reasonable truckload size and the aggregate delivered quantity equals the Contract Quantity (as specified in Clause 6 (Commodity)) subject to the tolerance set out therein. The Seller shall give the Buyer not less than two (2) Business Days’ prior written notice of the expected delivery date for each truckload, including vehicle details and estimated arrival time.
+
+  12.9 Failure to Deliver or Take Delivery  
+  If the Seller fails to deliver, or the Buyer fails to take delivery, in each case other than due to Force Majeure (Clause 13), such failure shall be addressed under Clause 11 (Default and Remedies) and Clause 8 (Termination), as applicable, without prejudice to the continuing obligation to make or take physical delivery to the extent capable of performance within the Delivery Window.
+
+13. Force Majeure
+
+  13.1 Definition  
+  “Force Majeure Event” means the occurrence, after the Effective Date (24/03/2026), of any event or circumstance beyond the reasonable control of the affected Party which prevents or materially delays that Party from performing any of its obligations under this Contract (including, without limitation, obligations to make available, load, transport, receive, take delivery of, or pay for the Commodity in accordance with Clause 12 (Delivery) and Clause 14 (Settlement)), and which could not have been avoided or overcome by the exercise of reasonable diligence and commercially reasonable efforts. Force Majeure Events include: act of God; flood, drought, cyclone, earthquake, lightning, epidemic/pandemic; fire or explosion not caused by the affected Party; war (declared or undeclared), invasion, terrorist act, civil commotion, riot; governmental or court action, embargo, export/import restriction, requisition, quarantine, curfew, lockdown, or change in law or interpretation that makes performance unlawful; interruption or failure of rail/road transport networks, port closures, or widespread fuel shortages; labour strike or lockout not limited to the affected Party’s own workforce; breakdown of essential utilities; and, in respect of the Seller, crop failure or material shortfall of paddy/rice output in the relevant sourcing region due to abnormal weather conditions, pest infestation, or plant disease, provided such shortfall is not caused by the Seller’s failure to follow reasonable agronomic and procurement practices.
+
+  13.2 Notice and Mitigation  
+  The Party claiming relief shall notify the other Party in writing as soon as practicable and in any event within 2 Business Days after becoming aware of the Force Majeure Event, describing (i) the nature of the event, (ii) the obligations affected, (iii) the expected duration, and (iv) the steps being taken to mitigate. The affected Party shall use commercially reasonable efforts to mitigate and overcome the effects of the Force Majeure Event, including by arranging alternative transport routes, substitute loading/discharge scheduling within the Delivery Window stated in Clause 12 (Delivery), and reasonable operational workarounds, provided that neither Party is required to incur unreasonable or disproportionate cost.
+
+  13.3 Suspension and Extension  
+  To the extent performance is prevented by a Force Majeure Event, the affected obligations shall be suspended for the duration of the Force Majeure Event and for a reasonable restart period not exceeding 7 days. The Delivery Window and any related documentary and payment timings that are directly dependent on physical delivery shall be extended by the period of such prevention (and restart period), but only to the extent necessary to complete physical delivery and receipt; all other obligations not affected shall continue to be performed.
+
+  13.4 Allocation; No Avoidance of Physical Delivery  
+  Where the Seller is affected and has partial ability to perform, the Seller shall allocate available Commodity to the Buyer on a fair and non-discriminatory basis as between the Buyer and the Seller’s similarly situated contractual customers for comparable rice deliveries, and shall promptly communicate the allocation. Nothing in this Clause 13 permits either Party to elect cash settlement, terminate for convenience, or otherwise convert the Transaction into a financially settled arrangement; the Parties shall act to preserve and complete physical delivery in accordance with Clause 12 (Delivery) and Clause 14 (Settlement).
+
+  13.5 Payment and Title/Risk  
+  Any payment obligation that has arisen solely by reason of completed delivery (including acceptance and transfer of title/risk as provided in Clause 12 (Delivery)) shall not be excused by a Force Majeure Event affecting the paying Party, except to the extent that banking system disruption or a legally imposed payment restriction directly prevents payment, in which case payment shall be made promptly upon cessation of such restriction and late-payment consequences (if any) shall apply only as set out in Clause 5 (Pricing and Payment).
+
+  13.6 Prolonged Force Majeure; Termination for Non-Performance  
+  If a Force Majeure Event continues to prevent performance of a Party’s material delivery or acceptance obligations for a continuous period of 20 days, either Party may terminate this Contract by written notice, provided that (i) the terminating Party is not then in Default (as addressed in Clause 11 (Default and Remedies)), and (ii) termination under this Clause 13.6 is solely for the affected unperformed portion and does not unwind any deliveries already completed. Upon such termination, the Parties’ rights and obligations shall be determined in accordance with Clause 8 (Termination) and Clause 11 (Default and Remedies), as applicable, but no amount shall be payable in respect of lost profits or market opportunity arising solely from the Force Majeure Event.
+
+  13.7 Exclusions  
+  Force Majeure does not include: (i) changes in market price, basis, or demand; (ii) a Party’s lack of funds or failure to obtain financing (save where directly caused by a Force Majeure Event that prevents banking operations generally); (iii) equipment failure limited to the affected Party’s own facilities that could reasonably have been prevented by routine maintenance; or (iv) the failure of a subcontractor, carrier, or supplier unless such failure is itself caused by a Force Majeure Event that would have excused the affected Party if it had occurred to that Party directly.
+
+14. Settlement
+
+  14.1 Settlement Type  
+  Settlement under this Contract (OTC-IN-14DAD9E8) shall be by physical delivery only. Each Party’s obligations are absolute and bilateral: Seller shall deliver, and Buyer shall take delivery of, the Rice in accordance with Clause 12 (Delivery) and Clause 6 (Commodity). No cash settlement, close-out by reference price, or election to settle in money is permitted except to the limited extent of damages and other monetary remedies expressly available following an Event of Default or termination under Clause 11 (Default and Remedies) and Clause 8 (Termination).
+
+  14.2 Settlement Cycle  
+  Settlement shall occur on the contractual delivery date(s) within the delivery window specified in Clause 12 (Delivery), with title and risk passing as provided in Clause 12 (Delivery). Payment of the Contract Price shall be made in the manner and timing set out in Clause 5 (Pricing and Payment) against presentation of the delivery documents and evidence of physical handover at the delivery location identified in Clause 12 (Delivery), including the Warehouse ID specified there. Partial deliveries, if any, shall be permitted only to the extent expressly allowed under Clause 12 (Delivery) and shall be settled pro rata.
+
+  14.3 Settlement Price Reference  
+  The settlement amount payable by Buyer shall be the Contract Price determined under Clause 5 (Pricing and Payment) (and not by any mark-to-market, daily settlement, exchange quotation, or clearing mechanism), applied to the quantity actually delivered and accepted in accordance with Clause 6 (Commodity) and Clause 15 (Inspection).
+
+15. Inspection
+
+  15.1 Inspection Right
+  The Buyer (GreenRoute Agro Procurement Pvt Ltd) shall have the right to inspect and test the Rice in connection with this Contract, and the Seller (Krishna Agro Producers Ltd) shall provide reasonable access, cooperation and facilities for such inspection, in each case in a manner consistent with safe operations at the delivery location and without undue disruption.
+
+  15.2 Stage and Method
+  Inspection shall be conducted at multiple stages: (a) at-loading at the loading point prior to sealing of the conveyance, and (b) post-delivery promptly upon arrival at the delivery warehouse specified in Clause 12 (Delivery) (Warehouse ID as stated therein). Sampling shall be representative and carried out in the presence of both Parties (or their authorised representatives). Testing shall be by a NABL-accredited laboratory or an independent surveyor mutually appointed by the Parties for the relevant lot.
+
+  15.3 Standard of Conformity
+  Conformity shall be assessed against the contract specification for the Rice as set out in Clause 6 (Commodity). No inspection, sampling, certificate or other act shall be construed as converting this Contract to cash settlement or otherwise relieving either Party of its obligation to make and take physical delivery in accordance with Clauses 12 (Delivery) and 14 (Settlement).
+
+  15.4 Costs
+  Inspection and testing costs shall be borne by the Buyer in the first instance; provided that where a lot is determined to be non-conforming, the Seller shall reimburse the Buyer for reasonable third-party inspection and laboratory charges incurred for that determination.
+
+  15.5 Finality of Results
+  The certificate of analysis and/or survey report issued by the mutually appointed independent inspector or NABL-accredited laboratory (as applicable) shall be final and binding for purposes of determining conformity, absent manifest error or fraud.
+
+  15.6 Remedies
+  If a lot is determined to be non-conforming to Clause 6 (Commodity), the Buyer’s remedies shall be limited to one or more of the following, as applicable to the nature and extent of non-conformity: rejection of the non-conforming lot, replacement with conforming goods within the delivery window in Clause 12 (Delivery) (or, if that window has expired, as otherwise mutually agreed in writing), a mutually agreed price adjustment, and/or damages in accordance with Clause 11 (Default and Remedies). No remedy under this Clause 15 shall operate as a unilateral option to elect cash settlement.
+
+16. Amendment
+
+  16.1 Form
+    No amendment, modification, supplement, waiver or consent in respect of this Contract (OTC-IN-14DAD9E8) shall be effective unless made in writing and executed by duly authorised signatories of both GreenRoute Agro Procurement Pvt Ltd and Krishna Agro Producers Ltd.
+
+  16.2 Mutual Consent
+    Any change to any term of this Contract shall require the express prior agreement of both Parties. Neither Party shall have any unilateral right to vary, defer, accelerate, cancel, substitute or re-characterise any obligation under this Contract.
+
+  16.3 Material Terms
+    For the purposes of this Clause 16, “Material Terms” include: (a) the Parties and their capacities (Clause 2); (b) the commodity description, quantity and any tolerance (Clause 6); (c) price, pricing method, currency, invoicing and payment mechanics (Clause 5); (d) settlement type and settlement mechanics (Clause 14); (e) delivery method, warehouse identification (including Warehouse ID), delivery window and logistics allocation (Clause 12); (f) inspection and acceptance mechanics (Clause 15); (g) termination events and consequences (Clause 8); and (h) default events and remedies (Clause 11). Any amendment affecting a Material Term shall be treated as a material amendment and shall not take effect unless the Parties confirm in writing that the amended transaction continues to provide for physical settlement by delivery of rice in accordance with Clauses 12 and 14 and does not introduce any option-style unilateral optionality or any clearing or exchange-style margining.
+
+  16.4 Effective Time; No Retroactivity
+    Unless the Parties expressly agree otherwise in the same written instrument, an amendment shall take effect only from and after the date of last signature by the Parties and shall not operate retroactively to alter any rights, obligations, deliveries, acceptances, invoices or payments already accrued or performed.
+
+  16.5 Regulatory and Records
+    Each Party shall retain executed copies of all amendments and related communications for not less than eight (8) years from the Maturity Date (29/07/2026). Where a competent authority in India requires notification, reporting or record production in connection with an amendment, the Parties shall cooperate in good faith to make such filings or disclosures, provided that no such action shall be construed as converting this Contract into an exchange-traded or cleared instrument.

@@ -1,0 +1,223 @@
+
+AGRICULTURAL OTC FORWARD CONTRACT
+Contract ID: OTC-US-7DF2B7B9-NC
+Jurisdiction: USA
+Execution Venue: OTC
+Effective Date: 2026-04-06
+Maturity Date: 2026-07-22
+Commodity: Soybean
+Buyer: Crescent Grain Trading Corporation
+Seller: Riverbend Grain Producers LLC
+
+1. Parties  
+  1.1 Identification  
+    (a) Seller: Riverbend Grain Producers LLC, a limited liability company organized under the laws of the State of Illinois, USA (“Seller”).  
+    (b) Buyer: Crescent Grain Trading Corporation, a corporation organized under the laws of the State of Delaware, USA (“Buyer”).  
+
+  1.2 Capacity; Bilateral Physical Performance  
+    Each of Seller and Buyer enters into this Agricultural OTC Forward Contract (Contract ID: OTC-US-7DF2B7B9-NC) as principal and not as agent, and each acknowledges that this Contract is intended to result in the physical delivery of Soybeans by Seller to Buyer against payment, with no clearing house, exchange execution, or other third-party central counterparty involvement. The Parties’ obligations are bilateral and unconditional except as expressly provided in this Contract, and neither Party has any unilateral right to elect cash settlement, to avoid delivery, or to extend or shorten performance. Effective Date: 06 April 2026. Maturity Date: July 22, 2026.
+
+2. Commodity
+
+  2.1 Commodity Specification  
+  The commodity under this Contract (OTC-US-7DF2B7B9-NC) is soybean (Glycine max), U.S. origin, crop year 2026, yellow soybeans, in bulk, for human and/or feed processing use.
+
+  2.2 Quantity and Unit  
+  Seller shall sell and physically deliver to Buyer, and Buyer shall purchase and physically receive from Seller, a total quantity of 50,000 BU (fifty thousand bushels) of soybean, with a delivery tolerance of minus 2% / plus 2% at Seller’s election, applied to the total contract quantity.
+
+  2.3 Grade and Quality Parameters  
+  Soybeans shall be U.S. No. 2 Yellow Soybeans (or better), as determined in accordance with the official U.S. Grain Standards Act and USDA inspection methods, and shall meet the following maximum limits at time of delivery: moisture 13.0% (w/w); foreign material 1.0% (w/w); total damaged kernels 3.0% (w/w); heat damaged kernels 0.5% (w/w); splits 20.0% (w/w). Soybeans shall be sound, sweet, and merchantable, free from must, sour, or heating condition, and not adulterated or contaminated by prohibited substances; any live insect infestation is not permitted. Any quality adjustments, if applicable, shall be addressed solely through the inspection and remedies framework set out in Clause 7 (Inspection).
+
+3. Pricing and Payment  
+  3.1 Price and Pricing Method (contract_economics)  
+    (a) Pricing Method: Fixed.  
+    (b) Contract Price: USD 11.92 per bushel (US$11.92/BU) of Soybeans.  
+    (c) Price Reference: The Contract Price is a bilateral fixed forward price for the physical commodity and is not subject to mark-to-market, daily settlement, or any exchange or clearing mechanism.  
+
+  3.2 Invoicing and Payment Terms (payment_terms)  
+    Payment Method: Net days (wire transfer by Fedwire/ACH). Payment Timing: Net 3. Payment Due Days: 3. Payment Trigger: Seller’s issuance of an invoice following completion of physical delivery and transfer of title in accordance with Clause 4 (Delivery), together with customary delivery documentation reasonably evidencing the delivered quantity and lot identification (including scale tickets/weights and any certificates required under Clause 7 (Inspection), if applicable). Buyer shall pay the invoiced amount in immediately available funds in USD to the account designated by Seller in the invoice.  
+
+  3.3 Price Basis; Quantity for Pricing; Tolerance  
+    The purchase price payable by Buyer shall equal the Contract Price multiplied by the delivered quantity of Soybeans expressed in bushels. Contract Quantity for this Contract is 50,000 BU, with a delivery tolerance of ±2%, priced at the Contract Price.  
+
+  3.4 Taxes and Withholding  
+    Each Party shall be responsible for its own taxes measured by net income. Any sales, use, excise, gross receipts, or similar transaction taxes imposed on the sale, purchase, delivery, or transfer of the Soybeans shall be for Buyer’s account unless a valid exemption applies. If any withholding is required by applicable law, the paying Party shall withhold and remit as required and shall provide reasonable documentation of such remittance; the Parties shall cooperate in good faith to reduce or eliminate withholding to the extent available under applicable law.  
+
+  3.5 Late Payment  
+    Any amount not paid when due shall accrue interest from (and including) the due date to (but excluding) the date paid at a rate per annum equal to the lesser of (i) the Prime Rate as published in The Wall Street Journal plus 2.00%, and (ii) the maximum rate permitted by applicable law, calculated on the basis of actual days elapsed and a 360-day year.
+
+4. Delivery
+
+  4.1 Incoterm  
+  Delivery shall be made DAP (Incoterms 2020).
+
+  4.2 Delivery Method  
+  The Parties shall effect and accept physical delivery of the Commodity, and neither Party has any right to elect cash settlement or any other alternative performance.
+
+  4.3 Locations  
+  Load Location: Riverbend Grain Producers LLC elevator, 1187 County Road 14, Decatur, Illinois 62521, USA.  
+  Discharge Location: Crescent Grain Trading Corporation receiving facility, 2400 Riverport Drive, St. Louis, Missouri 63147, USA.
+
+  4.4 Delivery Window  
+  Delivery shall occur during the window from July 10, 2026 to July 22, 2026 (inclusive). Seller shall provide Buyer not less than five (5) Business Days’ prior written notice of the proposed delivery date and estimated arrival time.
+
+  4.5 Mode of Transport  
+  Mode of transport shall be road (truck). Seller shall arrange and pay for carriage to the Discharge Location consistent with DAP, and shall ensure vehicles are clean, dry, and suitable for soybeans.
+
+  4.6 Delivery Quantity and Quality  
+  Seller shall deliver, and Buyer shall take delivery of, 50,000 BU of soybeans, with a quantity tolerance of underfill up to 1.0% and overfill up to 1.0%, measured on certified inbound scale weights at the Discharge Location. Soybeans shall be U.S. No. 2 Yellow Soybeans meeting, at minimum, the quality parameters as specified in Clause 2.
+
+  4.7 Inspection Procedure  
+  Sampling, grading, and analysis for contract compliance shall be performed at the Discharge Location by an independent inspector mutually agreed by the Parties (or, failing agreement within two (2) Business Days of Seller’s delivery notice, by a USDA-licensed grain inspection agency selected by Buyer acting reasonably). The inspector’s certificate as to weights and grade at discharge shall be final and binding absent manifest error.
+
+  4.8 Delivery Documentation  
+  Seller shall tender with each load a bill of lading (or equivalent carrier document), a certificate of grade/analysis issued pursuant to Clause 4.7, and such other customary documentation reasonably required for receipt and inventorying at the Discharge Location. Title and risk of loss shall pass in accordance with DAP upon placing the Commodity at Buyer’s disposal at the Discharge Location, ready for unloading.
+
+5. Settlement
+
+  5.1 Settlement Type  
+  Settlement under this Contract (OTC-US-7DF2B7B9-NC) is by physical delivery only. Each Party’s obligations are absolute and bilateral: Seller shall deliver, and Buyer shall take delivery of, the Soybean in the contract quantity of 50,000 BU (fifty thousand bushels) with a quantity tolerance of Underfill: 0.0% and Overfill: 0.0%, in accordance with the delivery terms set out in Clause 4 (Delivery). No cash settlement, election, substitution, or alternative settlement mechanism applies.
+
+  5.2 Settlement Cycle  
+  Settlement shall occur on a delivery-versus-payment basis. Title and risk of loss shall pass as specified in Clause 4 (Delivery), and payment shall be made in accordance with Clause 3 (Pricing and Payment) against presentation of the delivery documentation required under Clause 4 (Delivery), in each case without any mark-to-market true-up or interim settlement.
+
+  5.3 Settlement Price Reference  
+  The Contract Price (and any formula inputs, if applicable) is as set out in Clause 3 (Pricing and Payment) and shall not be reset by reference to any exchange settlement price, daily index settlement, or other mark-to-market mechanism. For the avoidance of doubt, no exchange clearing, clearinghouse settlement process, or cleared settlement structure applies to this Contract.
+
+6. Margin
+
+  6.1 Margin Type  
+  The Parties agree that collateralization under this Contract is by way of initial margin only; no variation margin shall be required or exchanged.
+
+  6.2 Margin Calculation  
+  Initial margin shall be a fixed amount of USD 75,000, sized to cover performance risk for the physical soybean delivery obligations described in Clause 4 (Delivery) and Clause 5 (Settlement). The initial margin amount is not calculated by reference to any mark-to-market, index revaluation, or daily price movement.
+
+  6.3 Collateral Type  
+  Eligible collateral is limited to (a) same-day available funds in U.S. dollars, or (b) U.S. Treasury bills with a remaining maturity of not more than 12 months, valued at 98% of face value.
+
+  6.4 Margin Frequency  
+  Initial margin shall be posted once, on or before 10 April 2026, and shall be maintained until the earlier of (i) completion of physical delivery and acceptance in accordance with Clause 4 (Delivery) and the related payment trigger under Clause 3 (Pricing and Payment), or (ii) close-out following an Event of Default under Clause 9 (Default and Remedies). No daily margining, routine re-margining, or periodic calls shall apply.  
+
+  Notwithstanding the foregoing, if either Party fails to post the initial margin when due, the non-defaulting Party may make a single written demand for cure; if not cured within two (2) Business Days, such failure shall constitute an Event of Default for purposes of Clause 9 (Default and Remedies).
+
+7. Inspection
+
+  7.1 Inspection Right and Stage  
+  The Parties grant the Buyer (Crescent Grain Trading Corporation) the right to inspect and test the Soybeans at multiple stages, namely (i) at-loading at the load location and (ii) post-delivery at the discharge location, in each case in connection with the physical delivery obligations under Clause 4 (Delivery) and physical settlement under Clause 5 (Settlement).
+
+  7.2 Quality Standard and Parameters  
+  Unless otherwise specified in Clause 2 (Commodity), quality and condition shall be determined by reference to USDA grain inspection practices and the contract specification for Soybeans.
+
+  7.3 Sampling, Testing and Inspector  
+  Sampling shall be representative and taken in accordance with customary U.S. grain trade practice at the applicable stage. Unless the Parties otherwise agree in writing for a particular delivery lot, inspection and grading shall be performed by an independent third-party grain inspector that is a USDA-licensed (or USDA-authorized) agency at or nearest to the relevant load or discharge point. The inspector shall issue a certificate of grade and condition stating the test results and the basis of determination.
+
+  7.4 Costs  
+  Inspection costs for the at-loading inspection shall be borne by the Seller (Riverbend Grain Producers LLC). Inspection costs for the post-delivery inspection shall be borne by the Buyer; provided that, where the post-delivery inspection confirms a non-conformity existing at the time risk of loss passed under Clause 4 (Delivery), the Seller shall reimburse the Buyer for reasonable and documented post-delivery inspection charges.
+
+  7.5 Finality of Results; Dispute Re-test  
+  The inspector’s certificate for the relevant stage shall be final and binding absent manifest error or fraud. If the Buyer disputes an at-loading result or a post-delivery result, the Buyer shall notify the Seller within one (1) Business Day after receipt of the certificate, and the Parties shall promptly instruct a second independent USDA-licensed (or USDA-authorized) agency to perform a re-test on retained samples (if available) or, failing that, on a promptly drawn new representative sample; the re-test result shall be final and binding, and the costs of the re-test shall be borne by the non-prevailing Party.
+
+  7.6 Remedies for Non-Conforming Goods  
+  If any lot fails to conform to the quality standard determined under this Clause 7, the Buyer’s remedies (as applicable and without unilateral optionality) shall be limited to: (a) rejection of the non-conforming lot (in whole or in the affected portion reasonably segregable), (b) replacement with conforming Soybeans within the delivery window specified in Clause 4 (Delivery) or, if that window has expired, within a mutually agreed prompt period, (c) a mutually agreed price adjustment reflecting the measured deviation from specification, and/or (d) damages as provided in Clause 9 (Default and Remedies). Rejection shall be exercised by notice given promptly and in any event no later than two (2) Business Days after the applicable final test result is available.
+
+8. Force Majeure
+
+  8.1 Definition. “Force Majeure Event” means, with respect to a Party, the occurrence after the Effective Date of OTC-US-7DF2B7B9-NC of any event or circumstance beyond the reasonable control of that Party which, despite the exercise of commercially reasonable efforts, prevents or materially delays that Party’s performance of its obligations to make or take physical delivery of Soybeans under this Contract, including: act of God; flood; drought; fire; lightning; earthquake; tornado; epidemic or pandemic; war (declared or undeclared), invasion, terrorism, civil unrest or riot; sabotage; embargo; sanctions or other governmental action (including export/import restrictions, quarantine, seizure, confiscation, or refusal, suspension or revocation of permits or licenses); labor strike or lockout (excluding labor disputes limited to the affected Party’s own workforce that could be resolved through commercially reasonable efforts); interruption, failure or unavailability of rail, truck, barge or other transportation; closure or inaccessibility of ports, terminals, elevators or roads; or interruption of utilities necessary for loading, handling or receiving. For clarity, Force Majeure Event does not include (i) changes in market price, basis, freight rates, interest rates, or availability of financing, (ii) a Party’s economic hardship or reduced profitability, (iii) failure to perform by a subcontractor or supplier unless such failure is itself caused by a Force Majeure Event, or (iv) a Party’s lack of product due solely to that Party’s failure to procure, produce, store, or allocate inventory in a commercially reasonable manner.
+
+  8.2 Notice and Evidence. The Affected Party shall give the other Party written notice as soon as practicable, and in any event within two (2) Business Days after becoming aware of the Force Majeure Event, describing (a) the nature of the Force Majeure Event, (b) the obligations affected, (c) the expected duration, and (d) the mitigation steps being taken. The Affected Party shall provide reasonable supporting documentation upon request (including, as applicable, governmental notices, carrier notices, elevator/terminal closure notices, or weather/emergency reports) and shall provide periodic updates upon reasonable request.
+
+  8.3 Suspension; Mitigation; Allocation. During the continuance of a Force Majeure Event, the Affected Party’s performance of the affected obligations shall be suspended to the extent and for so long as such performance is prevented or materially delayed; provided that the Affected Party shall (i) use commercially reasonable efforts to avoid, overcome, or mitigate the effects of the Force Majeure Event, including by arranging reasonable alternative transportation or routing and by sourcing or allocating Soybeans in a commercially reasonable manner consistent with the physical delivery intent of this Contract, and (ii) resume full performance promptly when the Force Majeure Event ceases. If the Seller is the Affected Party and has available supplies of Soybeans, the Seller shall allocate such supplies among its customers in a fair and commercially reasonable manner.
+
+  8.4 Delivery Window Adjustment (Mutual). If a Force Majeure Event affects performance within the delivery window specified in Clause 4 (Delivery), the Parties shall in good faith agree a commercially reasonable adjustment to the delivery schedule within that window; if the Force Majeure Event continues such that delivery within the agreed delivery window is not practicable, the Parties shall in good faith agree a one-time extension of the delivery window for up to ten (10) calendar days. Any adjustment or extension under this Clause 8.4 shall be bilateral and documented in writing; neither Party shall have unilateral discretion to elect cash settlement or to convert the Contract into a financially settled instrument.
+
+  8.5 Continuing Force Majeure; Termination Right (Mutual). If the Force Majeure Event continues for more than fifteen (15) consecutive calendar days and, as a result, physical delivery cannot be completed by the Maturity Date (July 22, 2026), either Party may terminate this Contract by written notice to the other Party, effective on the date specified in such notice (which shall be no earlier than the date of notice). Upon such termination: (a) neither Party shall have further obligation to deliver or take delivery of the undelivered Soybeans; (b) amounts due for Soybeans delivered and accepted prior to termination remain payable in accordance with Clause 3 (Pricing and Payment); and (c) except for fraud or willful misconduct, neither Party shall be liable to the other for damages arising solely from non-performance caused by the Force Majeure Event, and neither Party shall be entitled to speculative or consequential damages for such non-performance.
+
+  8.6 No Excuse for Payment for Delivered Goods. A Force Majeure Event shall not excuse or delay the Buyer’s obligation to pay for Soybeans that have been delivered and accepted in accordance with Clause 4 (Delivery) and Clause 7 (Inspection), nor the Seller’s obligation to refund any overpayment identified pursuant to Clause 3 (Pricing and Payment), in each case except to the extent that payment processing is prevented by a Force Majeure Event affecting the paying Party’s banking channels, in which event payment shall be made promptly when such channels are restored.
+
+  8.7 Relationship to Other Remedies. This Clause 8 is the Parties’ exclusive allocation of risk for Force Majeure Events. Any failure to perform not excused under this Clause 8 shall be addressed under Clause 9 (Default and Remedies).
+
+10. Termination
+
+  10.1 Termination Events  
+  This Contract (OTC-US-7DF2B7B9-NC) may be terminated prior to the Maturity Date (22 July 2026) only upon the occurrence of an Event of Default by a Party under Clause 9 (Default and Remedies), or a prolonged Force Majeure event to the extent and in the manner set out in Clause 8 (Force Majeure), or by mutual written agreement of Buyer (Crescent Grain Trading Corporation) and Seller (Riverbend Grain Producers LLC).
+
+  10.2 Notice and Effective Date  
+  The Non-Defaulting Party (or, in the case of Force Majeure, the affected or non-affected Party as applicable under Clause 8) shall deliver written notice specifying the basis for termination and the proposed termination effective date. The termination effective date shall be no earlier than the date the notice is received and no later than five (5) Business Days thereafter, unless a different timing is expressly required by Clause 8 or Clause 9.
+
+  10.3 Consequences of Termination; Physical Delivery Preserved  
+  Termination under this Clause 10 shall not convert the Contract to cash settlement and shall not create any right for either Party to elect cash settlement in lieu of physical performance. For any quantities of Soybeans already delivered and accepted in accordance with Clause 5 (Settlement) and Clause 4 (Delivery), payment obligations accrued in respect of such delivered quantities shall remain due and payable in accordance with Clause 3 (Pricing and Payment). For any undelivered balance of the Contract Quantity as specified in Clause 2 (Commodity), the Parties shall apply the close-out and damages framework, including cover and/or resale mechanics, strictly as set out in Clause 9, and not by reference to any exchange-clearing, daily margining, or mark-to-market process.
+
+  10.4 No Unilateral Optionality  
+  Except as expressly provided by Clause 8 and Clause 9 upon the occurrence of the relevant triggering events, neither Party has any right to terminate this Contract for convenience, to extend or shorten performance at its sole discretion, or to substitute any alternative settlement method. Any termination not permitted by this Clause 10 shall be ineffective and shall constitute a repudiation to be addressed under Clause 9.
+
+  10.5 Survival  
+  Termination shall not affect (a) rights and remedies accrued prior to the termination effective date, (b) obligations intended to survive by their nature, including payment for delivered and accepted Soybeans and indemnities (if any) arising from performance prior to termination, and (c) any dispute resolution, governing law, or similar provisions as set out elsewhere in this Contract.
+
+11. Regulatory Compliance  
+  11.1 Forward Character; No Optionality  
+  The Parties acknowledge and agree that this transaction (Contract ID: OTC-US-7DF2B7B9-NC) is a bona fide, privately negotiated OTC forward contract for the purchase and sale of Soybeans, entered into for commercial merchandising and/or hedging purposes, and is intended to result in physical delivery and receipt of the Commodity as provided in Clause 4 (Delivery) and Clause 5 (Settlement). Neither Party has any unilateral right or option to avoid, elect, convert, or substitute performance (including any cash-settlement right), and the Parties shall not amend, novate, or otherwise restructure this Contract so as to introduce option-style features.
+
+  11.2 Physical Delivery Commitment; Delivery Window and Locations  
+  Physical delivery is mandatory and shall occur only by actual tender and acceptance of the Commodity within the delivery window and at the discharge location specified in Clause 4 (Delivery), with settlement by physical delivery as specified in Clause 5 (Settlement). The Commodity quantity is a fixed commercial lot of 50,000 BU (one hundred thousand bushels) of Soybeans, with a delivery tolerance of underfill up to 2.0% and overfill up to 2.0%, and with quality to conform to the contract specifications and inspection mechanics set out in Clause 7 (Inspection), including (without limitation) USDA No. 2 Yellow Soybeans (or better), maximum moisture 13.0%, maximum foreign material 1.0%, and maximum damaged kernels 2.0%.
+
+  11.3 Pricing Structure; No Mark-to-Market Features  
+  The Parties confirm that the pricing method is not marked-to-market and does not operate as a daily-settled financial instrument; the price is determined on a fixed or formula basis as set out in Clause 3 (Pricing and Payment), and payment is due in the currency and on the timing and trigger described in Clause 3 (Pricing and Payment).
+
+  11.4 Margin and Collateral; Bilateral Only; No Daily Margining  
+  Any credit support, if agreed, is strictly bilateral and shall not be administered through any clearing organization or exchange mechanism, and shall not require daily variation margining. The Parties further agree that nothing in this Contract is intended to, or shall be interpreted to, require clearing, exchange execution, or any clearing-house involvement.
+
+  11.5 Compliance with Applicable Law; Cooperation  
+  Each Party shall comply with all applicable federal and state laws and regulations in the United States that apply to its performance under this Contract, including laws relating to commodity merchandising, transportation, food/feed safety, sanctions, and anti-money laundering, and shall provide the other Party with commercially reasonable information and assistance (at the requesting Party’s cost, if out-of-pocket) to support lawful performance and any legally required reporting or recordkeeping in connection with this OTC forward.
+
+12. Governing Law  
+  12.1 Applicable Law. This Contract (OTC-US-7DF2B7B9-NC) and any non-contractual obligations arising out of or in connection with it, including its formation, validity, interpretation, performance (including the Parties’ bilateral obligations to make and take physical delivery as set out in Clause 5 (Settlement) and Clause 4 (Delivery)), and enforcement, shall be governed by and construed in accordance with the laws of the State of New York, United States of America, without giving effect to any choice-of-law or conflict-of-laws rule that would result in the application of the laws of any other jurisdiction.  
+  12.2 Mandatory Law; UCC. The Parties acknowledge that the sale and physical delivery of Soybeans contemplated by this Contract constitutes a contract for the sale of goods; accordingly, to the extent applicable and not inconsistent with this Contract, Article 2 of the Uniform Commercial Code as in effect in the State of New York shall apply. Nothing in this Clause 12 limits the application of any mandatory federal law of the United States that cannot be contractually excluded.
+
+13. Dispute Resolution  
+  13.1 Good-Faith Negotiation  
+    Any dispute, controversy, or claim arising out of or relating to this Contract (including any question regarding its existence, validity, interpretation, performance, breach, or termination) shall first be referred to the Parties’ respective authorized commercial representatives for good-faith negotiations. Either Party may give written notice describing the dispute in reasonable detail. The Parties shall meet (in person or by videoconference) within five (5) Business Days after such notice and shall continue good-faith efforts for ten (10) Business Days thereafter, provided that nothing in this Clause 13 prevents either Party from seeking interim or conservatory relief under Clause 13.3.
+
+  13.2 Arbitration  
+    Subject to Clause 13.1, any dispute not resolved within the negotiation period shall be finally settled by binding arbitration administered by the American Arbitration Association under its Commercial Arbitration Rules (as in effect on the date the arbitration is commenced). The seat (legal place) of arbitration shall be Chicago, Illinois, USA. The arbitration shall be conducted in English by three (3) arbitrators; each Party shall appoint one arbitrator within fifteen (15) days of the filing of the demand, and the two appointed arbitrators shall appoint the chair within fifteen (15) days thereafter; failing such appointment, the AAA shall appoint the arbitrator(s) not timely appointed. The tribunal shall have authority to award any remedy available at law or in equity consistent with this Contract, including specific performance to compel physical delivery of the Soybeans in accordance with Clause 4 (Delivery) and Clause 5 (Settlement), and may grant pre-award interest. The tribunal shall not award punitive or exemplary damages. The award shall be reasoned, final, and binding, and judgment on the award may be entered in any court of competent jurisdiction.
+
+  13.3 Interim Relief; Preservation of Performance  
+    Either Party may, before the constitution of the tribunal or thereafter, seek temporary, preliminary, or conservatory relief (including injunctive relief) from any court of competent jurisdiction in aid of arbitration, including to preserve goods, documents, or the status quo, or to prevent irreparable harm. The Parties agree that, unless the tribunal orders otherwise, they shall continue to perform their undisputed obligations during the pendency of any dispute, including obligations supporting physical delivery and acceptance contemplated by Clause 4 (Delivery), Clause 7 (Inspection), and Clause 5 (Settlement).
+
+  13.4 Evidence; Industry Records  
+    The Parties shall cooperate in good faith to preserve and produce non-privileged records reasonably relevant to the dispute, including scale tickets, weight certificates, inspection results, shipping documentation, and invoices generated under Clause 4 (Delivery), Clause 7 (Inspection), and Clause 3 (Pricing and Payment). The tribunal may allocate the costs of the arbitration, including reasonable attorneys’ fees and expert costs, in the final award.
+
+  13.5 Confidentiality  
+    The existence of the arbitration, all submissions, and all evidence and awards shall be treated as confidential, except to the extent disclosure is required to enforce an award, comply with applicable law or regulation, or to a Party’s auditors, insurers, lenders, or professional advisers under customary confidentiality undertakings.
+
+  13.6 Limitation Period  
+    No arbitration may be commenced more than one (1) year after the date on which the claimant knew or reasonably should have known of the facts giving rise to the claim, except to the extent a longer period is mandatorily required under applicable law.
+
+14. Assignment
+
+No Party may assign, transfer, novate or otherwise dispose of any of its rights or obligations under this Contract (including any right to receive payment or any obligation to make or take physical delivery) without the prior written consent of the other Party; provided that the Seller, Riverbend Grain Producers LLC, and the Buyer, Crescent Grain Trading Corporation, may each assign this Contract to an Affiliate. Any transfer of performance obligations (including delivery and acceptance obligations) shall be effective only by novation executed by both Parties and the proposed assignee, and no assignment shall operate to convert, replace or otherwise alter the Parties’ physical delivery and acceptance obligations as set out in Clauses 2 (Commodity) and 4 (Delivery) and the physical settlement structure in Clause 5 (Settlement). Any purported assignment or transfer in breach of this Clause 14 is void and of no effect.
+
+15. Amendment
+
+  15.1 Form and Mutual Consent. No amendment, modification, supplement, waiver or consent in respect of this Contract (OTC-US-7DF2B7B9-NC) shall be effective unless made in a written instrument executed by duly authorized signatories of both Crescent Grain Trading Corporation and Riverbend Grain Producers LLC; no course of dealing, usage of trade, email exchange lacking signature authority, or oral statement shall amend this Contract.
+
+  15.2 Material Terms; Forward Classification Safeguards. Any change to (a) the Commodity, quantity (including any tolerance), unit, or quality parameters (as set out in Clause 2), (b) price reference, pricing method, currency, or payment terms (as set out in Clause 3), (c) delivery method, delivery window, load/discharge locations, Incoterm (if any), or mode of transport (as set out in Clause 4), or (d) settlement type or settlement mechanics (as set out in Clause 5), shall be deemed a material amendment and shall not be agreed unless the Parties confirm in the same written instrument that (i) the Contract remains a bilateral OTC forward requiring physical delivery, (ii) neither Party has any unilateral right to elect cash settlement or otherwise introduce option-like optionality, and (iii) any collateral or credit support (if any) remains strictly bilateral and does not provide for daily variation margining or any clearinghouse/exchange arrangement.
+
+  15.3 Effective Time; No Retroactive Economic Effect. Unless the written amendment expressly states a later effective time, an amendment shall be effective at 5:00 p.m. New York City time on the date of last signature; no amendment shall have retroactive effect to alter consideration, price, quantity, delivery obligations, or settlement obligations for any performance already due or completed prior to such effective time, except to correct a manifest clerical error identified by both Parties in writing.
+
+  15.4 Regulatory and Recordkeeping. Each Party shall retain executed amendments and related approvals in its books and records for not less than five (5) years after the Maturity Date (July 22, 2026), and shall provide a copy to the other Party upon reasonable request; any external notification or reporting required by applicable U.S. law in connection with an amendment shall be made by the responsible Party, with the other Party providing customary cooperation on a timely basis.
+
+16. Risk Allocation
+
+  16.1 Physical Forward Character. The Parties acknowledge and agree that this Contract (OTC-US-7DF2B7B9-NC) is a bona fide, bilaterally binding, physically deliverable forward for Soybeans, and that each Party has a firm obligation to perform by making and taking physical delivery in accordance with the Delivery provisions and the Physical Settlement provisions (see Clauses 4 and 5). The Parties further agree that no term of this Contract is intended to create, and no Party may elect to create, any cash-settled, financially settled, or option-like payoff, and the Parties shall not net, offset, or otherwise discharge delivery obligations other than by actual delivery and acceptance of conforming Soybeans as contemplated herein.
+
+  16.2 Title; Risk of Loss; Transit Exposure. Title to, and risk of loss of, the Soybeans shall pass at the point and time specified in the Delivery clause (see Clause 4). Pending such passing, Seller bears all risk of loss, contamination, commingling, theft, and deterioration; thereafter Buyer bears such risks, in each case subject to any rights and remedies for non-conformity, shortfall within the agreed quantity tolerance, or other breach as provided in the Inspection and Default/Remedies clauses (see Clauses 7 and 9). Each Party shall be responsible for arranging and maintaining, at its own cost, such insurance as it deems appropriate for its respective risk period.
+
+  16.3 Quantity and Quality Risk. The contract quantity is 50,000 BU of Soybeans with an underfill tolerance of 2.0% and an overfill tolerance of 2.0% (such tolerances applied symmetrically and measured on delivered net weight). Quality risk is allocated as follows: Seller bears the risk that the Soybeans tendered fail to conform to the contract quality specification (see Clause 2) at the contractual point of inspection (see Clause 7). Buyer bears the risk of any deterioration occurring after the point at which risk of loss passes under Clause 4, except to the extent caused by Seller’s breach, fraud, or willful misconduct.
+
+  16.4 Price and Market Risk; No Mark-to-Market. Each Party assumes its own risk of adverse movements in cash market prices, basis, freight, storage, and financing costs between the Effective Date (April 6, 2026) and the Maturity Date (22 July 2026), and confirms that the economic bargain is not subject to daily mark-to-market, daily settlement, or daily variation margin. Any collateral or credit support, if agreed, shall be strictly bilateral and as set out in the Margin clause (see Clause 6), and shall not be administered in a manner that replicates exchange-style daily margining.
+
+  16.5 Counterparty Credit Risk. Each Party bears the risk of the other Party’s non-performance and shall rely on the remedies and termination mechanics specified in the Default/Remedies and Termination clauses (see Clauses 9 and 10). No Party is deemed to have waived any right to demand adequate assurance of due performance where available under applicable law, provided that any such demand shall not be used to introduce unilateral optionality or to convert this Contract into a cash-settled arrangement.
+
+  16.6 Regulatory and Reclassification Risk. The Parties intend that this Contract remain an OTC, physically deliverable forward under applicable U.S. law and regulation. The Parties shall administer performance, documentation, and any amendments so as not to introduce features inconsistent with a physical forward, including (without limitation) exchange execution, clearing, unilateral cash settlement rights, or economically equivalent optionality. Any amendment affecting delivery, settlement, or pricing shall be handled only in accordance with the Amendment clause (see Clause 15) and shall preserve the Parties’ intent to effect physical delivery.
+
+  16.7 Force Majeure and Supply Disruption. Agricultural production, logistics, and handling risks (including weather, flood, drought, disease, embargo, transportation interruption, and elevator/terminal outages) are allocated in accordance with the Force Majeure clause (see Clause 8). To the extent performance is excused or suspended under Clause 8, each Party bears its own consequential market exposure during the period of excuse or suspension, subject to the express remedies stated in Clauses 8, 9, and 10.

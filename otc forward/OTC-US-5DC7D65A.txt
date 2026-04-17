@@ -1,0 +1,237 @@
+
+AGRICULTURAL OTC FORWARD CONTRACT
+Contract ID: OTC-US-5DC7D65A
+Jurisdiction: USA
+Execution Venue: OTC
+Effective Date: 2026-03-15
+Maturity Date: 2026-06-28
+Commodity: Rice
+Buyer: Red River Grain Buyers LLC
+Seller: American Harvest Farms LLC
+
+1. Parties  
+  1.1 Party Details  
+    (a) Seller: American Harvest Farms LLC, a limited liability company organized under the laws of the State of Arkansas, USA (“Seller”).  
+    (b) Buyer: Red River Grain Buyers LLC, a limited liability company organized under the laws of the State of Texas, USA (“Buyer”).  
+    (c) Seller and Buyer are each a “Party” and together the “Parties”. This Contract (OTC-US-5DC7D65A) is executed bilaterally in the over-the-counter market and contemplates physical delivery of rice by Seller to Buyer on the dates and at the location(s) to be specified under Clause 4 (Delivery) and physical settlement under Clause 5 (Settlement).  
+
+  1.2 Contract Dates  
+    The effective date of this Contract is 2026-03-15, and the maturity date is June 28, 2026.
+
+2. Commodity  
+  2.1 Commodity Specification  
+  The commodity under this Agricultural OTC Forward Contract (OTC-US-5DC7D65A) is rice, being U.S.-origin long‑grain milled white rice (enriched), USDA Grade No. 2 or better, crop year 2025/2026, sound, sweet, and free from abnormal odors, live insects, and infestation. Contract quantity is 500 MT (five hundred metric tonnes) with quantity tolerance of (i) underfill: 2.0% and (ii) overfill: 2.0%, in each case at the Contract Price for the actual delivered quantity accepted in accordance with Clause 7.
+
+  2.2 Quality Parameters  
+  Quality shall conform to the following parameters, determined on a representative sample in accordance with Clause 7: moisture content not exceeding 14.0% (w/w); foreign matter not exceeding 0.50% (w/w); damaged kernels not exceeding 2.0% (w/w); broken kernels not exceeding 15.0% (w/w); chalky kernels not exceeding 6.0% (w/w); and milling degree typical of U.S. long‑grain milled white rice. Packaging shall be in new, clean, food‑grade polypropylene woven bags of 50 KG net each (±0.5%), plainly marked with commodity, grade, crop year, lot identification, and Seller name.
+
+3. Pricing and Payment
+
+  3.1 Price and Pricing Method  
+  The Parties agree a fixed forward price of USD 19.85 per cwt (hundredweight) for the Commodity. The total contract quantity is 2,000 cwt of U.S. long‑grain milled rice, 4% broken, with a quantity tolerance of ±2% (i.e., Seller shall deliver and Buyer shall take delivery of not less than 1,960 cwt and not more than 2,040 cwt), priced at the same unit price. The price is for physical delivery only and is not subject to mark‑to‑market, daily settlement, or any exchange-clearing mechanism. Any taxes, duties, assessments, or similar governmental charges imposed on the sale of the Commodity (excluding taxes on a Party’s net income) shall be allocated in accordance with the Delivery terms set out in Clause 4.
+
+  3.2 Invoicing and Payment Terms  
+  Seller shall issue an invoice to Buyer for the delivered quantity (as evidenced by the applicable delivery weight documentation under Clause 4) promptly following completion of delivery, and in any event within two (2) Business Days after the delivery date. Buyer shall pay the invoiced amount by wire transfer in immediately available funds to the account designated in writing by Seller, Net five (5) Business Days after Buyer’s receipt of Seller’s invoice, with payment obligation triggered by completed physical delivery to the discharge location in accordance with Clause 4. Payment shall be made in USD. Each Party shall bear its own bank charges; any intermediary bank fees shall be for Buyer’s account.
+
+  3.3 Late Payment  
+  Any amount not paid when due shall accrue interest from (and including) the due date to (but excluding) the date of actual payment at a rate equal to SOFR (overnight) + 3.50% per annum, calculated on an actual/365 basis, compounded monthly, or, if such rate is not permitted under applicable law, the maximum rate permitted by applicable law.
+
+4. Delivery
+
+  4.1 Incoterm  
+  Delivery shall be DAP (Incoterms® 2020) to the Discharge Location specified in Clause 4.3.
+
+  4.2 Delivery Method  
+  Physical delivery is mandatory. Seller shall deliver, and Buyer shall take delivery of, the Rice in the Contract Quantity of 500 MT with an underfill tolerance of 2.0% and an overfill tolerance of 2.0%, in each case measured on certified scale weights at destination. The Rice delivered shall conform to the contract quality specification (including, at a minimum, moisture not exceeding 14.0% by weight, foreign matter not exceeding 1.0% by weight, damaged kernels not exceeding 2.0% by weight, and red/other discolored kernels not exceeding 1.0% by weight).
+
+  4.3 Locations  
+  Load Location: Seller’s facility, Stuttgart, Arkansas, USA.  
+  Discharge Location: Buyer’s receiving elevator, Red River Grain Buyers LLC, 2200 Grain Terminal Road, Shreveport, Louisiana 71101, USA.
+
+  4.4 Delivery Window  
+  Delivery shall occur during the period from 10/06/2026 to 28/06/2026 (inclusive). The Parties shall cooperate in good faith to schedule deliveries within such window, and neither Party may unreasonably withhold or delay agreement on reasonable delivery appointments consistent with normal receiving and loading hours at the relevant locations.
+
+  4.5 Mode of Transport  
+  Mode of transport shall be road (food-grade bulk trucks or, if bagged, enclosed trailers). Seller shall be responsible for arranging and paying for carriage to the Discharge Location consistent with DAP (Incoterms® 2020). Title and risk of loss shall pass in accordance with the applicable Incoterm and, for the avoidance of doubt, not by reference to any exchange, clearinghouse, or daily mark-to-market mechanism.
+
+  4.6 Delivery Documentation  
+  At or promptly following delivery, Seller shall provide customary shipping documentation reasonably required for receipt and inventorying at the Discharge Location, including a bill of lading (or equivalent carrier receipt), delivery ticket(s), and a certificate of analysis or mill/lot certificate evidencing compliance with the quality specification stated in Clause 4.2, each identifying Contract ID OTC-US-5DC7D65A.
+
+5. Settlement
+
+  5.1 Settlement Type  
+  Settlement of this Contract (OTC-US-5DC7D65A) shall be by physical delivery only. Each Party’s obligations are absolute and bilateral: Seller shall deliver, and Buyer shall take delivery of, the Commodity (rice) in the contract quantity of 500 MT with a quantity tolerance of Underfill: 2% and Overfill: 2%, and in conformity with the applicable quality specifications (including, at a minimum, moisture not exceeding 14.0% by weight, foreign matter not exceeding 1.0% by weight, damaged grain not exceeding 2.0% by weight, and being sound, merchantable, and fit for ordinary commercial use), in each case as determined in accordance with the inspection and acceptance mechanics set out in Clause 7 (Inspection). Cash settlement, set-off in lieu of delivery, or any election by either Party to avoid delivery is not permitted except to the extent expressly provided as a remedy following an Event of Default under Clause 9 (Default and Remedies).
+
+  5.2 Settlement Cycle  
+  Settlement shall occur by completion of physical delivery within the Delivery Window specified in Clause 4 (Delivery), with final settlement completed upon (i) transfer of title and risk in accordance with Clause 4, and (ii) Buyer’s payment of the invoiced Contract Price in accordance with Clause 3 (Pricing and Payment). The Parties intend that delivery and payment be performed as a commercial merchandising transaction and not as a financially-settled derivative.
+
+  5.3 Settlement Price Reference  
+  The settlement price for purposes of invoicing and final settlement shall be the Contract Price determined under Clause 3 (Pricing and Payment), and no mark-to-market, daily revaluation, or exchange-referenced settlement process shall apply.
+
+6. Margin
+  6.1 Margin and Collateral Parameters.
+  The Parties agree that this Transaction is a bilateral, physically deliverable forward and is not subject to any exchange or clearinghouse margining arrangement. To support performance of the Parties’ respective physical delivery and payment obligations under Clause 4 (Delivery) and Clause 5 (Settlement), the following collateral terms apply: (a) Margin type: initial; (b) Margin calculation: a one-time initial margin amount equal to 5.0% of the estimated Contract Value (being the Contract Price multiplied by the Contract Quantity), calculated as of the Effective Date (15 March 2026) using the Contract Price specified under Clause 3 (Pricing and Payment); (c) Collateral type: USD cash (same-day available funds) or U.S. Treasury Bills with remaining maturity of not more than 180 days, valued at 100% of face for cash and at mid-market price (less a 2.0% haircut) for Treasury Bills; (d) Margin frequency: one-time (no daily margining and no mark-to-market variation margin).
+
+  6.2 Delivery, Control and Substitution.
+  Initial margin shall be delivered by the Buyer to the Seller within two (2) U.S. Business Days after the Effective Date, to such account and with such delivery instructions as the Seller reasonably designates in writing. Title to posted collateral shall remain with the posting Party, subject to the receiving Party’s first-priority security interest for purposes of securing the posting Party’s obligations under this Contract. Substitution of eligible collateral is permitted only with the prior written consent of the receiving Party (not to be unreasonably withheld), provided the substituted collateral is of equal or greater value (after haircuts) on the date of substitution.
+
+  6.3 Return of Margin.
+  Subject to Clause 6.4, the Seller shall return the initial margin (together with any Treasury Bills in kind, as applicable) to the Buyer within three (3) U.S. Business Days after the later of (i) completion of physical delivery and acceptance in accordance with Clause 4 (Delivery) and Clause 7 (Inspection), and (ii) the Seller’s receipt of payment in full in accordance with Clause 3 (Pricing and Payment) and Clause 5 (Settlement).
+
+  6.4 Set-off and Application Upon Non-Performance.
+  If an Event of Default or other failure to perform occurs and is continuing, the non-defaulting Party may, after giving notice, apply the posted collateral (after liquidation of any non-cash collateral in a commercially reasonable manner) to satisfy any amounts due and owing or damages recoverable under Clause 9 (Default and Remedies), with any surplus returned promptly to the posting Party. Any shortfall shall remain payable by the defaulting Party in accordance with Clause 9 (Default and Remedies).
+
+7. Inspection
+
+  7.1 Inspection Right and Stage  
+  Buyer shall have the right to inspect and test the Rice at multiple stages, namely (i) at loading at Seller’s load location and (ii) post-delivery at the discharge location specified in Clause 4 (Delivery). Seller shall provide reasonable access, safe sampling conditions, and such cooperation as is customarily required to permit inspection without undue interference with loading or receiving operations.
+
+  7.2 Quality Standard and Parameters  
+  The Rice shall conform to the contract specification and shall, at a minimum, meet the quality parameters as specified in Clause 2. Sampling shall be representative and taken in accordance with customary U.S. grain sampling practices for bulk or bagged rice, as applicable to the delivery method under Clause 4 (Delivery).
+
+  7.3 Inspector; Sampling and Test Method; Certificates  
+  Unless the Parties otherwise agree in writing for a particular shipment, inspection and grading shall be performed by an independent, nationally recognized agricultural commodities inspection service mutually acceptable to Buyer and Seller (the “Inspector”). The Inspector shall determine the sampling protocol and the analytical methods used, acting reasonably and consistently with its published procedures. The Inspector’s certificate of analysis/grade issued for the relevant inspection stage shall be provided promptly to both Parties.
+
+  7.4 Costs  
+  Inspection costs for the at-loading inspection shall be borne by Seller; inspection costs for the post-delivery inspection shall be borne by Buyer. If any lot is determined to be non-conforming, the reasonable costs of the inspection(s) evidencing such non-conformance shall be reimbursed by the non-conforming Party to the conforming Party within five (5) Business Days of invoice.
+
+  7.5 Finality of Results; Dispute Re-Test  
+  The Inspector’s results shall be final and binding absent manifest error or timely re-test request. If either Party disputes the results, it shall notify the other Party in writing within two (2) Business Days after receipt of the applicable certificate and may request a re-test by the same Inspector or, if unavailable, a mutually acceptable alternate inspector. Any re-test shall use retained samples where available; if retained samples are not available, the original results shall stand.
+
+  7.6 Non-Conformance and Remedies  
+  If the Rice fails to meet the quality parameters in Clause 7.2, Buyer’s remedies shall be limited to one or more of the following, as applicable to the nature and extent of the non-conformance: rejection of the non-conforming lot(s); replacement with conforming Rice within the delivery window specified in Clause 4 (Delivery) (or, if the delivery window has expired, as otherwise agreed in writing by both Parties); a mutually agreed price adjustment reflecting the diminution in value; and/or damages as provided in Clause 9 (Default and Remedies). Any rejection shall be communicated promptly and, in any event, no later than three (3) Business Days after Buyer receives the post-delivery certificate (or, if earlier, after discovery of the non-conformance).
+
+8. Force Majeure
+
+  8.1 Definition and Scope  
+  “Force Majeure Event” means the occurrence, after the Effective Date (15 March 2026), of any event or circumstance beyond the reasonable control of the affected Party which, despite the exercise of commercially reasonable efforts, prevents or materially delays that Party’s performance of its obligations under this Contract, including: act of God; flood; drought; hurricane; tornado; earthquake; fire; lightning; epidemic or pandemic; war (declared or undeclared), invasion, terrorism, civil unrest or riot; sabotage; embargo; sanctions or other governmental restriction; expropriation; government order, quarantine, or closure of ports, roads, rail, bridges or waterways; labor strike or lockout not limited to the affected Party’s workforce; interruption or failure of utilities or communications; and, in respect of rice as an agricultural commodity, crop failure or material deterioration in crop condition at or upstream of the Seller’s supply chain caused by any of the foregoing. Force Majeure Event excludes: (i) changes in market price, basis, or availability of financing; (ii) the affected Party’s lack of funds; (iii) a Party’s ability to sell or purchase at a loss; and (iv) equipment breakdown or supplier failure that could have been avoided by reasonable maintenance, redundancy, or prudent procurement practices.
+
+  8.2 Notice and Mitigation  
+  The affected Party shall give the other Party written notice as soon as practicable, and in any event within two (2) Business Days after becoming aware of the Force Majeure Event, describing (a) the nature of the Force Majeure Event, (b) the obligations affected (including any delivery-related obligations under Clause 4 (Delivery) and physical settlement obligations under Clause 5 (Settlement)), (c) the expected duration, and (d) the mitigation steps being taken. The affected Party shall use commercially reasonable efforts to mitigate the effects of the Force Majeure Event, including sourcing, routing, storage, and logistics alternatives consistent with the Contract’s physical delivery structure, and shall provide reasonable periodic updates upon request.
+
+  8.3 Suspension; No Excuse of Payment for Performed Obligations  
+  To the extent performance is prevented or materially delayed by a Force Majeure Event, the affected Party’s corresponding obligations shall be suspended for the duration of the Force Majeure Event and only for so long as the Force Majeure Event continues to prevent or materially delay performance. Force Majeure shall not excuse or suspend any obligation to pay for Rice already delivered and accepted (or deemed accepted) pursuant to Clause 4 (Delivery) and Clause 7 (Inspection), nor any obligation to pay any undisputed invoice amounts that became due prior to the Force Majeure Event.
+
+  8.4 Delivery Deferment and Catch-Up Performance  
+  If a Force Majeure Event affects loading, shipment, transportation, receipt, or other delivery performance, the Parties shall in good faith agree a revised delivery schedule within the delivery window stated in Clause 4 (Delivery), or, if the Force Majeure Event prevents delivery within that window, as soon as reasonably practicable thereafter. Any deferment under this Clause 8.4 shall be solely to the extent required by the Force Majeure Event and shall not convert the transaction into cash settlement, netting, or any other non-physical performance.
+
+  8.5 Allocation; Partial Performance  
+  Where the Seller is affected and can deliver only part of the contract quantity due to a Force Majeure Event, the Seller shall allocate available conforming Rice among its similarly situated customers in a fair and reasonable manner, and shall deliver to Buyer the allocated quantity. Buyer shall accept and pay for any conforming partial delivery in accordance with Clause 4 (Delivery), Clause 5 (Settlement), and Clause 7 (Inspection), without prejudice to the balance remaining suspended under this Clause 8.
+
+  8.6 Prolonged Force Majeure; Termination by Mutual Agreement Only  
+  If a Force Majeure Event continues for thirty (30) consecutive days and materially prevents performance of a material obligation under this Contract, the Parties shall meet promptly (in person or by teleconference) to consider practicable alternatives to complete physical delivery, including revised routing, split deliveries, or adjusted scheduling. Any termination on account of Force Majeure shall occur only by written agreement of both Parties; neither Party shall have a unilateral right to terminate this Contract solely due to a Force Majeure Event.
+
+  8.7 No Waiver; Preservation of Physical Delivery  
+  The invocation of Force Majeure under this Clause 8 is not a waiver of any right or remedy for non-performance not caused by the Force Majeure Event. The Parties confirm that this Contract contemplates physical delivery and physical settlement (see Clause 4 (Delivery) and Clause 5 (Settlement)), and nothing in this Clause 8 permits unilateral substitution of cash settlement or any mechanism resembling exchange-style close-out or daily margining.
+
+9. Default and Remedies  
+  9.1 Events of Default  
+    (a) Failure by Seller to make available for loading and deliver, or failure by Buyer to take delivery of, the Rice in accordance with Clause 4 (Delivery) and Clause 5 (Settlement), and such failure is not cured within two (2) Business Days after written notice from the non-defaulting party specifying the failure.  
+    (b) Failure by Buyer to pay any amount when due under Clause 3 (Pricing and Payment), not cured within three (3) Business Days after written notice.  
+    (c) Any representation or statement made by a party in connection with this Contract (OTC-US-5DC7D65A) proves to have been materially incorrect when made and remains materially adverse to the other party’s performance expectations after five (5) Business Days following written notice and a reasonable opportunity to cure to the extent capable of cure.  
+    (d) Insolvency Event: a party (i) becomes unable to pay its debts as they fall due, (ii) makes a general assignment for the benefit of creditors, (iii) commences or has commenced against it any proceeding under any bankruptcy, insolvency, reorganization or similar law and such proceeding is not dismissed within thirty (30) days, or (iv) has a receiver, trustee or similar official appointed over all or substantially all of its assets.
+
+  9.2 Notice; Cure; Mitigation  
+    Any notice of default must be in writing and must describe the Event of Default in reasonable detail. The non-defaulting party shall act in a commercially reasonable manner to mitigate losses and avoid unnecessary costs, without prejudice to its rights under this Clause 9.
+
+  9.3 Remedies for Delivery Default (Physical Performance Preserved)  
+    If Seller fails to deliver the Rice as required by Clause 4 (Delivery) and Clause 5 (Settlement), Buyer may, at its election by written notice given within five (5) Business Days after the end of the applicable delivery window stated in Clause 4, pursue one or more of the following remedies to the extent commercially reasonable: (i) require Seller to complete physical delivery as soon as practicable (specific performance), (ii) procure replacement rice of comparable grade and quality parameters specified in Clause 2 (Commodity) for the same delivery point described in Clause 4 and recover from Seller the reasonable, documented incremental cost of cover (including reasonable transportation differentials to the discharge location), and/or (iii) recover direct damages reasonably incurred as a result of the non-delivery. Buyer shall not be entitled to convert this Contract to cash settlement or any mark-to-market close-out by reason of Seller’s non-delivery.
+
+  9.4 Remedies for Failure to Take Delivery  
+    If Buyer fails to take delivery or accept tender in accordance with Clause 4 (Delivery) and Clause 7 (Inspection), Seller may, by written notice, (i) reschedule a single delivery attempt within the delivery window (if time remains) on commercially reasonable terms, and/or (ii) resell the Rice in a commercially reasonable manner and recover from Buyer Seller’s direct losses, including reasonable storage, handling, and resale costs, and any shortfall between the Contract price under Clause 3 and the net resale proceeds, in each case less costs avoided. Seller shall not be entitled to impose any daily margining, variation margin, or similar futures-style payment mechanics.
+
+  9.5 Remedies for Payment Default  
+    If Buyer fails to pay when due under Clause 3 (Pricing and Payment), Seller may suspend further performance (including shipment and delivery obligations) until payment is received, and may charge interest on overdue amounts at the lesser of (i) one and one-half percent (1.5%) per month, or (ii) the maximum rate permitted under applicable law, accruing from the due date to the date of actual payment. Suspension under this Clause 9.5 does not relieve either party of its continuing obligation to effect physical delivery and receipt once the payment default is cured within the applicable cure period.
+
+  9.6 Set-off  
+    To the extent permitted by applicable law, the non-defaulting party may set off any undisputed amounts owed to it under this Contract against any undisputed amounts it owes to the defaulting party under this Contract, provided that set-off shall not be used to create, evidence, or implement a cash-settled substitute for the physical delivery and receipt obligations set out in Clause 4 (Delivery) and Clause 5 (Settlement).
+
+  9.7 Costs; Attorneys’ Fees  
+    The defaulting party shall reimburse the non-defaulting party for reasonable, documented out-of-pocket costs and expenses (including reasonable attorneys’ fees) incurred in enforcing its rights under this Clause 9, including costs of cover, storage, handling, inspection, and transportation to the discharge location described in Clause 4, to the extent such costs were reasonably incurred and not otherwise recovered.
+
+  9.8 No Waiver; Cumulative Rights  
+    No failure or delay by either party in exercising any right under this Clause 9 operates as a waiver. The rights and remedies in this Clause 9 are cumulative and in addition to any rights available under applicable law, subject to the express limitations in this Contract preserving physical settlement under Clause 5 (Settlement).
+
+10. Termination
+
+  10.1 Termination Events  
+  This Contract (OTC-US-5DC7D65A) may be terminated prior to the Maturity Date (June 28, 2026) only upon the occurrence of any of the following events (each, a “Termination Event”): (a) a Force Majeure event continuing beyond any applicable continuation period and giving rise to termination in accordance with Clause 8; (b) an Event of Default occurring and continuing after any applicable notice and cure period, in accordance with Clause 9; or (c) a change in applicable law or governmental action occurring after the Effective Date (15 March 2026) that makes the physical delivery and receipt of the rice unlawful for both Parties or renders performance impossible despite commercially reasonable efforts to obtain any required permit, license, or authorization.
+
+  10.2 Notice and Effective Time  
+  The Party asserting a Termination Event shall give the other Party written notice describing the Termination Event in reasonable detail and stating the proposed effective date of termination (the “Termination Effective Date”), which shall be not less than five (5) Business Days after such notice, except where earlier termination is required by law. Termination shall be effective at 5:00 p.m. New York time on the Termination Effective Date.
+
+  10.3 Termination Settlement (Physical Delivery Preserved)  
+  Upon termination, the Parties shall remain obligated to effect physical delivery and receipt of the Commodity as provided in Clauses 4 and 5 to the extent any portion of the delivery obligation can lawfully and practically be performed within the Delivery Window specified in Clause 4, and the Parties shall cooperate in good faith to implement such delivery (including reasonable adjustments to scheduling and logistics consistent with Clause 4). Only to the extent that, due solely to the Termination Event, physical delivery of any undelivered portion cannot be lawfully completed within such Delivery Window, the undelivered portion shall be cancelled and the non-defaulting (or unaffected) Party shall be entitled to recover its direct, reasonable, and documented out-of-pocket costs and losses resulting from such cancellation, excluding any mark-to-market, daily settlement, or variation margin concept, and excluding consequential, special, or punitive damages.
+
+  10.4 Accrued Obligations; No Optionality  
+  Termination shall not affect (a) any payment obligation that has accrued due under Clause 4 prior to the Termination Effective Date, (b) any rights or remedies arising from a breach occurring prior to the Termination Effective Date, or (c) any inspection, rejection, or quality-related rights with respect to any rice delivered prior to termination as contemplated by Clause 7. The Parties acknowledge that termination rights under this Clause 10 arise only upon a Termination Event and do not create any unilateral right to terminate at will or any option-like feature.
+
+  10.5 Documentation and Close-Out Statement  
+  Within ten (10) Business Days after the Termination Effective Date, the Party claiming amounts due under Clause 10.3 shall deliver a written statement itemizing the amounts claimed and supporting documentation reasonably sufficient to evidence such amounts. Any undisputed amount shall be paid within five (5) Business Days after receipt of such statement; disputed amounts shall be addressed in accordance with Clause 13.
+
+11. Regulatory Compliance
+
+  11.1 Forward Character; Physical Delivery. The Parties enter into this transaction as a bona fide, bilateral OTC forward contract for the commercial purchase and sale of rice, and not as a futures, swap or option. Settlement shall be by physical delivery only, as further set out in Clause 5 (Settlement) and Clause 4 (Delivery), and neither Party has any right to elect cash settlement or otherwise avoid delivery other than by mutual written agreement pursuant to Clause 15 (Amendment). The Contract Quantity is 500 MT of rice, with an allowable delivery tolerance of underfill up to 2.0% and overfill up to 2.0% (i.e., 490–510 MT), and the rice shall conform to the agreed quality specification, including (at minimum) moisture not exceeding 14.0% by weight, foreign matter not exceeding 1.0% by weight, and damaged kernels not exceeding 2.0% by weight, as applied through the inspection and acceptance mechanics in Clause 7 (Inspection).
+
+  11.2 No Unilateral Optionality. The Parties confirm that this transaction contains no unilateral optionality (including any put, call or cash-settlement option, or any unilateral right to extend, shorten or terminate for economic convenience). Any variation, waiver or restructuring that could introduce optionality, convert the pricing into mark-to-market, or change the settlement method shall be effective only if agreed in writing by both Parties in accordance with Clause 15 (Amendment).
+
+  11.3 OTC Execution; No Clearing; No Exchange-Style Margining. This transaction is executed bilaterally in the OTC market and is not executed on, and shall not be submitted to, any exchange, swap execution facility or designated contract market for trading or clearing. Any collateral or credit support, if agreed between the Parties, shall be bilateral and non-cleared and shall not require, and shall not operate as, daily variation margining or any exchange-style mark-to-market process; the Parties’ margin and collateral arrangements (if any) are governed by Clause 6 (Margin).
+
+  11.4 Compliance with Applicable Law; Cooperation. Each Party shall comply with all applicable U.S. federal, state and local laws and regulations relating to the negotiation, execution, performance, delivery, receipt, storage, transportation and payment for the rice under this Agreement, including applicable commodities, anti-fraud, anti-manipulation, sanctions, and anti-money laundering laws. Each Party shall, upon reasonable request, provide customary information and certifications reasonably necessary for the other Party to demonstrate compliance with such laws in connection with this transaction, provided that no Party shall be required to disclose privileged or competitively sensitive information beyond what is reasonably required for such purpose.
+
+12. Governing Law  
+  12.1 Governing Law. This Contract (OTC-US-5DC7D65A) and any non-contractual obligations arising out of or relating to it shall be governed by and construed in accordance with the laws of the State of New York, without giving effect to any choice of law or conflict of laws rule or provision that would cause the application of the laws of any other jurisdiction.
+
+13. Dispute Resolution
+
+13.1 Good-Faith Negotiation  
+Any dispute, controversy or claim arising out of or relating to this Contract (including any question regarding its existence, validity, interpretation, performance, breach or termination) (a “Dispute”) shall first be referred to a senior commercial representative of each Party for good-faith negotiations. Either Party may give written notice describing the Dispute in reasonable detail; the Parties shall meet (in person or by video conference) within ten (10) Business Days after such notice and shall continue negotiations for a further fifteen (15) Business Days unless resolved earlier.
+
+13.2 Mediation  
+If the Dispute is not resolved under Clause 13.1, either Party may submit the Dispute to non-binding mediation administered by JAMS in the United States. The mediation shall be conducted in English, at Dallas, Texas (or such other location as the Parties may agree in writing), and shall commence within thirty (30) days after a written request for mediation. Each Party shall bear its own costs and shall share the mediator’s fees equally.
+
+13.3 Arbitration  
+If the Dispute is not resolved by mediation under Clause 13.2 within forty-five (45) days after the mediator is appointed (or such longer period as the Parties agree in writing), the Dispute shall be finally resolved by binding arbitration administered by JAMS in accordance with the JAMS Comprehensive Arbitration Rules and Procedures then in effect. The seat (legal place) of arbitration shall be Dallas, Texas; the arbitration shall be conducted in English before three (3) arbitrators, with each Party appointing one arbitrator and the two appointed arbitrators selecting the chair. The arbitrators shall have authority to award any relief available at law or in equity consistent with this Contract, including specific performance to compel physical delivery and acceptance in accordance with Clause 4 (Delivery) and Clause 5 (Settlement), and monetary damages; however, the arbitrators shall not award punitive or exemplary damages except to the extent such damages are not waivable under applicable law.
+
+13.4 Interim Measures; Continued Performance  
+A Party may seek temporary, preliminary or injunctive relief (including an order to preserve goods, documents, or evidence, or to maintain the status quo pending delivery) from any court of competent jurisdiction without waiving Clause 13.3. Pending final resolution, the Parties shall continue to perform their undisputed obligations, including cooperation necessary to effect physical delivery and related documentation under Clause 4 (Delivery) and Clause 5 (Settlement).
+
+13.5 Confidentiality  
+The existence of a Dispute and all negotiations, mediations, arbitral proceedings, submissions, evidence and awards shall be kept confidential by the Parties, except to the extent disclosure is required to enforce an award, comply with applicable law or regulation, respond to a competent governmental inquiry, or to a Party’s auditors, insurers, lenders, or legal counsel under customary confidentiality undertakings.
+
+13.6 Governing Law; Time Bar  
+This Clause 13 and any Dispute shall be governed by the governing law specified in Clause 12 (Governing Law). No arbitration may be commenced more than two (2) years after the date the claimant knew or reasonably should have known of the facts giving rise to the Dispute, except where a longer period is required by non-waivable law.
+
+14. Assignment
+
+  14.1 Permitted Transfers; Consent. Neither Party may assign, transfer or otherwise dispose of (whether by operation of law or otherwise) any of its rights or obligations under this Contract (OTC-US-5DC7D65A) without the prior written consent of the other Party; provided that (a) either Party may, without such consent, create or grant a security interest over its receivables arising under this Contract to a financing bank or other secured creditor in the ordinary course of financing, and (b) any permitted assignment of a right to receive payment shall not purport to assign or transfer any obligation to make or take physical delivery under this Contract.
+
+  14.2 Novation; No Release. Any transfer of obligations (including any obligation to deliver or accept delivery of the Rice as contemplated by Clauses 5 (Settlement) and 4 (Delivery)) shall be effective only by novation in a written agreement executed by Seller, Buyer and the proposed transferee, and shall not release the transferring Party from any liability or obligation unless the non-transferring Party expressly agrees in writing to such release.
+
+  14.3 Conditions to Consent. A Party may condition its consent to any proposed assignment or novation on (i) completion of a reasonable credit assessment of the proposed transferee, (ii) receipt of customary “know-your-counterparty” information, and (iii) the proposed transferee’s written assumption of all transferred obligations and agreement to be bound by this Contract.
+
+  14.4 Effect on Physical Delivery; No Optionality Created. No assignment or novation may (i) convert, replace or supplement the Parties’ physical delivery settlement with any cash-settlement feature, (ii) introduce any unilateral right or option to avoid performance, or (iii) require any exchange or clearing arrangement, in each case as further reflected in Clauses 5 (Settlement) and 4 (Delivery).
+
+15. Amendment
+
+  15.1 Form and Consent  
+  The terms of this Agricultural OTC Forward Contract (OTC-US-5DC7D65A) may be amended, modified, supplemented or waived only by a written instrument expressly stated to be an amendment to this Contract, executed by duly authorized representatives of both Red River Grain Buyers LLC and American Harvest Farms LLC; no course of dealing, email chain lacking signature blocks, or oral agreement shall amend this Contract.
+
+  15.2 Material Terms; Forward Classification  
+  Any amendment that changes (i) the commodity description, grade/specification or other quality parameters (as set out in Clause 2), (ii) the Contract Quantity (including its agreed tolerance) or unit (Clause 2), (iii) the delivery method, delivery locations, Incoterm (if any), mode of transport, or delivery window (Clause 4), (iv) the settlement type or any provision that would permit cash settlement other than as expressly permitted under Clause 5, or (v) the pricing method, price reference, currency or payment terms (Clause 3), shall be deemed a material amendment and shall be effective only if it preserves the Parties’ bilateral obligation to make and take physical delivery of rice in accordance with Clauses 4 and 5 and does not introduce unilateral optionality.
+
+  15.3 Effective Time; No Retroactive Economic Effect  
+  Unless the Parties expressly agree in the same signed amendment to a different effective time, an amendment shall take effect at 11:59 p.m. New York time on the date of the last signature to such amendment, and no amendment shall retroactively alter the economic terms applicable to any rice already delivered or tendered for delivery, or any invoice issued, under Clauses 3, 4 and 5.
+
+  15.4 Regulatory and Operational Notice  
+  Where an amendment is material within the meaning of Section 15.2, each Party shall, promptly after execution, update its internal books and records and any required regulatory reporting for OTC commodity forwards applicable to it; neither Party shall implement such amendment operationally (including scheduling, shipping instructions, or invoicing) until both Parties have exchanged a fully executed copy.
+
+16. Risk
+
+The Parties acknowledge and agree that this Contract (OTC-US-5DC7D65A) is entered into on a bilateral OTC basis for the commercial purchase and sale of Rice with mandatory physical delivery and receipt, and not for cash settlement, netting, exchange trading, or clearing. Each Party bears its own market and price risk between the Effective Date (15 March 2026) and the Maturity Date (June 28, 2026), subject to the fixed or formula pricing and payment mechanics set out in Clause 3 (Pricing and Payment), and without daily variation margining or any margining features that would replicate futures-style mark-to-market.
+
+Risk of loss of, and title to, the Rice, together with allocation of transport, loading/unloading, and location-specific risks, are as provided in Clause 4 (Delivery) and the applicable Incoterm stated therein. The Seller remains responsible for delivering the contract quantity of rice (Five hundred (500) MT, with quantity tolerance of underfill up to 2.0% and overfill up to 2.0%, at Seller’s election within such tolerance) within the delivery window specified in Clause 4, and the Buyer remains responsible for taking delivery at the discharge location specified in Clause 4, in each case in accordance with the inspection and acceptance framework in Clause 7 (Inspection). For avoidance of doubt, no Party has any unilateral right to elect cash settlement, to extend or defer delivery, or to terminate this Contract other than as expressly provided in Clause 10 (Termination) and Clause 9 (Default and Remedies).
+
+Quality and condition risks are allocated as follows: the Seller bears the risk that the Rice tendered fails to conform to the contract specification at the relevant inspection point(s) under Clause 7, with any rejection, replacement, price adjustment, or damages remedies to be pursued only in accordance with Clause 7 and Clause 9, as applicable.
+
+Each Party bears its own credit and performance risk of the other Party, and the sole contractual mitigants are those expressly set out in Clause 6 (Margin) (if any), Clause 9 (Default and Remedies) and Clause 10 (Termination). No provision of this Contract shall be construed to require, permit, or contemplate clearing through any clearing organization or exchange, or the posting of daily margin, and the Parties shall administer this Contract so as to preserve its character as a physically-deliverable OTC forward.

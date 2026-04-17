@@ -1,0 +1,255 @@
+
+AGRICULTURAL OTC FORWARD CONTRACT
+Contract ID: OTC-US-8B57C3D5
+Jurisdiction: USA
+Execution Venue: OTC
+Effective Date: 2026-03-19
+Maturity Date: 2026-05-21
+Commodity: Corn
+Buyer: Heartland Commodity Buyers Inc
+Seller: Dakota Grain Producers LLC
+
+1. Parties  
+  1.1 Contracting Parties  
+    This Agricultural OTC Forward Contract (Contract ID: OTC-US-8B57C3D5) is entered into and becomes effective as of 19 March 2026 (the “Effective Date”) by and between: (a) Dakota Grain Producers LLC, a United States entity, as seller (the “Seller”); and (b) Heartland Commodity Buyers Inc, a United States entity, as buyer (the “Buyer”). The Seller and the Buyer are each a “Party” and together the “Parties”.  
+
+  1.2 Roles and Delivery Commitment  
+    The Parties enter into this contract as principal-to-principal counterparties in a bilateral, off-exchange transaction. The Seller shall sell and physically deliver, and the Buyer shall purchase and physically take delivery of, the corn described in Clause 2 (Commodity) and delivered in accordance with Clause 4 (Delivery), with final performance no later than May 21, 2026 (the “Maturity Date”). Each Party’s obligations are firm and reciprocal and are not subject to any unilateral election, cash-settlement alternative, or exchange or clearing-house performance.
+
+2. Commodity
+
+  2.1 Identification  
+  The Commodity under this Agricultural OTC Forward Contract (OTC-US-8B57C3D5) is corn (Zea mays), U.S. origin, crop year 2025/2026.
+
+  2.2 Quantity and Unit  
+  Seller shall sell and deliver, and Buyer shall purchase and receive, 50,000 BU of corn, with a delivery quantity tolerance of (i) underfill up to 2.0% and (ii) overfill up to 2.0%, in each case at Seller’s election within such tolerance; the unit of measure is U.S. bushels (BU).
+
+  2.3 Grade and Quality Parameters  
+  Unless otherwise agreed in writing by both Parties, the corn shall be U.S. No. 2 Yellow Corn meeting the following quality parameters at time of delivery: moisture not more than 15.0% (percent by weight); foreign material not more than 3.0% (percent by weight); damaged kernels total not more than 5.0% (percent by weight), of which heat-damaged kernels not more than 0.2% (percent by weight); test weight not less than 54.0 lb/bu; and free from live insects and objectionable odors. Any determination of compliance with these parameters shall be made in accordance with the inspection and testing mechanics set out in Clause 7 (Inspection).
+
+3. Pricing and Payment  
+  3.1 Price Basis  
+  The Parties agree a fixed forward price of USD 4.72 per bushel for No. 2 Yellow Corn (as specified in Clause 2 (Commodity)), applied to the delivered quantity of 50,000 BU with an allowable tolerance of underfill up to 2.0% and overfill up to 2.0%, as finally determined at delivery in accordance with Clause 7 (Inspection) and accepted at the discharge location specified in Clause 4 (Delivery). The fixed price is for physical delivery only and is not subject to mark-to-market, daily settlement, or any exchange-style price adjustment.
+
+  3.2 Invoicing and Payment Mechanics  
+  Seller shall issue an invoice to Buyer for the Contract Price multiplied by the accepted delivered quantity (net bushels) promptly following completion of delivery and acceptance under Clause 4 (Delivery) and Clause 7 (Inspection), and in any event no later than two (2) Business Days after such acceptance. Buyer shall pay the invoiced amount by wire transfer in immediately available funds in USD to the account designated by Seller on the invoice, on a net seven (7) days basis after Buyer’s receipt of a correctly rendered invoice (payment trigger: invoice issued following delivery and acceptance).
+
+  3.3 Taxes; Deductions; Allocation  
+  Each Party shall bear and pay its own taxes arising from its performance under this Contract; Buyer shall not withhold or deduct from any payment except to the extent required by applicable law, in which case Buyer shall (i) timely remit the withheld amount to the appropriate taxing authority and (ii) provide Seller reasonable evidence of such remittance.
+
+  3.4 Late Payment  
+  Any amount not paid when due shall accrue interest from (and including) the due date to (but excluding) the date paid at a rate equal to the prime rate published by The Wall Street Journal (U.S.) plus two percent (2.00%) per annum, compounded monthly, or the maximum rate permitted by applicable law if lower. Interest is payable on demand and is without prejudice to any other rights or remedies available under Clause 9 (Default and Remedies).
+
+4. Delivery
+
+  4.1 Delivery Method and Incoterm  
+  Physical delivery is mandatory. Delivery shall be made DAP (Incoterms® 2020) to the Discharge Location specified in Clause 4.2, with delivery effected by tender of the Corn at the Discharge Location within the Delivery Window specified in Clause 4.3. Each Party’s delivery and receipt obligations are absolute, subject only to Force Majeure (as set out in Clause 8) and the Default and Remedies provisions (Clause 9). No Party may elect cash settlement in lieu of delivery.
+
+  4.2 Load Location and Discharge Location  
+  Load Location: Seller’s grain loading facility, 2100 Elevator Road, Fargo, North Dakota 58102, USA.  
+  Discharge Location: Heartland Commodity Buyers Inc receiving facility, 4550 River Terminal Drive, Davenport, Iowa 52802, USA.
+
+  4.3 Delivery Window  
+  Delivery shall occur during the period from May 11, 2026 through May 21, 2026 (inclusive). Seller shall provide Buyer not less than three (3) Business Days’ prior written notice of the proposed delivery date and estimated arrival time, and the Parties shall coordinate reasonable receiving appointments consistent with normal operating hours at the Discharge Location.
+
+  4.4 Mode of Transport  
+  Mode of transport shall be road (bulk hopper trucks), unless the Parties mutually agree in writing to rail. Seller shall arrange and pay for transportation to the Discharge Location consistent with DAP (Incoterms® 2020).
+
+  4.5 Quantity and Delivery Lots  
+  Seller shall deliver, and Buyer shall take delivery of, 50,000 BU of Corn, with a delivery tolerance of minus two percent (-2.0%) / plus two percent (+2.0%) at Seller’s election, measured by scale weights at the Discharge Location. Delivery may be made in commercially reasonable lots over the Delivery Window.
+
+  4.6 Title, Risk of Loss, and Delivery Documentation  
+  Title to, and risk of loss of, the Corn shall pass from Seller to Buyer upon delivery at the Discharge Location (DAP). Seller shall provide, at or promptly after delivery, a bill of lading (or equivalent carrier document), weight tickets, and such customary delivery documentation as reasonably required for Buyer’s receiving and inventory records.
+
+  4.7 Packaging, Condition, and Quality on Delivery  
+  Corn shall be delivered in bulk, sound, merchantable, and fit for ordinary feed and industrial use, and shall conform at delivery to the quality parameters as per Clause 2. Corn shall be free of live infestation and shall not be adulterated within the meaning of applicable U.S. federal or state law.
+
+  4.8 Delivery Failure  
+  Failure by Seller to deliver within the Delivery Window, or failure by Buyer to accept conforming delivery when tendered within the Delivery Window, shall constitute a breach to be addressed exclusively under Clause 9 (Default and Remedies), without converting this Contract into a cash-settled transaction.
+
+5. Settlement
+
+  5.1 Settlement Type  
+  Settlement under this Contract (OTC-US-8B57C3D5) shall be by physical delivery only. Each Party’s obligations are absolute and bilateral, and neither Party shall have any right or election to cash settle, offset, net, or otherwise convert performance into a financial payment other than payment of the Purchase Price in accordance with Clause 3.
+
+  5.2 Settlement Cycle  
+  Settlement shall occur on the Delivery Date (as determined under the delivery window and procedures set out in Clause 4) by (i) Seller’s tender of conforming Corn meeting the contract specification (including 50,000 BU, with a ±2% quantity tolerance) and (ii) Buyer’s acceptance and payment against delivery as provided in Clause 3. For settlement finality, delivery shall be deemed completed, and settlement effected, upon Buyer’s receipt at the discharge location specified in Clause 4 and execution (or deemed execution) of customary receiving documentation evidencing transfer of possession and title.
+
+  5.3 Settlement Price Reference  
+  The settlement amount payable by Buyer shall be the Purchase Price determined under Clause 3, and shall not be determined by, nor adjusted to reflect, any mark-to-market valuation, exchange settlement price, or clearinghouse methodology. No daily variation margin, daily settlement, or other futures-style settlement mechanics shall apply to this Contract.
+
+6. Margin
+  6.1 Margin and Collateral Mechanics
+    (a) Margin Type: initial.
+    (b) Margin Calculation: a one-time performance assurance amount equal to 5.0% of the estimated Contract Value (being the Contract Quantity multiplied by the Contract Price determined under Clause 3 (Pricing and Payment)).
+    (c) Collateral Type: USD cash by wire transfer to an account designated in writing by the receiving Party; no securities, letters of credit, or third-party guarantees.
+    (d) Margin Frequency: one-time (no daily margining; no mark-to-market or variation margin).
+
+  6.2 Posting, Timing and Return
+    The Buyer and the Seller shall each post the initial margin amount described in Clause 6.1 within two (2) Business Days after the Effective Date (March 19, 2026). Initial margin is posted solely to secure each Party’s respective obligations to make and take physical delivery and to pay the Contract Price pursuant to Clause 5 (Settlement) and Clause 4 (Delivery). Subject to set-off under Clause 6.3, each Party shall return the other Party’s initial margin within three (3) Business Days after completion of physical delivery and final payment (or, if earlier, following full and final resolution of any amounts expressly due between the Parties under this Contract).
+
+  6.3 Use; No Optionality; No Clearing
+    Initial margin may be applied only against (i) unpaid amounts properly due under Clause 3 (Pricing and Payment) and Clause 5 (Settlement), and/or (ii) documented, direct costs and damages finally determined to be payable by the defaulting Party under Clause 9 (Default and Remedies). Neither Party may demand additional margin or substitute a cash settlement in lieu of physical delivery by reason of market price movements. All margin and collateral arrangements under this Clause 6 are bilateral between the Parties and shall not be cleared, guaranteed, or administered by any clearing house, exchange, or central counterparty.
+
+  6.4 Interest; Custody
+    No interest shall accrue on posted initial margin. Each Party shall hold received initial margin as unsecured performance assurance and shall not be deemed a trustee, custodian, or fiduciary for the posting Party. Each Party may commingle received initial margin with its own funds, provided that such commingling shall not affect the receiving Party’s obligation to return an equivalent amount in USD when due under Clause 6.2.
+
+7. Inspection
+
+  7.1 Inspection Right and Stage  
+  Inspection is granted. The Buyer shall have the right to inspect and sample the Corn at multiple stages, including (i) at-loading at Seller’s load location and (ii) post-delivery at the delivery/discharge location specified in Clause 4 (Delivery), in each case for the purpose of confirming compliance with the contract quantity (being 50,000 BU, with a tolerance of 2% underfill and 2% overfill) and the quality specifications set out below.
+
+  7.2 Quality Standard and Test Parameters  
+  The quality standard reference is Clause 2. Sampling shall be representative and performed in accordance with generally accepted U.S. grain trade practices, using calibrated equipment and chain-of-custody procedures sufficient to support the test results.
+
+  7.3 Inspector; Certificates; Finality  
+  Inspection shall be performed by a Third_Party_Inspector mutually acceptable to the Parties (e.g., an independent grain inspection service customarily used at the relevant origin/destination). The inspector shall issue a certificate of grade/condition and weights, as applicable, promptly following sampling/testing. Finality of test results: true, except in the case of manifest error, fraud, or failure to follow the agreed sampling method, in which case either Party may request a re-test by a different mutually acceptable Third_Party_Inspector, with the re-test results being final.
+
+  7.4 Costs  
+  Inspection cost allocation: Shared. Each Party shall bear its own internal costs (including personnel and administrative time), and the Parties shall split the Third_Party_Inspector’s fees and reasonable out-of-pocket expenses equally, unless the Goods are determined to be non-conforming, in which case the Non-Defaulting_Party shall be reimbursed for such third-party inspection costs by the non-conforming Party.
+
+  7.5 Non-Conformance and Remedies  
+  Remedies available: Reject_Goods, Replacement, Price_Adjustment, Damages. If the Corn fails to conform to the quality specifications in Clause 7.2 at the applicable inspection stage, Buyer shall notify Seller with reasonable detail and supporting documentation within two (2) Business Days after receipt of the applicable certificate (or, if no certificate is issued, within two (2) Business Days after the relevant test results are available). The Parties shall act in good faith to mitigate loss and to preserve the physical-delivery character of this Contract. Buyer may (i) reject the non-conforming portion and require Seller to replace it with conforming Corn within the delivery window stated in Clause 4 (Delivery) (or, if time does not permit, as promptly as commercially reasonable), (ii) accept delivery with a mutually agreed price adjustment reflecting the demonstrated quality deviation, or (iii) claim damages for direct losses resulting from the non-conformance to the extent not otherwise remedied by replacement or price adjustment. Rejection shall not be exercised for immaterial deviations that do not materially impair ordinary feed use, provided Buyer is made whole through price adjustment.
+
+8. Force Majeure
+
+  8.1 Definition
+  “Force Majeure Event” means the occurrence, after the Effective Date (19 March 2026), of an event or circumstance beyond the reasonable control of the affected Party that, despite the exercise of commercially reasonable efforts, prevents or materially delays that Party’s performance of its obligations under this Contract, including: act of God; flood; drought; tornado; lightning; fire; earthquake; epidemic or quarantine restriction; war (declared or undeclared), terrorism, civil commotion or riots; sabotage; embargo; sanctions or other governmental action or restraint; injunction or court order; labor strike or lockout (excluding labor issues limited to the affected Party’s own workforce that could reasonably have been avoided); interruption or failure of rail, truck, fuel, or power supply; closure or inoperability of elevators, scales, or loadout facilities; and, for corn, material crop failure or quality deterioration in the Seller’s normal supply area attributable to abnormal weather or pest infestation. Force Majeure Event does not include (i) changes in market price, basis, or demand, (ii) the affected Party’s lack of funds or inability to obtain financing, (iii) the failure of a subcontractor or carrier except to the extent caused by a Force Majeure Event, or (iv) avoidable equipment breakdown arising from the affected Party’s failure to maintain equipment in accordance with prudent industry practice.
+
+  8.2 Notice and Mitigation
+  The affected Party shall give the other Party written notice as soon as practicable, and in any event within two (2) Business Days after becoming aware of the Force Majeure Event, describing the nature of the Force Majeure Event, the obligations affected (by reference to Clause 4 (Delivery) and Clause 5 (Settlement)), the estimated duration, and the steps being taken to mitigate. The affected Party shall use commercially reasonable efforts to overcome, remove, and mitigate the effects of the Force Majeure Event, including sourcing alternative transportation, routing, or loading arrangements consistent with the delivery method and locations specified in Clause 4 (Delivery), provided that the affected Party shall not be required to incur unreasonable or commercially impracticable expense.
+
+  8.3 Suspension; Extension of Time (No Optionality)
+  To the extent and for the duration that performance is prevented or materially delayed by a Force Majeure Event, the affected Party’s performance of the impacted obligation is suspended, and the time for performance is extended for a period equal to the period of such prevention or delay. The Parties shall cooperate in good faith to reschedule physical loading and physical delivery within the delivery window specified in Clause 4 (Delivery), or, if the Force Majeure Event prevents performance within that window, to agree a revised delivery window that preserves the Parties’ mutual intent for physical delivery and does not convert the transaction to cash settlement.
+
+  8.4 Allocation and Partial Performance
+  If the Seller is partially prevented from supplying the full contract quantity of corn due to a Force Majeure Event, the Seller may allocate available conforming corn among its similarly situated customers in a fair and reasonable manner, and shall deliver to Buyer the portion so allocated as physical delivery under Clause 4 (Delivery). Buyer shall accept such partial delivery and pay for quantities delivered in accordance with Clause 3 (Pricing and Payment). No allocation shall be made to favor the Seller’s affiliates or spot sales in a manner that is not commercially reasonable.
+
+  8.5 Prolonged Force Majeure; Termination for Non-Performance
+  If a Force Majeure Event continues for fifteen (15) consecutive days and, as a result, it becomes impossible in practice for the affected Party to complete physical delivery and receipt by the Maturity Date (May 21, 2026), either Party may terminate this Contract by written notice to the other Party. Any termination under this Clause 8.5 shall be without penalty for the failure to perform the affected obligations, provided that (i) amounts due for corn physically delivered and accepted prior to termination remain payable under Clause 3 (Pricing and Payment), and (ii) each Party remains liable for any breach occurring prior to the commencement of the Force Majeure Event.
+
+  8.6 No Cash Settlement; Preservation of Physical Delivery
+  The occurrence of a Force Majeure Event shall not give either Party any right to elect cash settlement, netting, or any other financial-only performance. The Parties confirm that this Contract is intended to result in physical delivery and receipt of corn in accordance with Clause 4 (Delivery) and physical settlement under Clause 5 (Settlement), as adjusted only by the time extensions and cooperation mechanics expressly set out in this Clause 8.
+
+9. Default and Remedies  
+  9.1 Events of Default  
+    (a) Failure to Deliver. Seller fails to tender for physical delivery the Contract Quantity of Corn (as specified in Clause 2) within the Delivery Window (as specified in Clause 4), other than to the extent excused under Clause 8.  
+    (b) Failure to Pay. Buyer fails to pay any amount when due under Clause 3 and such failure continues for two (2) Business Days after written notice from Seller.  
+    (c) Insolvency. A Party (i) becomes insolvent, admits in writing its inability to pay debts as they fall due, makes a general assignment for the benefit of creditors, or commences or has commenced against it a proceeding under any bankruptcy, insolvency, reorganization or similar law that is not dismissed within ten (10) Business Days, or (ii) has a receiver, trustee, custodian or similar official appointed over it or any substantial part of its assets.  
+    (d) Repudiation. A Party disaffirms, repudiates, or challenges the validity or enforceability of this Contract, or states in writing that it will not perform a material obligation when due.  
+
+  9.2 Notice and Cure  
+    Except for an Insolvency Event of Default, the Non-Defaulting Party shall give written notice describing the Event of Default in reasonable detail. Where a cure period is specified in Section 9.1, the Defaulting Party may cure only within that period. No cure period applies to a Failure to Deliver once the Delivery Window has expired.  
+
+  9.3 Remedies; Cover and Resale  
+    Upon the occurrence and continuation of an Event of Default, the Non-Defaulting Party may, without limiting any other rights at law or in equity and without converting this Contract into a cash-settled instrument, pursue one or more of the following remedies: (i) if Seller is the Defaulting Party, Buyer may procure replacement corn in the open market in a commercially reasonable manner (“Cover”); (ii) if Buyer is the Defaulting Party, Seller may sell the undelivered corn (or any portion reasonably allocated to this Contract) in a commercially reasonable manner (“Resale”); and (iii) the Non-Defaulting Party may recover direct damages measured as the difference between the Contract Price determined under Clause 3 and the price obtained in the Cover or Resale transaction, plus commercially reasonable, documented incremental transportation, loading/unloading, storage, inspection, and handling costs actually incurred as a result of the default, less any costs avoided.  
+
+  9.4 Damage Measure Where No Cover/Resale  
+    If the Non-Defaulting Party does not complete a Cover or Resale, damages shall be determined in a commercially reasonable manner by reference to the prevailing cash market price for corn of the contract quality specifications at the Delivery point identified in Clause 4, as of the earlier of (a) the date the Non-Defaulting Party learns of the Failure to Deliver or Failure to Take Delivery, and (b) the last day of the Delivery Window, together with the incremental, documented costs described in Section 9.3.  
+
+  9.5 Interest on Late Payments  
+    Any amount not paid when due shall accrue interest from (and including) the due date to (but excluding) the date of actual payment at a rate equal to the Prime Rate as published in The Wall Street Journal plus three percent (3.00%) per annum, compounded monthly, or the maximum rate permitted by applicable law if lower.  
+
+  9.6 Inspection/Quality Non-Conformance  
+    Remedies for non-conforming quality, grade, condition, or other specification failures confirmed under the inspection procedure set out in Clause 7 shall be limited to the remedies stated in Clause 7 (including rejection, replacement, price adjustment, or damages, as applicable), and shall not be treated as a Failure to Deliver unless the goods are rightfully rejected and Seller does not timely replace within the applicable period specified in Clause 7 or, if none is specified, within a commercially reasonable time that still permits delivery within the Delivery Window.  
+
+  9.7 Specific Performance; Adequate Assurance  
+    The Parties acknowledge that this Contract is for physical delivery of an agricultural commodity and that monetary damages may be an inadequate remedy in certain circumstances. Accordingly, the Non-Defaulting Party may seek specific performance or injunctive relief to compel performance of delivery or acceptance obligations, where available under applicable law. If a Party has commercially reasonable grounds for insecurity regarding the other Party’s performance, it may demand adequate assurance in writing; failure to provide adequate assurance within three (3) Business Days after receipt constitutes an Event of Default under Section 9.1(d).  
+
+  9.8 No Waiver; Cumulative Rights  
+    Any failure or delay by a Party in exercising a right or remedy under this Clause 9 does not operate as a waiver. Rights and remedies under this Clause 9 are cumulative and in addition to any rights and remedies available under applicable law, subject to the limitations expressly stated in this Contract.
+
+10. Termination
+
+  10.1 Termination Events  
+  (a) An “Early Termination Event” occurs if, at any time prior to completion of physical delivery and final payment under this Contract (OTC-US-8B57C3D5), (i) an Event of Default occurs with respect to a Party under Clause 9 (Default and Remedies) and is continuing, (ii) performance of the physical delivery or receipt obligations contemplated by Clause 4 (Delivery) and Clause 5 (Settlement) becomes illegal for both Parties due to a change in applicable U.S. federal or state law or a final, non-appealable governmental order, or (iii) a Force Majeure event under Clause 8 (Force Majeure) continues beyond the applicable long-stop period specified in Clause 8 and, as a result, physical delivery cannot be completed within the Delivery Window specified in Clause 4.
+
+  10.2 Notice; Designated Early Termination Date  
+  A Party entitled to terminate following an Early Termination Event (the “Non-Defaulting Party” where applicable) shall give written notice to the other Party describing the applicable Early Termination Event and designating an early termination date (the “Early Termination Date”), which date shall be not less than two (2) Business Days after such notice and not later than ten (10) Business Days after such notice; provided that, where the Early Termination Event is Force Majeure under Clause 8, the Early Termination Date may be any Business Day after the long-stop period in Clause 8 has expired. Termination shall be effective on the Early Termination Date without further action.
+
+  10.3 Effect of Termination; No Conversion to Cash Settlement  
+  Upon termination on the Early Termination Date, all further obligations to make and take physical delivery of Corn under Clause 4 and to effect physical settlement under Clause 5 for any undelivered balance shall cease, and the Parties shall have no right to require, elect, or impose cash settlement in substitution for physical delivery. Any Corn already delivered (and accepted or deemed accepted under Clause 7 (Inspection), if applicable) and any payment obligations accrued in respect of such delivered Corn shall remain due and payable in accordance with Clause 3 (Pricing and Payment).
+
+  10.4 Close-Out Amount; Method  
+  If this Contract is terminated prior to completion of delivery, the Non-Defaulting Party shall calculate, in good faith and using commercially reasonable procedures, a single close-out amount in USD (the “Close-Out Amount”) equal to: (a) the difference between (i) the contract price applicable under Clause 3 for the undelivered quantity and (ii) the commercially reasonable replacement price (or resale price, as applicable) for corn of like kind and quality for delivery at the discharge location and within the delivery window parameters contemplated by Clause 4, multiplied by the undelivered quantity; plus (b) reasonable, documented, and mitigated out-of-pocket costs and expenses incurred as a direct result of terminating and replacing (or reselling) the undelivered quantity, including transportation cancellation charges and storage/handling charges to the extent not otherwise avoided. The Non-Defaulting Party shall provide a reasonably detailed written statement of its calculation and supporting documentation upon request.
+
+  10.5 Payment of Close-Out Amount; Set-off  
+  The Close-Out Amount (if positive to the Non-Defaulting Party) shall be paid by the other Party, or (if negative) by the Non-Defaulting Party, within five (5) Business Days after receipt of the calculation statement delivered under Section 10.4. Amounts otherwise payable between the Parties under this Contract (including amounts due under Clause 3 in respect of delivered Corn) may be set off against the Close-Out Amount to the extent permitted by applicable law, with notice of set-off provided promptly.
+
+  10.6 Survival  
+  Sections 10.3 through 10.5 shall survive termination, together with any provisions of Clause 9 (Default and Remedies) that by their nature apply following termination.
+
+11. Regulatory Compliance
+
+  11.1 Forward Classification and Intent  
+  The Parties confirm that this Agreement (Contract ID: OTC-US-8B57C3D5) is entered into as a bona fide, bilaterally negotiated, physically deliverable OTC forward contract in the United States. Each Party represents that it is entering into this Agreement with the intent and commercial capacity to make (Seller) and take (Buyer) delivery of the Corn, and not for the purpose of creating a cash-settled, financially settled, or otherwise derivative-style return.
+
+  11.2 Physical Delivery; No Optionality  
+  Physical delivery is mandatory and shall occur only in accordance with the delivery mechanics and delivery window set out in Clause 4 (Delivery) and the physical settlement provisions set out in Clause 5 (Settlement). Neither Party has any unilateral right or option to (i) elect cash settlement, (ii) avoid delivery, (iii) extend or accelerate delivery, or (iv) otherwise alter performance in a manner that would introduce option-like optionality; any amendment affecting delivery, quantity, price formation, or settlement must be agreed in writing by both Parties pursuant to Clause 15 (Amendment).
+
+  11.3 No Clearing; Bilateral Performance  
+  The Parties agree that this Agreement is executed and performed on a bilateral OTC basis only. No clearing house, central counterparty, exchange, or clearing member is engaged or shall be engaged to clear, novate, guarantee, or margin this Agreement, and nothing in this Agreement shall be construed to require or permit exchange execution or clearing.
+
+  11.4 Margining and Collateral Practices  
+  Any credit support, if agreed between the Parties, shall be bilateral and non-cleared and shall not involve daily variation margining or any other mark-to-market margin process characteristic of cleared or exchange-traded instruments; for the avoidance of doubt, the margin mechanics (if any) are addressed in Clause 6 (Margin) and shall be interpreted consistently with this Clause 11.
+
+  The Corn quantity is as specified in Clause 2 (Commodity), inclusive of the stated quantity tolerance, and the discharge location and delivery window are as specified in Clause 4 (Delivery). The Parties further confirm that the pricing method is not mark-to-market and is as set out in Clause 3 (Pricing and Payment), and that the Effective Date (19 March 2026) precedes the Maturity Date (May 21, 2026).
+
+  11.5 Compliance Cooperation  
+  Each Party shall, upon reasonable request, provide such customary information and cooperation as is reasonably necessary to support the characterization of this Agreement as a physically deliverable OTC forward and to evidence performance consistent with that characterization, including customary delivery documentation, invoices, scale tickets, and any inspection or grading records contemplated by Clause 7 (Inspection).
+
+12. Governing Law  
+  12.1 Applicable Law. This Contract (OTC-US-8B57C3D5) and any non-contractual obligations arising out of or in connection with it shall be governed by, and construed in accordance with, the laws of the State of New York, without giving effect to any choice-of-law or conflict-of-laws rule that would result in the application of the laws of any other jurisdiction. The United Nations Convention on Contracts for the International Sale of Goods does not apply to this Contract.
+
+13. Dispute Resolution  
+  13.1 Good Faith Negotiation  
+    Any dispute, controversy or claim arising out of or relating to this Contract (including any question regarding its existence, validity, performance, breach, termination, or the physical delivery and acceptance of Corn contemplated by Clause 4 (Delivery) and Clause 5 (Settlement)) shall first be referred to designated senior commercial representatives of each Party. Such representatives shall confer in good faith (by telephone or in person) within five (5) Business Days after a written notice of dispute is delivered by one Party to the other, and shall attempt to resolve the dispute within ten (10) Business Days after that conference.
+
+  13.2 Mediation  
+    If the dispute is not resolved under Clause 13.1, either Party may, by written notice, require non-binding mediation administered by the American Arbitration Association (AAA) under its Commercial Mediation Procedures. The mediation shall be held in Omaha, Nebraska, and shall commence within twenty (20) Business Days after the mediation notice, unless the Parties agree otherwise in writing. Each Party shall bear its own costs and share the mediator’s fees and administrative charges equally.
+
+  13.3 Arbitration  
+    If the dispute is not resolved by mediation within thirty (30) days after appointment of the mediator (or earlier if the mediator declares an impasse), the dispute shall be finally resolved by binding arbitration administered by the AAA under its Commercial Arbitration Rules then in effect. The seat (legal place) of arbitration shall be Omaha, Nebraska; the hearing may be conducted in person or by videoconference as the arbitrator directs. The tribunal shall consist of one (1) arbitrator, who shall have at least ten (10) years’ experience in U.S. grain merchandising, agricultural supply contracts, or commodity disputes. The arbitration shall be conducted in English. The arbitrator shall issue a reasoned written award and may grant any remedy available at law or in equity that is consistent with the Parties’ express obligations of physical delivery and acceptance under Clause 4 (Delivery) and Clause 5 (Settlement), including specific performance where appropriate.
+
+  13.4 Interim and Conservatory Relief  
+    Nothing in this Clause 13 limits either Party’s right to seek temporary, preliminary, or conservatory relief from any court of competent jurisdiction to preserve the status quo, protect a party’s rights in the Corn to be delivered, compel access to goods for inspection consistent with Clause 7 (Inspection), or prevent irreparable harm pending the constitution of the arbitral tribunal. Any such application shall not be deemed incompatible with, or a waiver of, this agreement to arbitrate.
+
+  13.5 Confidentiality  
+    The existence of the dispute, the mediation and arbitration proceedings, and all submissions, testimony, and awards shall be treated as confidential by the Parties, except to the extent disclosure is required to enforce an award, comply with applicable law or regulation, satisfy reporting obligations addressed in Clause 11 (Regulatory Compliance), or to auditors, insurers, and professional advisers under duties of confidentiality.
+
+  13.6 Continued Performance  
+    Pending final resolution, the Parties shall continue to perform their undisputed obligations. For clarity, nothing in this Clause 13 permits either Party to elect cash settlement or otherwise avoid physical delivery; performance shall remain aligned with the delivery and physical settlement mechanics set out in Clause 4 (Delivery) and Clause 5 (Settlement).
+
+14. Assignment
+
+  14.2 General Prohibition; Permitted Transfers. Neither Heartland Commodity Buyers Inc (Buyer) nor Dakota Grain Producers LLC (Seller) may assign, transfer, delegate, or otherwise dispose of any right or obligation under this Agricultural OTC Forward Contract (OTC-US-8B57C3D5) without the prior written consent of the other party; provided that (a) either party may assign, without such consent, by way of security only, any receivables arising under this Contract to a secured party in connection with bona fide financing, so long as such assignment does not purport to transfer or delegate any performance obligation, and (b) either party may assign its rights (but not its obligations) to an Affiliate without such consent, subject in each case to Section 14.4 (Notice) and Section 14.5 (No Impairment of Physical Delivery).
+
+  14.3 Novation; No Delegation Without Substitution. Any transfer of, or substitution in respect of, a party’s obligations (including the obligation to make or take physical delivery and to pay the Contract Price) shall be effective only by novation, documented in a written novation agreement executed by Buyer, Seller, and the proposed transferee. Any attempted delegation of obligations without a novation is void and of no effect, and shall not relieve the assigning party of any liability or duty under this Contract.
+
+  14.4 Consent Standard; Credit Review; Conditions. Where consent is required, the non-assigning party may condition its consent on a reasonable credit review of the proposed assignee/novatee and receipt of customary “know-your-counterparty” information, and may withhold consent acting reasonably if it determines, in good faith, that the proposed assignee/novatee’s financial condition or operational capability creates a material risk of non-performance. Any consent or waiver must be in writing and is limited to the specific transaction for which it is given.
+
+  14.5 No Impairment of Physical Delivery; No Re-Characterization. No assignment or novation may (a) convert, defer, or eliminate the parties’ bilateral obligation for physical delivery and receipt of Corn as contemplated by the Delivery and Settlement provisions (see Clauses 4 and 5), (b) introduce any unilateral optionality, cash-settlement feature, exchange execution, or clearing arrangement, or (c) impose daily margining or other mark-to-market mechanics inconsistent with this Contract’s OTC forward structure. Any purported transfer in breach of this Section 14.5 is void.
+
+  14.6 Notice. Promptly following any permitted assignment of rights (including a security assignment) or any Affiliate assignment, the assigning party shall deliver written notice to the other party identifying the assignee, the scope of the assignment, and (if applicable) the secured party and collateral description; provided that failure to give notice shall not itself invalidate an otherwise permitted security assignment, but shall not prejudice any right or defense of the non-assigning party until notice is received.
+
+15. Amendment
+
+  15.1 Form and Consent  
+  No amendment, modification, supplement, waiver or consent in respect of this Contract (OTC-US-8B57C3D5) shall be effective unless it is in writing and executed by duly authorized signatories of both Heartland Commodity Buyers Inc (Buyer) and Dakota Grain Producers LLC (Seller). Email or other electronic execution (including PDF) shall satisfy the writing requirement.
+
+  15.2 Material Terms; Forward Character  
+  The Parties agree that any change to (a) the Commodity, quantity (including any tolerance), grade or quality parameters (as addressed in Clause 2), (b) the pricing method, price reference, currency or payment mechanics (as addressed in Clause 3), (c) the delivery method, delivery locations, delivery window, or mode of transport (as addressed in Clause 4), or (d) the settlement type and any provision bearing on physical delivery (as addressed in Clause 5), is a material amendment and shall not be implemented unless the written amendment expressly reaffirms that settlement remains physical and that each Party has a binding obligation to make and take delivery, as applicable, within the agreed delivery window.
+
+  15.3 No Retroactive Economic Re-Set  
+  No amendment shall be effective retroactively to re-price, re-set, or otherwise alter the economic terms of any quantity of Corn already delivered or validly tendered under Clause 4, or any payment already due or made under Clause 3, unless the Parties expressly state in the written amendment the specific lots/shipments affected and the precise economic adjustment, and such adjustment is tied to a bona fide correction (including clerical error, manifest error, or agreed quality/weight adjustment made pursuant to Clause 7).
+
+  15.4 Regulatory and Operational Notifications  
+  Each Party shall, at its own cost, make any filings or notifications required of it under applicable U.S. law in connection with an amendment; however, no amendment shall require the other Party to submit to exchange trading, exchange clearing, or any clearinghouse or central counterparty process.
+
+16. Risk Allocation
+
+The Parties acknowledge that this Agreement is a bilaterally negotiated OTC forward for Corn intended to be performed by physical delivery and physical acceptance, and not by cash settlement, netting, novation, offset, or any substitute transaction. Each Party bears its own market and basis risk (including price movements between the Effective Date (19 March 2026) and the Maturity Date (May 21, 2026)) and its own costs of performance except as expressly allocated in Clause 4 (Delivery), Clause 5 (Settlement), and Clause 3 (Pricing and Payment). No Party has any unilateral right to elect cash settlement, to avoid delivery, or to convert performance into a financial-only payment.
+
+Without limiting the foregoing, Seller bears the risk of loss of, or damage to, the Corn and the risk of failure to timely tender conforming quantities and quality until delivery is completed in accordance with Clause 4 (Delivery), and Buyer bears the risk of failure to timely receive, unload, and accept delivery in accordance with Clause 4 (Delivery). Quality and condition risk is allocated by the contractual specifications and testing/inspection mechanics in Clause 2 (Commodity) and Clause 7 (Inspection); disputes as to conformity are to be handled solely through those procedures and the remedies in Clause 9 (Default and Remedies), and not through any mark-to-market adjustment, daily margining, or exchange-style close-out.
+
+Each Party assumes the credit risk of the other Party’s performance and payment obligations as set out in Clause 3 (Pricing and Payment) and Clause 9 (Default and Remedies). The Parties further acknowledge that amendments, side letters, waivers, or course of dealing that introduce unilateral optionality, cash settlement features, or futures-like margining practices may increase reclassification risk; accordingly, any change affecting delivery, settlement type, or economic terms must be documented only in the manner required by Clause 15 (Amendment) and must preserve the physical delivery character of this Agreement.

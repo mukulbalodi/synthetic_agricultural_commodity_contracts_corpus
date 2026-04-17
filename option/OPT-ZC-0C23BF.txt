@@ -1,0 +1,81 @@
+
+AGRICULTURAL EXCHANGE-TRADED OPTIONS CONTRACT
+Contract ID: OPT-ZC-0C23BF
+Exchange: NCDEX
+Jurisdiction: India
+Underlying Futures: Corn (ZC)
+Contract Size: 5000 BU
+Option Type: PUT
+Strike Price: USD 7.96
+Premium: USD 0.25
+Exercise Style: European
+Expiration Date: 2026-06-06
+
+1. **Incorporation of Exchange Rules; Contract Specifications; Premium and Margin.** This Agricultural Exchange-Traded Options Contract (Contract ID: **OPT-ZC-0C23BF**) is a standardized, exchange-traded option contract executed on **NCDEX** and cleared in accordance with the **NCDEX Rulebook**, including all applicable bye-laws, rules, regulations, circulars, product specifications and clearing/settlement procedures, each as in force from time to time (the **“NCDEX Rules”**). The NCDEX Rules are incorporated herein by reference and shall govern, and prevail in the event of any inconsistency with, any term set out in this contract summary. The option is a **European-style put option** on the **NCDEX Corn Futures contract (contract code: “ZC”)** with a contract size of **5,000 bushels (BU)** (the **“Underlying Futures”**), exercisable only at expiration in accordance with the NCDEX Rules, with **expiration date 06 June 2026**. The **strike price** is **USD 7.96 per BU** and the **option premium** is **USD 0.25 per BU** (total premium per option contract: **USD 1,250**, being 0.25 × 5,000), which premium shall be **payable in full upfront** by the option holder through the exchange/clearing mechanism at the time and in the manner prescribed by the NCDEX Rules. The option writer shall post and maintain **initial margin** and shall be subject to **daily variation margin** (mark-to-market and other margining requirements) in each case as determined, called and collected by NCDEX/its clearing corporation pursuant to the NCDEX Rules; failure to meet any margin call shall be dealt with exclusively under the NCDEX Rules. All exercise, assignment (by the clearing system), clearing, settlement and any resulting position in the Underlying Futures shall occur solely in accordance with the NCDEX Rules.
+
+**2. Underlying Futures Reference (NCDEX Rulebook).** This Agricultural Exchange-Traded Options Contract (Contract ID: **OPT-ZC-0C23BF**) is an exchange-traded **European put option** listed for trading and cleared in accordance with the **NCDEX** (including its clearing corporation) **Bye-Laws, Rules and Regulations and all applicable circulars, directives and procedures** (the **“NCDEX Rulebook”**), which are incorporated herein by reference and shall govern the contract specifications, trading, clearing, exercise, settlement and margining.
+
+(a) **Underlying Futures Contract.** The option is written on the **NCDEX Corn Futures Contract** (contract code: **ZC**) (the **“Underlying Futures”**), with a contract size of **5,000 bushels (BU)** per futures contract, for the relevant **delivery month as specified by NCDEX for this series** and as reflected in the exchange/clearing records.
+
+(b) **Strike Price.** The strike price is **USD 7.96 per BU**.
+
+(c) **Premium; Upfront Payment.** The option premium is **USD 0.25 per BU**, payable **in full upfront** by the option holder to the option writer through the NCDEX clearing mechanism on the trade date (or such other time as prescribed by the NCDEX Rulebook). The total premium per option contract is **USD 1,250** (USD 0.25 × 5,000 BU), subject to NCDEX rounding and invoicing conventions.
+
+(d) **Exercise Style; Expiration.** The option is **European style** and may be exercised only in accordance with the NCDEX Rulebook at expiration on **2026-06-06** (or such adjusted date/time as the NCDEX Rulebook may provide for market disruption, holidays or other exchange actions).
+
+(e) **Writer Margin; Daily Variation.** The option writer shall post and maintain **initial margin** and be subject to **daily variation margin** (mark-to-market and any additional/other margins) as calculated, called and collected by NCDEX/its clearing corporation pursuant to the NCDEX Rulebook. Failure to meet any margin requirement shall be handled exclusively in accordance with the NCDEX Rulebook.
+
+**3. OPTION TERMS (EXCHANGE-TRADED; RULEBOOK GOVERNED)**  
+3.1 **Exchange Rulebook; Standardisation.** This Agricultural Exchange-Traded Options Contract (Contract ID: **OPT-ZC-0C23BF**) is entered into and shall be governed in all respects by the **NCDEX** rules, regulations, circulars, bylaws and procedures, as amended from time to time (the **“NCDEX Rulebook”**). All terms used but not defined herein shall have the meanings ascribed to them in the NCDEX Rulebook. In the event of any inconsistency, the NCDEX Rulebook shall prevail.
+
+3.2 **Underlying Futures Contract.** The option is written on the NCDEX-listed **Corn (ZC)** futures contract (the **“Underlying Futures”**), with contract size **5,000 bushels (BU)** per futures contract, and such delivery month/contract month as corresponds to this option series as specified by the NCDEX Rulebook and the relevant NCDEX contract specifications for the series.
+
+3.3 **Option Type; Series; Contract Unit.** This contract constitutes one (**1**) **put** option on one (**1**) Underlying Futures contract (contract unit: **5,000 BU**).
+
+3.4 **Strike Price.** The strike price is **USD 7.96 per BU** (the **“Strike Price”**), as listed for the relevant NCDEX option series.
+
+3.5 **Premium; Upfront Payment.** The option premium is **USD 0.25 per BU** (the **“Premium”**). The Premium shall be payable **in full upfront** by the option holder in accordance with the NCDEX Rulebook (including applicable timelines, netting, and settlement through the clearing mechanism). For one contract unit of 5,000 BU, the total premium amount is **USD 1,250** (subject to the NCDEX Rulebook and clearing statements).
+
+3.6 **Exercise Style; Expiration.** The option is **European-style** and may be exercised only in accordance with the NCDEX Rulebook. The expiration date is **2026-06-06** (or such adjusted time/date as may apply under the NCDEX Rulebook for trading/clearing calendars and contract specifications).
+
+3.7 **Exercise and Settlement.** Exercise, assignment (by the clearing house mechanism), and settlement (including, where applicable under the NCDEX Rulebook, resulting futures position formation and subsequent settlement of the Underlying Futures) shall occur strictly in accordance with the NCDEX Rulebook and the applicable NCDEX contract specifications for Corn (ZC) options and futures. No terms are agreed bilaterally that vary the standard exchange processes.
+
+3.8 **Margin; Daily Mark-to-Market.** The **option writer** shall post and maintain **initial margin** and be subject to **daily variation margin** (mark-to-market) as determined, collected, and adjusted by the clearing mechanism in accordance with the NCDEX Rulebook (including margin methodology, eligible collateral, haircuts, deadlines, and default procedures). The option holder’s obligations are limited to payment of the Premium and any other amounts, if any, required under the NCDEX Rulebook.
+
+3.9 **No OTC Features.** The parties acknowledge that this is an **exchange-traded** contract executed and cleared pursuant to the NCDEX Rulebook and is not intended to create, and shall not be construed as creating, any over-the-counter or bilaterally negotiated derivative arrangement.
+
+**4. Premium Payment; Strike Price; Margin (Exchange-Traded).** For Contract ID **OPT-ZC-0C23BF**, this **European put option** on the **NCDEX Corn (ZC) futures contract** (underlying futures contract size **5,000 BU**) is traded and cleared on NCDEX and is subject in all respects to the **NCDEX Rules, Bye-Laws and Regulations and the applicable Clearing House/Corporation rules and circulars** (together, the **“Rulebook”**). The **strike price** is **USD 7.96** per bushel and the **option premium** is **USD 0.25** per bushel (total premium per option contract: **USD 1,250** = 0.25 × 5,000). The premium is **payable in full upfront** by the option holder to the option writer **through the Exchange clearing system** on the trade date (or such other time as prescribed by the Rulebook), and is **non-refundable** except as may be required by the Rulebook. The option writer shall, at all times until the option position is closed out, expired or exercised and settled in accordance with the Rulebook, maintain **initial margin** and be subject to **daily variation margin (mark-to-market)** (and any additional/special margin) as determined, called and collected by the Exchange/clearing house in accordance with the Rulebook.
+
+**5. Margin and Premium (Exchange-Traded; NCDEX Rulebook)**
+
+5.1 **Rulebook Application.** This Agricultural Exchange-Traded Options Contract (Contract ID: **OPT-ZC-0C23BF**) is listed, traded and cleared on the **National Commodity & Derivatives Exchange Limited (NCDEX)** and is subject in all respects to the **NCDEX Rules, Bye-Laws, Regulations, circulars and directives** (the **“NCDEX Rulebook”**), including the margining, premium settlement and clearing/settlement provisions applicable to options on futures. In the event of any inconsistency, the NCDEX Rulebook shall prevail.
+
+5.2 **Contract Specification for Margining Purposes.** The option is a **European-style put** on the **Corn (ZC) futures contract** (the **“Underlying Futures”**) with contract size **5,000 BU**, **Strike Price: USD 7.96** per BU, **Premium: USD 0.25** per BU, expiring **2026-06-06** (or such exchange-designated expiry session), all as recognized by NCDEX for margining and settlement under the NCDEX Rulebook.
+
+5.3 **Premium—Upfront Payment.** The **Option Holder** shall pay, and the **Option Writer** shall receive, the Premium **upfront** in accordance with the NCDEX Rulebook. Premium shall be settled through the clearing mechanism and within the timelines prescribed by NCDEX (including any pay-in/pay-out and cut-off times). Failure to pay the Premium when due shall be handled in accordance with the NCDEX Rulebook (including close-out and/or disciplinary measures by the Exchange/Clearing Corporation).
+
+5.4 **Writer Initial Margin.** The **Option Writer** shall deposit and maintain **initial margin** (and any additional/special margin) in respect of the written option position as required by the NCDEX Rulebook, as computed and called by NCDEX/its clearing corporation from time to time. Such margin requirements apply notwithstanding receipt of the Premium and may be revised intraday or otherwise as per the NCDEX Rulebook.
+
+5.5 **Daily Variation Margin / Mark-to-Market.** The parties acknowledge that **daily variation margin (mark-to-market)** and any other risk-based margin components applicable to exchange-traded options and/or the Underlying Futures shall be **collected and paid daily** (or at such frequency as prescribed) in accordance with the NCDEX Rulebook, including on position revaluation, price limits, volatility controls, and any margin add-ons imposed by NCDEX/its clearing corporation.
+
+5.6 **Form of Margin; Realisation; Close-Out.** All margin and premium obligations shall be satisfied only through such eligible collateral/cash and settlement processes as permitted by the NCDEX Rulebook. If required margin is not provided or maintained when due, NCDEX/its clearing corporation and/or the relevant clearing member may take such actions as are permitted under the NCDEX Rulebook, including **liquidation/close-out** of positions and application of collateral, without prejudice to any further amounts due under the NCDEX Rulebook.
+
+5.7 **Link to Underlying Futures on Exercise/Assignment (Margin Continuity).** Upon valid exercise (if any) in accordance with the NCDEX Rulebook and the European exercise style applicable to this contract, any resulting position in the **Underlying Futures (Corn (ZC), 5,000 BU)** shall be subject to the **futures margining regime** (including initial and variation margin) under the NCDEX Rulebook from the time and in the manner specified therein.
+
+**6. Exercise and Settlement (NCDEX Rulebook; Underlying Futures Reference)**
+
+6.1 **Exchange-Traded Nature; Governing Rules.** This Option (Contract ID: **OPT-ZC-0C23BF**) is an exchange-traded commodity option executed on **NCDEX** and shall be governed by, and subject in all respects to, the **NCDEX Bye-Laws, Rules, Regulations and relevant circulars/notifications** (the “**NCDEX Rulebook**”), and the rules of the applicable clearing corporation, each as in force from time to time. In the event of any inconsistency, the NCDEX Rulebook shall prevail.
+
+6.2 **Contract Specifications; Underlying Futures.** This contract is a **European-style put option** on the **Corn (ZC) futures contract** traded on NCDEX (the “**Underlying Futures**”), with contract size **5,000 bushels (BU)** per option. Exercise and settlement shall be by reference to the Underlying Futures and in the manner prescribed by the NCDEX Rulebook for options on futures.
+
+6.3 **Strike Price and Premium.** The **Strike Price** is **USD 7.96** per BU. The **Option Premium** is **USD 0.25** per BU (i.e., USD 0.25 × 5,000 BU per option), payable by the option holder to the option writer **in full upfront** on trade date and within the settlement timelines prescribed under the NCDEX Rulebook and clearing arrangements.
+
+6.4 **Exercise Style; Expiration.** The option is **European** and may be exercised **only on the Expiration Date: 2026-06-06**, and only in accordance with the exercise procedures, cut-off times, and validity requirements set out in the NCDEX Rulebook.
+
+6.5 **Exercise Mechanism; Resulting Position.** Upon valid exercise by the option holder (or upon any automatic exercise process applied by the exchange/clearing corporation under the NCDEX Rulebook), the parties shall be assigned corresponding positions in the **Underlying Futures** at the Strike Price, and such resulting futures positions shall be cleared and thereafter margined, marked-to-market and settled strictly in accordance with the NCDEX Rulebook.
+
+6.6 **Settlement.** Settlement of (i) the option premium, (ii) any exercise/assignment outcomes, and (iii) any resulting futures obligations shall occur through the exchange clearing mechanism and **in accordance with the NCDEX Rulebook**. No bilateral or negotiated settlement terms shall apply.
+
+6.7 **Margining.** The **option writer** shall post and maintain **initial margin** as required by the NCDEX Rulebook and the clearing corporation from time to time, and shall be subject to **daily variation margin** (mark-to-market) and any additional margin requirements applicable under the NCDEX Rulebook. The option holder’s margin (if any) shall be as prescribed by the NCDEX Rulebook. Failure to meet margin calls shall be handled in accordance with the NCDEX Rulebook, including liquidation/close-out and default procedures.
+
+**7. Governing Law; Exchange Rules; Contract Specifications.** This Agricultural Exchange-Traded Options Contract (Contract ID: **OPT-ZC-0C23BF**) is a standardized exchange-traded transaction executed on **NCDEX** and is governed by and shall be construed in accordance with the **laws of India**, and, in all matters relating to trading, clearing, margining, exercise, assignment by the clearing house, settlement and default management, shall be subject to and governed by the **NCDEX Rulebook**, circulars, notifications, directives and procedures, as amended from time to time, and the rules, bye-laws and regulations of the relevant clearing corporation (together, the **“Exchange Rules”**), which are incorporated herein by reference and shall prevail in the event of any inconsistency. The option is a **European-style put option** on the **Corn (ZC) underlying futures contract** (contract size **5,000 BU**), exercisable only at expiry in accordance with the Exchange Rules, at a **strike price of USD 7.96** per bushel, for a **premium of USD 0.25** per bushel, which premium shall be **payable upfront** by the option holder to the option writer through the clearing system in accordance with the Exchange Rules. The option writer shall maintain **initial margin** and shall be subject to **daily variation margin** (mark-to-market) and any other margin or collateral requirements as prescribed under the Exchange Rules.

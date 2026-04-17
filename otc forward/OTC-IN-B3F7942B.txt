@@ -1,0 +1,291 @@
+
+AGRICULTURAL OTC FORWARD CONTRACT
+Contract ID: OTC-IN-B3F7942B
+Jurisdiction: India
+Execution Venue: OTC
+Effective Date: 2026-04-02
+Maturity Date: 2026-06-09
+Commodity: Soybean
+Buyer: Coastal Agro Logistics Pvt Ltd
+Seller: ShivShakti Agro Farms LLP
+
+1. Parties  
+  1.1 Contract Identification and Execution  
+  This Agricultural OTC Forward Contract (Contract ID: OTC-IN-B3F7942B) is entered into and effective as of 02 April 2026 (the “Effective Date”) and remains in force until 09/06/2026 (the “Maturity Date”), each date inclusive, and is bilaterally negotiated and executed over-the-counter in India for the purchase and sale with mandatory physical delivery of Soybean.
+
+  1.2 Buyer  
+  “Buyer” means Coastal Agro Logistics Pvt Ltd, an entity organised and existing under the laws of India. Buyer’s role for purposes of this Contract is buyer.  
+
+  1.3 Seller  
+  “Seller” means ShivShakti Agro Farms LLP, a limited liability partnership organised and existing under the laws of India. Seller’s role for purposes of this Contract is seller.  
+
+  1.4 Delivery Location Identifier (India)  
+  The Parties agree that delivery shall be effected only by physical delivery through the following identifiable warehouse in India: Warehouse ID: WDRA-MH-NGP-018742.
+
+2. Commodity  
+  2.1 Commodity Specification  
+  The commodity under this Contract (OTC-IN-B3F7942B) is Soybean (Glycine max), Indian origin, current-season crop, sound merchantable quality, free from live infestation, and fit for human/industrial processing. Grade: FAQ (Fair Average Quality) Soybean, as commonly traded in India.
+
+  2.2 Quantity and Unit  
+  Contract quantity is 500 MT (Five hundred metric tonnes) of Soybean, with quantity tolerance of underfill up to 2.0% and overfill up to 2.0% at Seller’s election, with the delivered quantity to be physically delivered and taken up in accordance with Clause 4 (Delivery) and physically settled in accordance with Clause 5 (Settlement).
+
+  2.3 Quality Parameters  
+  The Soybean delivered shall conform to the following maximum limits (unless otherwise agreed in writing by both Parties): moisture 12.0% (w/w); foreign matter 2.0% (w/w); damaged grains 3.0% (w/w); shrivelled/immature grains 5.0% (w/w); admixture/other edible oilseeds 1.0% (w/w); and oil content minimum 18.0% (on dry basis). The goods shall be free from prohibited pesticide residues beyond applicable Indian legal limits and shall not be adulterated. Packaging: bulk or in 50 kg HDPE/PP bags, as operationally agreed for the relevant lot, without affecting the Parties’ firm delivery obligations.
+
+
+3. Pricing and Payment
+
+  3.1 Price
+  The Parties agree that this is a physically-deliverable OTC forward for Soybean and not a cash-settled or mark-to-market instrument. The contract price is a fixed price of INR 52,750 (Rupees Fifty Two Thousand Seven Hundred and Fifty only) per MT, exclusive of GST (if applicable) and exclusive of any statutory levies/cesses applicable to the sale of goods, which shall be addressed in the tax invoice. The Contract Quantity is 500 MT (five hundred metric tonnes) Soybean with quantity tolerance of underfill up to 2.0% and overfill up to 2.0% at Seller’s option, with the Contract Value to be computed on the actual delivered and accepted net weight in MT as determined under the weighment procedure referenced in Clause 4 (Delivery).
+
+  3.2 Payment Terms
+  Payment method: documents against payment by bank transfer (NEFT/RTGS) to the Seller’s nominated Indian bank account. Payment trigger: Seller’s presentation to Buyer of (i) Seller’s tax invoice, (ii) warehouse delivery order/acknowledgement evidencing physical delivery into the warehouse specified in Clause 4 (Delivery) and (iii) weighment slip(s) showing net weight delivered. Payment timing: Net 2 (two) Business Days from the later of (a) completion of delivery within the delivery window under Clause 4 (Delivery) and (b) receipt by Buyer of the complete set of documents listed above. No set-off, counterclaim or withholding shall be made by Buyer except as required by applicable law; any tax deduction at source (if applicable) shall be supported by timely issuance of the relevant certificate.
+
+  3.3 Invoicing; Adjustments
+  Seller shall raise invoice(s) based on actual delivered and accepted quantity and the fixed unit price stated in Clause 3.1. If the delivered goods are accepted subject to any quality-related price adjustment expressly agreed pursuant to the inspection and acceptance mechanics in Clause 7 (Inspection), the Parties shall reflect such adjustment by credit note/debit note (as applicable) issued within 3 (three) Business Days after the relevant determination becomes final under Clause 7 (Inspection), and the net amount shall be payable within 2 (two) Business Days of such note.
+
+  3.4 Late Payment
+  Any undisputed amount not paid when due shall accrue interest from (and including) the due date to (but excluding) the date of actual payment at 12.5% per annum, calculated on a daily basis and compounded monthly. Interest is payable on demand and is without prejudice to any other rights or remedies available under Clause 9 (Default and Remedies).
+
+4. Delivery
+
+  4.1 Delivery Method  
+  Delivery shall be by physical delivery only. Seller (ShivShakti Agro Farms LLP) shall deliver, and Buyer (Coastal Agro Logistics Pvt Ltd) shall take delivery of, Indian-origin Soybean in an aggregate quantity of 500 MT, with a delivery tolerance of minus two per cent (2%) / plus two per cent (2%) at Seller’s option within that range, against the documents and procedures contemplated by this Contract. Delivery shall not be effected, and no obligation shall be discharged, by cash settlement, set-off in lieu of delivery, or any clearing or exchange mechanism.
+
+  4.2 Incoterm  
+  Delivery shall be DAP (Incoterms® 2020) at the Discharge Location specified in Clause 4.3.
+
+  4.3 Locations and Warehouse  
+  Load Location: Seller’s dispatch point at Ujjain District, Madhya Pradesh, India.  
+  Discharge Location: WDRA-accredited warehouse at Kandla, Gandhidham, Kutch, Gujarat, India.  
+  Warehouse ID: WDRA-MH-NGP-018742.  
+  Warehouse Accreditation: Warehousing Development and Regulatory Authority (WDRA) accredited; the warehouse shall issue/endorse warehouse receipt(s) evidencing receipt and storage in Buyer’s name (or its nominee) upon delivery.
+
+  4.4 Delivery Window  
+  Delivery shall occur during the delivery window from 01 June 2026 to 09 June 2026 (both dates inclusive). Any delivery outside the delivery window shall require prior written agreement of both Parties.
+
+  4.5 Mode of Transport  
+  Mode of transport shall be road by covered truck(s), suitable for food/feed-grade agricultural commodities, with tarpaulin cover and weather protection customary for soybean movement in India.
+
+  4.6 Packaging, Weighment and Delivery Documentation  
+  Soybean shall be delivered in new/clean HDPE bags of 50 kg net each (±0.5%), machine-stitched and properly marked with Seller’s name, commodity, crop year/season and lot number; partial truckloads are permitted. Final delivered quantity shall be determined by weighment at the Discharge Location on the warehouse’s calibrated weighbridge, and such weighment shall be conclusive absent manifest error. Seller shall provide, at or before delivery, (i) tax invoice, (ii) e-way bill as applicable, (iii) lorry receipt/consignment note, and (iv) such customary quality/lot documents as are reasonably required for warehouse intake.
+
+  4.7 Quality and Delivery Condition  
+  Delivered Soybean shall conform to the minimum contract quality as per Clause 2 at the point of delivery into the warehouse. Goods not meeting these parameters shall be dealt with in accordance with the inspection and rejection mechanics set out in Clause 7 (Inspection), without creating any unilateral election to cash settle.
+
+  4.8 Title and Risk of Loss  
+  Title and risk of loss shall pass from Seller to Buyer upon completion of unloading and acceptance-in at the Discharge Location evidenced by issuance/endorsement of the warehouse receipt(s) into Buyer’s name (or its nominee). Until such time, Seller bears all risk of loss, shortage and damage, subject to the Incoterm in Clause 4.2.
+
+  4.9 Scheduling and Notices  
+  Seller shall give Buyer not less than three (3) Business Days’ prior written notice of the intended truck-wise delivery schedule (including expected arrival date/time, vehicle details and approximate quantity per truck). Buyer shall procure warehouse intake slots consistent with such schedule and shall not unreasonably withhold or delay intake during the delivery window.
+
+  4.10 Delivery Failure  
+  Failure by Seller to deliver, or by Buyer to take delivery, within the delivery window shall constitute a delivery failure, to be addressed solely under the remedies and damages framework in Clause 9 (Default and Remedies), without any conversion of this Contract into a cash-settled instrument.
+
+5. Settlement
+
+  5.1 Settlement Type  
+  Settlement shall be by physical delivery only. The Parties intend and agree that this Contract is a bilateral, non-cleared OTC forward for actual delivery of Soybean and not a cash-settled or financially-settled arrangement; accordingly, no payment, set-off or other settlement mechanism shall substitute for delivery except as may be expressly provided under the Default and Remedies clause (Clause 9) following an Event of Default, if any.
+
+  5.2 Settlement Cycle  
+  Settlement shall occur on a delivery-versus-payment basis: (i) Seller shall complete tender of conforming Soybean by physical delivery within the Delivery Window and at the delivery location specified in Clause 4, and (ii) Buyer shall pay the Contract Price in INR in accordance with the invoicing and payment mechanics set out in Clause 3, with payment due no later than two (2) Business Days after Buyer’s receipt of Seller’s tax invoice and the delivery documents described in Clause 4, subject to any inspection and acceptance process under Clause 7. For the purposes of this Clause 5, “Business Day” means a day (other than a Saturday, Sunday or public holiday) on which banks are open for general business in Mumbai.
+
+  5.3 Settlement Location (Warehouse)  
+  Physical settlement shall be effected at the WDRA-accredited warehouse identified as the delivery location under Clause 4, and title and risk shall pass as set out in Clause 4.
+
+6. Margin
+
+  6.1 Margin Parameters  
+  The Parties agree that this Contract is a bilateral, physically deliverable forward and is not subject to exchange trading or clearing. In order to support performance of the physical delivery and payment obligations set out in Clause 4 (Delivery) and Clause 5 (Settlement), the Parties shall post margin as follows: (a) margin_type: initial; (b) margin_calculation: ten per cent (10%) of the Invoice Value for the Contract Quantity of Soybean (being 500 MT with a quantity tolerance of underfill 2% and overfill 2%); (c) collateral_type: cash in INR by NEFT/RTGS to the receiving Party’s nominated bank account; (d) margin_frequency: one-time (no daily margining), with no mark-to-market or variation margin.
+
+  6.2 Posting and Timing  
+  Each Party shall post its initial margin to the other Party on a two-way basis (no unilateral right in favour of either Party) within two (2) Business Days after the Effective Date (02 April 2026) or, if later, within two (2) Business Days after execution of this Contract, and in any event prior to the first scheduled loading under the delivery window specified in Clause 4 (Delivery). Margin shall be held by the receiving Party as performance security only and shall not be applied except as expressly permitted under this Clause 6.
+
+  6.3 Custody; Use Restrictions  
+  Margin shall be held in the receiving Party’s own bank account (segregation not required) and shall not be rehypothecated, pledged, charged, or otherwise disposed of by the receiving Party. The receiving Party shall maintain records evidencing receipt and return/application of margin.
+
+  6.4 Return of Margin  
+  Subject to Clause 6.5, each Party shall return the other Party’s margin (together with any interest actually received from the bank, if any, net of applicable bank charges and withholding taxes) within three (3) Business Days after the later of: (a) completion of physical delivery and acceptance in accordance with Clause 4 (Delivery) and Clause 7 (Inspection), and (b) payment of the final Invoice Value in accordance with Clause 3 (Pricing and Payment).
+
+  6.5 Application on Default  
+  If an Event of Default occurs and is continuing under Clause 9 (Default and Remedies), the Non-Defaulting Party may, by written notice, apply any margin held by it against amounts due and payable to it as a result of such Event of Default, including reasonable costs of cover purchase/cover sale and documented enforcement costs, with any surplus returned to the Defaulting Party within five (5) Business Days after final determination of the net amount due under Clause 9. Any shortfall shall remain immediately payable by the Defaulting Party.
+
+  6.6 No Novation; No Clearing; No Substitution of Delivery  
+  Margin under this Clause 6 is a bilateral credit support arrangement only. Nothing in this Clause 6 (or elsewhere in this Contract) shall: (a) create any obligation to clear, novate, or settle through any clearing corporation or exchange; (b) permit either Party to elect cash settlement in lieu of physical delivery; or (c) convert the Parties’ obligations into a mark-to-market, daily-settled, or otherwise exchange-style margining arrangement.
+
+7. Inspection
+
+  7.1 Inspection Right and Stage  
+  The Parties shall procure inspection and sampling of the Soybean to confirm conformity with the Contract Specification and the Delivery terms set out in Clause 5 (Delivery). Inspection is granted and shall be carried out at Multiple stages, namely: (i) at the time of loading at Seller’s dispatch point, and (ii) upon receipt at the delivery warehouse identified in Clause 5 (including Warehouse ID). The inspecting party shall be a Third Party Inspector jointly appointed by Buyer and Seller within three (3) Business Days of the Effective Date (02 April 2026); failing joint appointment within such period, the Parties shall jointly appoint, within a further two (2) Business Days, the nearest NABL-accredited laboratory/inspection agency to the delivery warehouse, and such appointment shall be deemed jointly made.
+
+  7.2 Quality Standard and Parameters  
+  The applicable quality standard reference is Contract Specification. Without prejudice to any grade description stated in Clause 2 (Commodity), the Soybean shall, at the time of inspection, meet at least the following parameters: moisture not exceeding 12.0% (w/w); foreign matter not exceeding 1.0% (w/w); damaged grains not exceeding 2.0% (w/w); admixture/other edible oilseeds not exceeding 1.0% (w/w); immature/shriveled grains not exceeding 3.0% (w/w); and live infestation: nil. Sampling shall be representative and drawn in accordance with generally accepted trade practice for oilseeds in India, with composite samples prepared from multiple increments across the lot.
+
+  7.3 Procedure; Reports; Finality  
+  The Third Party Inspector shall issue a written certificate/report stating the tested parameters and results for the relevant lot. For at-loading inspection, the certificate shall be issued prior to sealing of the vehicle/containers (where applicable). For post-delivery inspection at the warehouse, the certificate shall be issued within twenty-four (24) hours of unloading and stacking. Test results in the certificate shall be final and binding (finality_of_test_results: true) for purposes of acceptance/rejection and any price adjustment under this Clause 7, save in case of manifest error or proven tampering with samples or seals, in which case a re-test shall be conducted on the retained counter-sample.
+
+  7.4 Cost Allocation  
+  Inspection and testing costs (including sampling, laboratory fees, and certificate charges) shall be Shared equally by Buyer and Seller for the initial inspection at each stage. Any re-test costs shall be borne by the Non-Defaulting_Party if the re-test is necessitated by the other Party’s breach, tampering, or failure to cooperate; otherwise, re-test costs shall remain Shared.
+
+  7.5 Non-Conformity; Remedies  
+  If the Soybean fails to meet any parameter in Clause 7.2 at the relevant inspection stage, the remedies available shall be: (a) Reject_Goods (in whole or in the affected portion/lot); (b) Replacement by Seller with conforming Soybean within the Delivery Window specified in Clause 5; (c) Price_Adjustment by mutual application of a commercially reasonable discount reflecting the extent of deviation, documented in writing; and/or (d) Damages as provided under Clause 9 (Default and Remedies), provided that no remedy under this Clause 7 shall convert the Parties’ obligations into cash settlement or otherwise derogate from physical delivery and acceptance mechanics under Clauses 5 and 6 (Settlement). Rejection shall be notified in writing by Buyer to Seller within twelve (12) hours of receipt of the applicable inspection certificate, failing which the lot shall be deemed accepted for quality (without prejudice to quantity/latent defect claims to the extent permitted under Clause 5).
+
+8. Force Majeure
+
+  8.1 Definition  
+  “Force Majeure Event” means the occurrence, after the Effective Date, of any event or circumstance beyond the reasonable control of the affected Party which, despite the affected Party’s exercise of reasonable diligence and commercially reasonable efforts to avoid or overcome, prevents or materially delays that Party’s performance of its obligations under this Contract, including: act of God; flood, drought, cyclone, earthquake, lightning, fire; epidemic or pandemic and related governmental restrictions; war (declared or undeclared), terrorism, riot, civil commotion; strike, lockout or other industrial disturbance (excluding labour issues confined to the affected Party’s own workforce that could reasonably be resolved by that Party); breakdown of essential transportation infrastructure; embargo, export/import restriction, quarantine, or other act of any Governmental Authority; expropriation or requisition; interruption or failure of utilities affecting processing or warehousing; closure, suspension or inaccessibility of the WDRA-accredited warehouse identified in Clause 4 (Delivery); or any contamination event at or en route to such warehouse not caused by the negligence or wilful misconduct of the affected Party. A Force Majeure Event does not include (a) changes in market price, basis, demand, or the financial condition of a Party, (b) inability to obtain financing, (c) failure of a subcontractor unless caused by a Force Majeure Event, or (d) equipment failure that could have been prevented by reasonable maintenance.
+
+  8.2 Notice and Evidence  
+  The affected Party shall notify the other Party in writing as soon as practicable and in any event within two (2) Business Days after becoming aware of the Force Majeure Event, describing the event, the obligations affected, the expected duration, and the mitigation steps being taken. The affected Party shall, on reasonable request, provide supporting information reasonably available (including governmental notifications, transport advisories, warehouse communications, or insurer/inspector reports) and shall provide periodic updates no less frequently than weekly while the Force Majeure Event continues.
+
+  8.3 Suspension; Mitigation; No Unilateral Optionality  
+  To the extent performance is prevented or materially delayed by a Force Majeure Event, the affected Party’s corresponding obligations are suspended for the duration of the Force Majeure Event and only to that extent. The affected Party shall use commercially reasonable efforts to mitigate the effects of the Force Majeure Event, including by arranging alternative lawful transport routes, temporary storage, or alternative WDRA-accredited warehousing within the same State as the Delivery location specified in Clause 4, provided that any such alternative is (i) operationally feasible, (ii) consistent with maintaining physical delivery under Clause 5 (Settlement), and (iii) agreed in writing by both Parties (such agreement not to be unreasonably withheld or delayed). Nothing in this Clause 8 grants either Party a unilateral right to convert the transaction to cash settlement, to cancel at will, or to impose new economic terms.
+
+  8.4 Extension of Delivery Window; Continued Physical Delivery  
+  If a Force Majeure Event affects loading, movement, warehousing, inspection, or receipt of the Soybean, the Delivery Window in Clause 5 shall be extended for a period equal to the time lost due to the Force Majeure Event, subject to a maximum extension of fifteen (15) calendar days beyond the “to” date stated in Clause 4. During any such extension, the Parties shall continue to perform all unaffected obligations and shall coordinate in good faith to complete physical delivery and acceptance in accordance with Clauses 4 (Delivery), 5 (Settlement) and 7 (Inspection).
+
+  8.5 Allocation of Costs and Risk During Force Majeure  
+  Each Party shall bear its own internal costs of mitigation. Incremental third-party costs necessarily and reasonably incurred solely due to the Force Majeure Event (including additional freight, re-routing, or temporary storage charges) shall be allocated in accordance with the risk, cost and responsibility allocation under Clause 5 (Delivery), unless otherwise agreed in writing. Deterioration in quality arising solely from delay attributable to a Force Majeure Event shall be addressed through the inspection and quality determination mechanism in Clause 7, without prejudice to either Party’s rights where deterioration is caused by the negligence or wilful misconduct of the affected Party.
+
+  8.6 Prolonged Force Majeure; Termination for Impossibility  
+  If the Force Majeure Event continues such that physical delivery cannot be completed by the end of the maximum extension under Clause 8.4, either Party may, by written notice to the other Party, terminate this Contract solely with respect to the undelivered quantity, provided that (i) the terminating Party is not the Party whose negligence or wilful misconduct caused the failure to deliver, and (ii) the terminating Party has complied with Clause 8.2. Termination under this Clause 8.6 shall not affect accrued rights and obligations prior to termination (including payment obligations for any quantity already delivered and accepted under Clauses 4, 5 and 7) and shall be without penalty, save for liability for proven direct losses caused by negligence or wilful misconduct.
+
+9. Default and Remedies
+
+  9.1 Events of Default  
+  Each of the following constitutes an “Event of Default” in respect of a Party: (a) failure by the Seller to tender for physical delivery the Contract Commodity in the quantity specified in Clause 2 (including the stated quantity tolerance) within the Delivery Window and in accordance with the delivery mechanics set out in Clause 4; (b) failure by the Buyer to pay any undisputed amount when due under Clause 3, which failure is not cured within two (2) Business Days after written notice from the Seller; (c) failure by either Party to take delivery or accept delivery (as applicable) in accordance with Clause 4, including failure to provide or sign delivery documentation reasonably required for transfer at the warehouse specified in Clause 4; (d) any representation or undertaking of a Party under this Contract proving materially untrue when made or repeated, where such breach is not cured within five (5) Business Days after written notice; (e) insolvency-related events: a Party (i) admits inability to pay debts as they fall due, (ii) is subject to any resolution, liquidation, winding-up, administration, insolvency, or analogous proceeding, (iii) makes a general assignment or arrangement for the benefit of creditors, or (iv) has a moratorium declared over its assets, in each case under applicable law; or (f) repudiation or written statement by a Party that it will not perform any material obligation due on or before the Maturity Date (09 June 2026).
+
+  9.2 Notice and Cure  
+  Where a cure period is specified in Clause 9.1, the Non-Defaulting Party shall give written notice describing the breach in reasonable detail. Cure periods run from receipt of such notice. No cure period applies to repudiation under Clause 9.1(f) or to insolvency events under Clause 9.1(e).
+
+  9.3 Remedies for Delivery Default (Seller)  
+  If the Seller commits an Event of Default under Clause 9.1(a), the Buyer may, without prejudice to any other rights, by notice to the Seller: (i) require the Seller to complete physical delivery of the undelivered quantity as soon as reasonably practicable within the Delivery Window (or, if the Delivery Window has expired due solely to the Seller’s default, within three (3) Business Days thereafter), strictly as a physical performance obligation and not as a cash-settlement election; and/or (ii) procure replacement soybean of substantially equivalent grade/quality to the Contract Commodity specification (as set out in Clause 2 and verified pursuant to Clause 7) and recover from the Seller the positive difference, if any, between the Buyer’s reasonable, evidenced replacement cost (including reasonable transport and handling to the warehouse identified in Clause 4) and the Contract Price payable for the corresponding undelivered quantity, together with reasonable, evidenced out-of-pocket costs incurred due to the Seller’s default.
+
+  9.4 Remedies for Acceptance/Payment Default (Buyer)  
+  If the Buyer commits an Event of Default under Clause 9.1(b) or 9.1(c), the Seller may, by notice to the Buyer: (i) suspend further delivery obligations (if any remain) until the relevant default is cured; and/or (ii) resell the affected quantity of the Contract Commodity in a commercially reasonable manner and recover from the Buyer the positive difference, if any, between the Contract Price and the net resale proceeds (after reasonable selling, storage, and handling costs), together with reasonable, evidenced costs resulting from the Buyer’s failure to accept delivery and/or pay; and/or (iii) recover interest on overdue undisputed sums at 12% per annum, calculated on a daily basis from the due date to (and including) the date of actual payment.
+
+  9.5 Quality/Specification Non-Conformance  
+  Non-conformance as to grade/quality, moisture, foreign matter, damaged grain, or other agreed quality parameters for soybean shall be addressed exclusively through the inspection and rejection/price adjustment/replacement mechanics in Clause 7. A quality dispute shall not, by itself, excuse timely performance of any undisputed payment obligation under Clause 3 for any quantity accepted or deemed accepted under Clause 7.
+
+  9.6 Close-Out for Non-Performing Party; No Cash-Settlement Optionality  
+  The Parties confirm that this Contract is intended to be performed by physical delivery as described in Clauses 4 and 5 and is not intended to be cash-settled or financially settled. Accordingly, no Party may elect to convert the Contract into a cash-settled transaction. Notwithstanding the foregoing, following an Event of Default that prevents completion of physical delivery and cannot be cured within the applicable cure period (or where no cure period applies), the Non-Defaulting Party may terminate the remaining, unperformed portion of the Contract by written notice and claim damages as provided in Clauses 9.3 or 9.4, as applicable, as a reasonable pre-estimate of loss and costs arising from non-performance of a physical commodity forward.
+
+  9.7 Set-off  
+  The Non-Defaulting Party may set off any undisputed amounts payable by it under this Contract against any amounts finally determined to be payable to it under this Clause 9, provided that such set-off shall not be exercised in a manner that defeats or delays physical delivery already tendered at the warehouse specified in Clause 4.
+
+  9.8 Mitigation; Evidence  
+  Each Party shall use commercially reasonable efforts to mitigate its losses arising from an Event of Default. Any claim under this Clause 9 shall be supported by reasonable documentary evidence (including invoices, transport receipts, warehouse charges, and resale or replacement contracts) and shall be limited to direct losses, reasonable costs, and interest expressly provided herein.
+
+  9.9 No Waiver  
+  Failure or delay by a Party to exercise any right under this Clause 9 shall not operate as a waiver of that right, nor shall any single or partial exercise preclude any further exercise of that or any other right.
+
+10. Termination
+
+10.1 Termination Events  
+This Contract (OTC-IN-B3F7942B) may be terminated prior to the Maturity Date (09 June 2026) only upon the occurrence of an event expressly permitting termination under Clause 9 (Default and Remedies) or Clause 8 (Force Majeure). No Party shall have any unilateral right to terminate for convenience, to elect cash settlement, or otherwise to avoid physical delivery.
+
+10.2 Termination Notice and Effective Time  
+A Party invoking termination shall deliver written notice to the other Party describing the relevant event and the clause relied upon, and specifying the proposed termination effective date and time (the “Termination Effective Time”), which shall not be earlier than the date of such notice. Termination shall be effective only upon the Termination Effective Time stated in the notice, unless the Parties agree in writing to a different effective time.
+
+10.3 Consequences of Termination; Physical Delivery Preserved  
+Upon termination, the Parties’ further performance obligations to make and take delivery under Clause 4 (Delivery) and to settle by physical delivery under Clause 5 (Settlement) shall cease only to the extent and from the Termination Effective Time, and only as necessary to give effect to termination under Clause 8 or Clause 9. Termination shall not create, imply, or permit any conversion of this Contract into a cash-settled transaction, nor any exchange-clearing or daily margining mechanism; any amounts payable (if any) shall be determined and payable solely in accordance with Clause 9, and otherwise the Parties shall cooperate in good faith to preserve the intended physical-delivery character of this Contract to the maximum extent practicable.
+
+10.4 Accrued Rights; Partial Performance  
+Termination shall be without prejudice to (a) any rights, remedies, or claims accrued prior to the Termination Effective Time, including in respect of any delivered and accepted Soybean lots and any unpaid invoices, and (b) any rights expressly stated in Clause 8 or Clause 9 to survive termination. Where any portion of the Contract Quantity has been delivered and accepted prior to the Termination Effective Time, such portion shall remain subject to the payment and related provisions referenced in Clause 3 (Pricing and Payment), and termination shall apply only to the undelivered balance.
+
+10.5 Survival  
+The provisions of this Clause 10, together with those provisions of Clause 8 (Force Majeure) and Clause 9 (Default and Remedies) that by their nature or express statement are intended to survive, shall survive termination of this Contract.
+
+11. Regulatory Compliance
+
+  11.1 Forward Character; No Optionality
+  The Parties confirm that this Contract (OTC-IN-B3F7942B) is a bona fide, bilaterally negotiated OTC forward for the purchase and sale of Soybean for physical delivery in India. Each Party is under a firm obligation to perform its respective delivery and payment obligations in accordance with Clause 4 (Delivery) and Clause 5 (Settlement), and neither Party has any unilateral right or option to elect cash settlement, to avoid delivery, or to convert this Contract into an option, swap or futures-style instrument.
+
+  11.2 Physical Delivery; Identified Warehouse
+  Settlement shall be by physical delivery only, with transfer of title and risk to occur solely through actual delivery of the Soybean within the delivery window specified in Clause 4 (Delivery). Delivery shall be effected at the identified warehouse and location mechanics set out in Clause 4, and the Parties shall not novate, clear, or otherwise route performance through any exchange or clearing facility.
+
+  11.3 Commodity Specification and Quality Parameters
+  The Parties acknowledge that the Contract specifies a fixed deliverable quantity and unit, being 500 MT (five hundred metric tonnes) Soybean with an underfill tolerance of 2.0% and an overfill tolerance of 2.0%, and that such quantity shall be satisfied only by physical tender and acceptance as provided in Clause 4 (Delivery) and Clause 7 (Inspection). The deliverable Soybean shall conform to the agreed grade and quality parameters set out in Clause 2 (Commodity), as determined in accordance with the inspection and sampling procedure in Clause 7 (Inspection).
+
+  11.4 Pricing Integrity; No Mark-to-Market
+  The Parties agree that the pricing structure under Clause 3 (Pricing and Payment) is fixed or formula-based for commercial sale purposes and is not intended to, and shall not, operate on a mark-to-market or daily reset basis. No term of this Contract is intended to create a payment stream referencing daily price movements or to replicate the economic effect of an exchange-traded futures contract.
+
+  11.5 Margining and Collateral (If Any)
+  Any credit support or collateral arrangement between the Parties, if agreed pursuant to Clause 6 (Margin), shall be strictly bilateral, shall not involve daily variation margining, and shall not be administered by any clearing corporation or exchange-related mechanism. For avoidance of doubt, nothing in this Contract requires posting of daily margin or any process that would imply central clearing.
+
+  11.6 Compliance with Applicable Law; Cooperation
+  Each Party shall, at its own cost, comply with all applicable laws, rules and directions in India relating to the negotiation, performance, storage, movement and delivery of agricultural commodities and this OTC forward transaction. The Parties shall reasonably cooperate in good faith to provide customary information and documentation evidencing physical delivery and performance (including delivery notes, warehouse receipts, weighment slips, and tax invoices) to support the intended forward classification and to address any lawful request from a competent authority, provided that no Party shall be required to disclose legally privileged material or confidential information beyond what is reasonably necessary for such purpose.
+
+12. Governing Law  
+12.1 Applicable Law  
+This Contract (OTC-IN-B3F7942B) and any non-contractual obligations arising out of or in connection with it shall be governed by, and construed in accordance with, the laws of India.  
+
+12.2 Courts  
+Subject to Clause 13 (Dispute Resolution), the courts at Mumbai, Maharashtra shall have exclusive jurisdiction in relation to any suit, action or proceeding arising out of or in connection with this Contract (including any question regarding its existence, validity or termination).  
+
+12.3 Characterisation; Physical Delivery  
+The Parties confirm that this Contract is a bilateral OTC forward for the sale and purchase of Soybean requiring physical delivery and acceptance in accordance with Clause 5 (Settlement) and Clause 4 (Delivery), and nothing in this Clause 12 shall be construed as providing for cash settlement, exchange trading, clearing, or any unilateral right to avoid performance. For the purposes of enforceability in India, the identified delivery location is the WDRA-accredited warehouse specified in Clause 4 (Delivery), Warehouse ID: WDRA-MH-NGP-011872.
+
+13. Dispute Resolution  
+13.1 Good Faith Escalation  
+   Any dispute, controversy or claim arising out of or in connection with this Contract (including any question regarding its existence, validity, performance, breach or termination) shall first be referred for good-faith resolution by the Parties’ authorised representatives. Either Party may give written notice describing the dispute in reasonable detail, and the representatives shall meet (in person or by video conference) within 5 Business Days of such notice and attempt to resolve the dispute within 10 Business Days thereafter. This Clause 13 does not suspend or excuse either Party’s continuing obligations to make and take physical delivery and to pay for delivered Soybean in accordance with Clause 3 (Pricing and Payment), Clause 4 (Delivery) and Clause 5 (Settlement), except to the extent an interim measure is granted under Clause 13.3.
+
+13.2 Arbitration (Seat, Rules and Tribunal)  
+   If the dispute is not resolved under Clause 13.1, it shall be finally resolved by arbitration administered by the Mumbai Centre for International Arbitration (MCIA) in accordance with the MCIA Rules in force as at the date of commencement of arbitration. The seat and legal place of arbitration shall be Mumbai, India. The tribunal shall consist of three arbitrators; each Party shall appoint one arbitrator within 15 days of a request for arbitration, and the two party-appointed arbitrators shall appoint the presiding arbitrator within 15 days thereafter, failing which the appointment(s) shall be made by MCIA. The language of the arbitration shall be English. The tribunal shall have power to award specific performance and mandatory relief, including orders directing performance of physical delivery and acceptance obligations and related documentation steps contemplated by Clause 4 (Delivery) and Clause 5 (Settlement). The award shall be final and binding, and judgment upon the award may be entered and enforced by any court of competent jurisdiction.
+
+13.3 Interim and Conservatory Relief  
+   Nothing in this Clause 13 prevents either Party from seeking urgent interim, conservatory or injunctive relief (including for preservation of goods, sampling, sealing, or safeguarding of warehouse receipts and delivery documentation) from the courts at the seat, or any other court having jurisdiction over the goods or the relevant warehouse, without waiving arbitration. For the avoidance of doubt, any such application shall not be construed as an election of cash settlement or as creating any right to avoid physical delivery.
+
+13.4 Evidence; Expert Determination for Quality/Quantity at Delivery  
+   Without prejudice to the tribunal’s jurisdiction, any dispute that turns primarily on quantity delivered (including any short or excess delivery within the contractual quantity tolerance specified in Clause 2 (Commodity)) or on quality specifications (including moisture, foreign matter, damaged grain and other agreed parameters set out in Clause 2 (Commodity) and tested pursuant to Clause 7 (Inspection)) may, by written agreement of both Parties after the dispute arises, be referred to an independent surveyor/analyst mutually appointed from NABL-accredited laboratories or reputed agri-commodity inspection agencies in India. The expert shall act as an expert and not as an arbitrator; its written determination shall be final and binding solely on the technical matters referred, absent manifest error. Any non-technical disputes (including payment, title, delay, default, termination or damages) shall remain within the tribunal’s determination.
+
+13.5 Costs and Interest  
+   The tribunal may allocate arbitration costs (including MCIA fees, tribunal fees and reasonable legal costs) as it deems appropriate. Any pre-award and post-award interest may be granted at a rate the tribunal considers reasonable, having regard to the payment terms in Clause 3 (Pricing and Payment) and applicable Indian law.
+
+13.6 Continuity of Performance; No Clearing; Physical Delivery Preserved  
+   The Parties confirm that this Contract is a bilaterally negotiated OTC forward for physical delivery and shall not be submitted for exchange trading or clearing. Pending final resolution, each Party shall continue to perform its undisputed obligations, including arranging and completing physical delivery through the contracted warehouse (Warehouse ID as specified in Clause 4 (Delivery)) and effecting payment against delivery documentation in accordance with Clause 3 (Pricing and Payment) and Clause 5 (Settlement).
+
+14. Assignment
+
+  14.1 Assignment mechanics (assignment)
+  Neither Party may assign, transfer, novate or otherwise dispose of (in whole or in part) any of its rights, benefits or obligations under this Contract (including Contract ID OTC-IN-B3F7942B) without the prior written consent of the other Party (such consent not to be unreasonably withheld or delayed). Any purported assignment or transfer made in breach of this Clause 14 is void as between the Parties.
+
+  14.2 Novation and continuing liability (assignment)
+  Any transfer of performance obligations (including the obligation to make and take physical delivery of Soybean and to pay the Contract Price) shall be effected only by novation executed by both Parties and the proposed transferee. Unless the Parties expressly agree otherwise in that novation, the assigning Party shall not be released and shall remain jointly and severally liable with the transferee for all obligations accrued and/or due under this Contract up to and including the date of novation, and for any breach of this Contract occurring prior to that date.
+
+  14.3 Conditions precedent to consent (assignment)
+  As a condition to granting consent under Clause 14.1, the non-assigning Party may require reasonable evidence that the proposed transferee has the operational capability, licences/registrations (if applicable) and financial standing to perform the physical delivery and payment obligations contemplated by this Contract, and that the assignment/novation will not prejudice the non-assigning Party’s rights under the Delivery and Settlement provisions (see Clauses 4 and 4).
+
+15. Amendment
+
+  15.1 Form and Consent  
+  No modification, variation, supplement, waiver or consent under, or in connection with, this Contract (OTC-IN-B3F7942B) shall be effective unless it is (a) in writing, (b) expressly stated to amend this Contract, and (c) executed by duly authorised signatories of both Coastal Agro Logistics Pvt Ltd (Buyer) and ShivShakti Agro Farms LLP (Seller). Email exchange from authorised signatories is sufficient if it clearly identifies the agreed change and the effective date of such change; any other course of dealing shall not constitute an amendment.
+
+  15.2 Material Terms; Forward Character  
+  The Parties agree that any amendment to any of the following is a “Material Term”: (i) the commodity identification, grade and quality parameters, (ii) the contract quantity (including any tolerance), (iii) the delivery method, delivery window and delivery location/warehouse particulars, (iv) the settlement type (which shall remain physical), or (v) the pricing and payment mechanics. No amendment shall be made, and no interpretation shall be adopted, that would convert the Parties’ bilateral obligation to make and take physical delivery into any form of cash-settled arrangement, option-style unilateral right, or exchange-cleared or daily-margined structure; any change to a Material Term must be expressly stated to preserve physical delivery and the Parties’ intention to transact as an OTC forward.
+
+  15.3 Effective Time; No Retroactive Amendment  
+  Unless expressly agreed in the written amendment, any amendment shall take effect only from 00:01 hours (IST) on the date of last signature. Retroactive amendments (including any back-dating of economic or delivery terms) are not permitted.
+
+  15.4 Regulatory and Recordkeeping  
+  If an amendment would reasonably be expected to affect any regulatory classification, reporting, or compliance position applicable in India, the Parties shall consult in good faith and agree the compliance steps and any required notifications prior to implementing such amendment. Each Party shall retain executed amendments and related correspondence as part of its records for this Contract.
+
+16. Risk
+
+  16.1 Risk Allocation (Physical Forward)
+  This Contract (OTC-IN-B3F7942B) is a bilateral, non-cleared OTC forward for the purchase and sale of Soybean and is intended to result in physical delivery and receipt of the Commodity in accordance with Clause 5 (Settlement) and Clause 4 (Delivery). Each Party bears its own market and price risk in respect of the Commodity between the Effective Date (02 April 2026) and the Maturity Date (09 June 2026), and neither Party has any right to elect cash settlement, to avoid delivery, or to substitute an economically equivalent payment in lieu of performance.
+
+  16.2 Delivery Risk
+  Title to and risk of loss of the Commodity shall transfer strictly as set out in Clause 4 (Delivery). Without prejudice to Clause 4, the Seller bears all risks of loss, deterioration and contamination prior to the point of delivery, including risks arising from harvesting, storage, handling and inland transit up to the agreed delivery point; the Buyer bears such risks after the point of delivery. The Parties confirm that delivery shall be effected at the identified Indian warehouse and location specified in Clause 4, and that performance is by delivery of the Commodity (and not by netting, rolling or offsetting).
+
+  16.3 Quality and Rejection Risk
+  The Parties allocate quality and specification risk in accordance with Clause 7 (Inspection) and Clause 2 (Commodity). The Seller remains responsible for ensuring the Commodity conforms at delivery to the agreed specifications for Soybean, including (at a minimum) moisture, foreign matter and damaged grain limits, together with customary parameters for soybean trade (including admixture/other grains, shrivelled/immature seeds, and insect infestation), as set out in Clause 2. Any dispute as to quality, sampling or test results, and the consequences of non-conformity (including rejection, replacement, price adjustment or damages), shall be determined and remedied exclusively under Clause 7, and shall not convert this Contract into a cash-settled arrangement.
+
+  16.4 Quantity Risk
+  Quantity risk is allocated by reference to the contract quantity and tolerance stated in Clause 2 (Commodity), which shall be physically delivered and received within the stated tolerance; any shortfall or excess outside such tolerance constitutes a delivery failure to be addressed under Clause 9 (Default and Remedies) and shall not be treated as a mark-to-market or cash settlement mechanism.
+
+  16.5 Credit and Payment Risk
+  Counterparty credit and payment risk is allocated in accordance with Clause 3 (Pricing and Payment) and Clause 9 (Default and Remedies). No term of this Contract requires daily variation margining, mark-to-market settlement, or any clearing-style margin process; any credit support (if agreed) is bilateral only and shall not operate as an exchange-like margining regime.
+
+  16.6 Regulatory / Reclassification Risk
+  Each Party represents that it is entering into this Contract for commercial purposes connected with its physical commodity business and with a bona fide intent to make and take delivery in accordance with Clause 4 and Clause 5. The Parties shall not amend or operate this Contract in a manner that introduces unilateral optionality, cash settlement, or futures-like features; any amendment shall be effected only in accordance with Clause 15 (Amendment).

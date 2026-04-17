@@ -1,0 +1,309 @@
+
+AGRICULTURAL OTC FORWARD CONTRACT
+Contract ID: OTC-IN-2CD8E540
+Jurisdiction: India
+Execution Venue: OTC
+Effective Date: 2026-04-05
+Maturity Date: 2026-09-17
+Commodity: Wheat
+Buyer: Mahadev Agro Trading Corporation
+Seller: Annapurna Farming Cooperative Society
+
+1. Risk
+  1.1 Market and Valuation Risk
+    The Parties acknowledge that this transaction is executed on a cleared basis through a recognised clearing corporation associated with an exchange platform and, accordingly, the Contract shall be subject to daily mark-to-market valuation and daily settlement of variation margin in INR, as determined by the clearing corporation using its end-of-day settlement price methodology for the relevant wheat reference contract. Each Party bears the risk of adverse price movements, basis risk between any physical wheat market and the clearing corporation’s settlement price, and the risk that margin requirements may increase materially at short notice, including during periods of stressed volatility.
+
+  1.2 Margin, Liquidity and Close-out Risk
+    Each Party bears the risk that failure to pay any initial margin and/or daily variation margin when due may result in position liquidation, close-out, suspension of trading access, or other protective actions by the clearing corporation and/or the relevant clearing member, without prior consent of the defaulting Party. Each Party further bears the risk of funding costs, intraday margin calls, and liquidity constraints arising from daily margining, including where market movements are discontinuous. Any close-out or liquidation price applied by the clearing corporation may not reflect the economic value of the Contract to either Party.
+
+  1.3 Settlement Method Risk (Cash Settlement Option)
+    Notwithstanding any general intention to effect delivery, the Parties acknowledge that settlement may occur by cash settlement at maturity where (i) delivery is not effected within the delivery window stated in the Settlement clause (Clause 4), (ii) the exchange/clearing corporation’s delivery mechanism is unavailable or suspended, or (iii) the Buyer elects cash settlement following a delivery failure by the Seller. Cash settlement shall be calculated by reference to the clearing corporation’s final settlement price for the relevant wheat contract, and each Party bears the risk that such price may diverge from local physical market prices, quality differentials, logistics costs, or any bilateral commercial expectations.
+
+  1.4 Delivery and Logistics Risk
+    Where physical delivery is effected, each Party bears the risk of transport disruption, delays, weighment variances, and losses arising in transit or during handling, and the risk that exchange-standard delivery procedures (including documentation, timing cut-offs and nomination mechanics) may not align with the Parties’ customary bilateral practices. The Parties further acknowledge that the delivery location and warehouse particulars are not specified in this Contract, and each Party accepts the resulting risk of operational dispute, inability to tender/receive, and increased likelihood of conversion to cash settlement under Clause 1.3 and Clause 4.
+
+  1.5 Quality and Rejection Risk
+    The Parties acknowledge that quality specifications and tolerances for wheat are addressed only as set out in the Commodity clause (Clause 14) and any exchange/clearing delivery standards applied to this Contract. Each Party bears the risk of quality disputes, downgrades, allowances, rejection, or forced cash settlement where tendered wheat is alleged not to conform, including where the applicable standard is an exchange specification rather than a bespoke bilateral specification.
+
+  1.6 Counterparty, Clearing Member and Systemic Risk
+    Each Party bears the risk of the other Party’s insolvency or operational failure, and additionally the risk of default, suspension, or error by any clearing member, settlement bank, warehousing service provider, or the clearing corporation. The Parties acknowledge that the clearing corporation’s rules may allocate losses through default management processes and may impose haircuts, payment delays, or pro rata distributions, and each Party accepts the risk that recoveries may be partial and delayed.
+
+  1.7 Regulatory and Reclassification Risk
+    The Parties acknowledge that the presence of (i) clearing and exchange-linked processes, (ii) daily mark-to-market and daily variation margin, and/or (iii) cash settlement features may cause this Contract to be treated, characterised, reported, or regulated as a futures, option, or other derivative instrument rather than a bilateral OTC forward under applicable Indian law and regulatory guidance. Each Party bears its own risk, cost, and liability arising from any such classification or reclassification (including licensing, reporting, margin, position limits, tax, and enforceability consequences), and agrees to cooperate in good faith to implement any operational steps required by the relevant exchange/clearing corporation to maintain continuity of performance.
+
+2. Assignment  
+  2.1 Permitted Transfers  
+    Neither Mahadev Agro Trading Corporation (Buyer) nor Annapurna Farming Cooperative Society (Seller) may assign, transfer, novate or otherwise dispose of any of its rights or obligations under Contract OTC-IN-2CD8E540, in whole or in part, without the prior written consent of the other Party; provided that (a) either Party may, without such consent, create or permit to subsist a security interest over its receivables and/or rights to payment arising under this Contract in favour of any bank or financial institution financing its working capital, and (b) either Party may assign by way of security or collateral arrangement in connection with any exchange-clearing or clearing member arrangements that may be required to support daily mark-to-market margining or cash settlement election mechanics contemplated under this Contract. Any purported assignment or transfer in breach of this Clause 2 is void as between the Parties.
+
+  2.2 Consent and Credit Review  
+    Where consent is required under Clause 2.1, the non-assigning Party may condition its consent on (i) completion of a counterparty credit assessment of the proposed transferee, (ii) delivery of KYC documentation reasonably requested, and (iii) evidence that the proposed transferee is capable of performing the settlement and delivery (if any) obligations as described in Clause 4 (Settlement) and Clause 10 (Delivery). Consent shall be effective only if given in writing and signed by an authorised signatory of the non-assigning Party.
+
+  2.3 Novation and Release  
+    Any transfer of obligations (including any obligation to make or accept delivery, to make cash settlement payments, or to post or receive daily margin) shall be effected only by novation documented in writing among the Seller, the Buyer and the incoming party (and, if applicable, the relevant clearing member or clearing corporation). Unless the novation documentation expressly provides otherwise, the outgoing Party shall not be released or discharged from any liability accrued prior to the effective time of novation, and shall remain liable for all obligations not validly novated.
+
+  2.4 Process; Effectiveness  
+    Any permitted assignment or novation shall (i) identify Contract OTC-IN-2CD8E540, (ii) specify the effective date of transfer (which shall not be earlier than the date of execution of the relevant transfer documentation), and (iii) include an undertaking by the transferee to perform all transferred obligations. No assignment or novation shall be effective to the extent it would result in a split of performance that is not operationally feasible for settlement and delivery under Clause 4 (Settlement) and Clause 10 (Delivery).
+
+3. Parties  
+  3.1 Counterparties  
+  This Agricultural OTC Forward Contract (Confirmation) bearing reference OTC-IN-2CD8E540 is entered into on 05 April 2026 (the “Effective Date”) between (i) Mahadev Agro Trading Corporation, an entity organised and existing under the laws of India, acting as buyer (the “Buyer”); and (ii) Annapurna Farming Cooperative Society, a cooperative society registered in India, acting as seller (the “Seller”). The Buyer and the Seller are each a “Party” and together the “Parties”. The contractual obligations contemplated herein mature on 17 September 2026 (the “Maturity Date”).
+
+4. Settlement
+
+  4.1 Settlement Type  
+  Notwithstanding anything to the contrary in this Contract, the Transaction under Contract ID OTC-IN-2CD8E540 shall be cash settled only and shall not require or permit physical delivery of Wheat; any references to delivery mechanics, locations or warehousing in Clause 10 (Delivery) shall be construed as inapplicable to the extent inconsistent with this Clause 4.
+
+  4.2 Valuation and Settlement Price  
+  The cash settlement amount shall be determined by reference to the Final Settlement Price, being the official closing/settlement price for Wheat published by the relevant exchange for the contract month corresponding most closely to the Maturity Date (17/09/2026), as observed on the Valuation Date. The Valuation Date shall be the Maturity Date, or if such day is not a trading day for such exchange, the immediately preceding trading day. If the Final Settlement Price is not published or is, in the reasonable opinion of the Calculation Agent, manifestly erroneous, the Calculation Agent shall determine a commercially reasonable substitute price using (i) the next available published settlement price for such contract month, failing which (ii) the arithmetic mean of firm quotes obtained from at least three independent commodity brokers active in the Indian wheat market.
+
+  4.3 Cash Settlement Amount and Pay/Receive  
+  The Calculation Agent shall compute the Cash Settlement Amount as: (Final Settlement Price minus the Forward Price) multiplied by the Contract Quantity (as specified in Clause 14 (Commodity)). If the Cash Settlement Amount is positive, the Buyer shall pay the Cash Settlement Amount to the Seller; if negative, the Seller shall pay the absolute value of the Cash Settlement Amount to the Buyer.
+
+  4.4 Settlement Cycle and Payment  
+  Payment of the Cash Settlement Amount shall be made in INR by electronic transfer to the account notified by the receiving party, no later than T+2 Business Days following the Valuation Date, subject to any netting permitted under Clause 16 (Pricing and Payment).
+
+  4.5 Exchange Clearing and Trade Processing  
+  The Parties agree that, notwithstanding the Transaction being bilaterally negotiated OTC, it shall be submitted for clearing through a clearing corporation and processed in accordance with the applicable exchange and clearing corporation rules, including acceptance for clearing as a condition precedent to the Parties’ settlement obligations under this Clause 4. Upon acceptance for clearing, the Parties’ bilateral obligations shall be replaced by corresponding obligations to the clearing corporation to the extent provided under such rules.
+
+  4.6 Daily Mark-to-Market and Margin Settlement  
+  From and including the Effective Date (05/04/2026) until the Valuation Date, the Transaction shall be marked-to-market on each trading day using the relevant exchange’s official daily settlement price for Wheat, and variation margin (daily settlement) shall be payable by the out-of-the-money party to the in-the-money party (or, where applicable, to/from the clearing corporation) on a daily basis in accordance with the applicable clearing rules; any unpaid daily settlement amounts shall accrue interest at 11.00% per annum, calculated on an actual/365 basis, from the due date until paid.
+
+  4.7 Cash Settlement Option  
+  Without prejudice to Clause 4.1, the Buyer (as option holder) may elect, by written notice to the Seller delivered no later than 5 Business Days prior to 17/09/2026, to convert the cash settlement described in this Clause 4 into physical delivery settlement in accordance with Clause 10 (Delivery); failing timely exercise, cash settlement shall apply automatically. Any election under this Clause 4.7 shall be irrevocable once delivered.
+
+5. DEFAULT AND REMEDIES
+
+  5.1 Events of Default  
+  Each of Mahadev Agro Trading Corporation (Buyer) and Annapurna Farming Cooperative Society (Seller) will be in default (an “Event of Default”) upon the occurrence of any of the following: (a) failure to make any payment (including any margin or other collateral call) when due under this Contract and such failure continues for one (1) Business Day after written notice; (b) failure to deliver, accept delivery, or otherwise perform any material obligation under this Contract on the date required (including on the Maturity Date of 17/09/2026, as applicable) and such failure is not cured within two (2) Business Days after written notice; (c) any representation or statement made by the Defaulting Party in connection with this Contract proving materially incorrect when made or repeated; (d) repudiation of this Contract or a material part of it; (e) insolvency, inability to pay debts as they fall due, appointment of a receiver/liquidator/administrator, commencement of winding-up proceedings, or any analogous event under applicable Indian law; (f) illegality or regulatory prohibition that renders performance by the Defaulting Party unlawful, where the Defaulting Party has not used commercially reasonable efforts to overcome such impediment; or (g) failure to comply with any exchange/clearing requirement applicable to the settlement mechanics elected under Clause 4 (Settlement), where such failure results in rejection, suspension, or close-out of the position by the relevant clearing corporation.
+
+  5.2 Notice and Cure  
+  A notice designating an Event of Default must be in writing and specify the relevant failure. Cure periods, where provided in Clause 5.1, run from receipt of such notice. No cure period applies to repudiation or insolvency events.
+
+  5.3 Close-out; Determination of Loss  
+  Upon an Event of Default, the Non-Defaulting Party may, by written notice, designate an early close-out date (the “Close-out Date”), which may be the date of the notice or any later Business Day. On the Close-out Date, all outstanding obligations of both Parties under this Contract will be accelerated and terminated, and the Non-Defaulting Party will determine, acting in good faith and in a commercially reasonable manner, a single net close-out amount (the “Close-out Amount”) equal to: (a) the aggregate of all unpaid amounts due up to the Close-out Date; plus (b) the Non-Defaulting Party’s reasonable costs, expenses, and losses (including funding costs) incurred as a result of the termination; plus (c) if the Contract is subject to daily mark-to-market or exchange/clearing valuation under Clause 4 (Settlement) and/or Clause 13 (Margin), the then-current mark-to-market value and/or any final settlement/auction amount determined by the relevant exchange/clearing corporation (including any default fund charges, penalties, or liquidation losses) to the extent allocated to the Defaulting Party; minus (d) any amounts owed by the Non-Defaulting Party to the Defaulting Party as of the Close-out Date. The Close-out Amount will be payable by the Party for whom it is a net liability within two (2) Business Days after the Non-Defaulting Party’s close-out statement is delivered.
+
+  5.4 Set-off and Netting  
+  The Non-Defaulting Party may set off any Close-out Amount and any other amounts payable under this Contract against any amount (whether present or future, liquidated or unliquidated) owed by the Non-Defaulting Party to the Defaulting Party under this Contract. Any set-off will be effected in INR and, where currency conversion is required, at a commercially reasonable rate determined by the Non-Defaulting Party on the date of set-off.
+
+  5.5 Margin and Collateral Application  
+  Any margin, collateral, or other credit support posted in respect of this Contract (if any, as contemplated by Clause 13 (Margin)) may be applied by the Non-Defaulting Party and/or the clearing corporation (as applicable under Clause 4 (Settlement)) to satisfy the Close-out Amount and any unpaid amounts. The Defaulting Party remains liable for any shortfall after application of such amounts, and any excess (after satisfaction of all secured obligations) will be returned in accordance with the operational mechanics in Clause 13 (Margin).
+
+  5.6 Remedies for Delivery/Acceptance Failure; Replacement and Cover  
+  Without limiting Clause 5.3, if the Seller fails to deliver or the Buyer fails to accept delivery in accordance with Clause 10 (Delivery) and Clause 4 (Settlement), the Non-Defaulting Party may (a) effect a commercially reasonable cover purchase or replacement sale (as applicable) for the undelivered or unaccepted quantity, and recover from the Defaulting Party the resulting difference in price (including reasonable transport, handling, and financing costs), or (b) where cash settlement or exchange/clearing cash-out applies under Clause 4 (Settlement), recover the cash settlement differential and any clearing-imposed charges, in each case in addition to any other amounts due.
+
+  5.7 Interest; Costs  
+  Any overdue amount (including any Close-out Amount) will bear interest from (and including) the due date to (but excluding) the date of actual payment at 12% per annum, calculated on an actual/365 basis. The Defaulting Party will indemnify the Non-Defaulting Party for all reasonable out-of-pocket costs (including legal fees) incurred in enforcing this Clause 5.
+
+  5.8 No Waiver; Cumulative Rights  
+  The rights and remedies in this Clause 5 are cumulative and do not exclude any other rights available under applicable law. Any failure or delay in exercising a right does not operate as a waiver of that right.
+
+6. Governing Law  
+  6.1 Applicable Law  
+  This Contract (OTC-IN-2CD8E540) and any non-contractual obligations arising out of or in connection with it shall be governed by and construed in accordance with the laws of India.
+
+  6.2 Mandatory Rules and Enforceability  
+  The Parties intend that this Contract be enforceable as a commercial contract under applicable Indian law. Nothing in this Clause 6 limits the application of any mandatory provisions of Indian law or any mandatory directions of any competent Indian court or authority having jurisdiction over a Party or the subject matter of this Contract.
+
+7. Regulatory Compliance  
+  7.1 Regulatory Status and Characterisation  
+    The Parties acknowledge and agree that this transaction (OTC-IN-2CD8E540) is documented as an over-the-counter commodity derivative transaction referencing Wheat and is not intended to constitute a “forward contract” for purposes of any safe-harbour or exemption premised on mandatory physical delivery. The Parties further acknowledge that this transaction contains derivative features, including cash settlement mechanics and daily mark-to-market margining, and may therefore be treated, reported and/or regulated as a commodity derivative under applicable Indian law and the rules, circulars and directions of the Securities and Exchange Board of India (SEBI) and any relevant exchange/clearing framework, as applicable.
+
+  7.2 Execution, Clearing and Rulebook  
+    Notwithstanding the execution venue stated in the Contract Context as OTC, the Parties agree that the transaction may be submitted for novation to, and cleared through, a SEBI-recognised clearing corporation associated with a recognised stock exchange in India (the “Clearing Corporation”) in accordance with the applicable exchange rulebook, clearing regulations and margin framework in force from time to time. Upon acceptance for clearing, (i) the Clearing Corporation shall become counterparty to each Party in substitution for the other Party to the extent provided under such rules, and (ii) the terms of this Contract shall be deemed modified to the extent necessary to conform to such rules, including in relation to settlement finality, default management and close-out.
+
+  7.3 Reporting, Records and Regulatory Cooperation  
+    Each Party shall (a) make and maintain complete and accurate books and records relating to this Contract for a minimum period of eight (8) years from the Maturity Date (17/09/2026) or such longer period as required by applicable law, (b) provide trade, position, valuation and collateral information reasonably requested for regulatory reporting, audit, surveillance or inspection by SEBI, any recognised stock exchange, the Clearing Corporation or any other competent authority in India, and (c) promptly cooperate in good faith to correct any reporting errors, omissions or mismatches. Where a trade repository or reporting mechanism is applicable, the Parties agree that the Seller shall be the reporting party and the Buyer shall provide all information reasonably required to enable timely and accurate reporting.
+
+  7.4 Margining, Mark-to-Market and Collateral Controls  
+    The Parties agree that the Contract shall be valued on a daily mark-to-market basis using the settlement price reference and/or valuation methodology applied by the relevant recognised stock exchange or Clearing Corporation (or, if not cleared, a mutually agreed independent pricing source), and that variation margin shall be exchanged on each Business Day (daily) to reflect such mark-to-market movements. Eligible collateral shall be cash in INR and/or such other collateral as is accepted under the relevant exchange/clearing margin framework (if cleared) or, if uncleared, as mutually agreed in writing; haircuts, concentration limits, dispute thresholds and transfer timing shall follow the applicable margin framework or, if uncleared, customary bilateral practice. The Parties acknowledge that daily margining and mark-to-market are material economic terms of this Contract and are intended to operate independently of the payment mechanics set out in Clause 16 (Pricing and Payment) and the settlement mechanics set out in Clause 4 (Settlement).
+
+  7.5 Settlement Elections and Optionality  
+    (a) Cash Settlement Option. The Buyer (as option holder) shall have a unilateral cash settlement option, exercisable by written notice to the Seller, if (i) physical delivery is not capable of being completed within the delivery window specified in Clause 10 (Delivery) due to logistics constraints, warehouse admission refusal, or regulatory restriction, or (ii) the transaction has been accepted for clearing and the applicable clearing framework requires cash settlement. The exercise window shall be from five (5) Business Days prior to the last day of the delivery window until two (2) Business Days after such last day. Upon valid exercise, the Parties shall cash settle in INR an amount equal to the product of (A) the Contract Quantity (as specified in Clause 14 (Commodity)) and (B) the difference between the Settlement Price and the Contract Price (each as specified in Clause 4 (Settlement) and Clause 16 (Pricing and Payment)), with payment due on T+2 Business Days.  
+    (b) No Requirement to Specify Warehouse Here. Any physical delivery mechanics (including delivery points, if any) are addressed exclusively in Clause 10 (Delivery); for the avoidance of doubt, this Clause 7 does not specify any warehouse identification details.
+
+  7.6 Representations; Eligibility; Compliance Undertakings  
+    Each Party represents on the Effective Date (05/04/2026) and on each day until settlement that: (i) it is duly organised and validly existing under the laws of India, (ii) it has full power and authority to enter into and perform this Contract, (iii) it has obtained and will maintain all registrations, approvals and internal authorisations required for entering into commodity derivative transactions of this nature, and (iv) its entry into and performance of this Contract does not violate any applicable law, regulation, order or contractual restriction binding upon it. Each Party shall promptly notify the other of any regulatory inquiry, enforcement action, or material change in status that could reasonably be expected to affect its ability to perform.
+
+  7.7 Reclassification; Conforming Amendments  
+    If any competent authority, recognised stock exchange or Clearing Corporation determines, or either Party reasonably concludes, that this Contract must be recharacterised, reported, margined, cleared, or otherwise treated differently under applicable Indian law, the Parties shall act in good faith to execute such conforming amendments and operational changes as are reasonably necessary to give effect to such determination, including submission for clearing, modification of settlement mechanics, and alignment of margin and default processes, without prejudice to accrued rights and obligations. Any amendment process shall be subject to Clause 9 (Amendment).
+
+8. Termination
+
+  8.1 Termination Events  
+  This Contract (OTC-IN-2CD8E540) may be terminated prior to the Maturity Date (17/09/2026) upon the occurrence of any of the following: (a) an Event of Default (as defined in Clause 5 (Default and Remedies)) in respect of a Party which is continuing; (b) illegality, prohibition or change in law in India after the Effective Date (05/04/2026) which makes performance of this Contract unlawful or subject to any required governmental or regulatory consent that is not obtained despite commercially reasonable efforts; (c) imposition of any exchange, clearing corporation or regulatory requirement which mandates novation, clearing, exchange-execution, daily mark-to-market, or margining in a manner inconsistent with the Parties’ intended structure, and the Parties do not agree a compliant modification within ten (10) Business Days after written notice; or (d) a Force Majeure event (as described in Clause 11 (Force Majeure)) which continues for more than fifteen (15) consecutive days and materially prevents delivery, acceptance, or settlement.
+
+  8.2 Optional Early Termination  
+  The Buyer, Mahadev Agro Trading Corporation, has a unilateral early termination option exercisable by written notice to the Seller, Annapurna Farming Cooperative Society, during the period from 01/09/2026 to 10/09/2026 (both dates inclusive). If exercised, the Contract will terminate effective on the date specified in the notice (the “Early Termination Date”), being no earlier than two (2) Business Days after such notice. The economic effect of exercise is cash settlement of the outstanding transaction by reference to the Close-out Amount determined under Clause 8.4, in lieu of any further physical delivery obligations.
+
+  8.3 Termination Procedure  
+  The Party seeking to terminate (the “Terminating Party”) shall deliver a written notice specifying the applicable termination event and the proposed termination date. Termination shall be effective on the date stated in the notice (or, if later, the date the termination event is capable of being designated under Clause 5 (Default and Remedies)). The Parties shall cooperate in good faith to mitigate losses and to effect an orderly close-out, including cancellation of any pending logistics arrangements referenced in Clause 9 (Delivery) and any settlement mechanics referenced in Clause 4 (Settlement).
+
+  8.4 Close-out Amount; Mark-to-Market and Daily Margin True-up  
+  Upon termination (including under Clause 8.2), the Contract shall be cash-settled by payment of a single net amount (the “Close-out Amount”) from one Party to the other. The Close-out Amount shall be determined by the Terminating Party acting reasonably and in a commercially prudent manner as the mark-to-market value of the remaining obligations as of 5:00 p.m. IST on the Early Termination Date/termination effective date, using (i) the settlement price reference and methodology stated in Clause 4 (Settlement) and, where applicable, (ii) at least two (2) independent market quotations for comparable wheat forwards for the residual delivery period, or if not available, a commercially reasonable valuation model. Any initial and/or variation margin posted or called under Clause 13 (Margin) shall be taken into account and netted against the Close-out Amount, with a daily margin true-up through (and including) the termination effective date.
+
+  8.5 Payment Timing and Method on Termination  
+  The Close-out Amount (net of any margin set-off under Clause 8.4) shall be paid in INR by electronic funds transfer to the account last notified in writing by the receiving Party, by T+2 Business Days following calculation and delivery of a written statement showing reasonable detail of the calculation. Late payment interest (if any) shall apply as provided in Clause 16 (Pricing and Payment), and any dispute as to the calculation shall be handled in accordance with Clause 12 (Dispute Resolution), provided that undisputed amounts remain payable when due.
+
+  8.6 Survival  
+  Termination shall not affect (a) accrued payment obligations, (b) confidentiality and compliance undertakings stated in Clause 7 (Regulatory Compliance), (c) governing law and jurisdiction provisions in Clause 6 (Governing Law), and (d) dispute resolution provisions in Clause 12 (Dispute Resolution), all of which shall survive termination.
+
+9. Amendment
+
+  9.1 Form and Consent  
+  No amendment, modification, supplement or waiver of any provision of this Contract (OTC-IN-2CD8E540) shall be effective unless made in writing and executed by duly authorised signatories of Mahadev Agro Trading Corporation and Annapurna Farming Cooperative Society; provided that an exchange/clearing corporation may implement non-economic, operational or procedural changes (including changes required to give effect to its rules, risk controls or settlement processes) by written notice to both Parties where this Contract is submitted for clearing or settlement through such venue.
+
+  9.2 Material Terms; Economic Change  
+  Any change to price or pricing method, settlement type (including any election or conversion between physical and cash settlement), quantity or tolerance, delivery mechanics, dates (including Effective Date 05/04/2026 and Maturity Date 17/09/2026), margining methodology or frequency, or the insertion, removal or alteration of any optionality shall be deemed a material amendment and shall require prior written agreement of both Parties; any such amendment shall be treated as a change to economic terms and the Parties shall, before it becomes effective, confirm in writing the intended regulatory characterisation of the transaction as amended.
+
+  9.3 Retroactive Amendments  
+  Retroactive amendments are not permitted, except to correct manifest clerical or typographical errors or to align trade identifiers, and only to the extent such correction does not alter economic effect or settlement outcomes.
+
+  9.4 Regulatory and Venue-Driven Adjustments  
+  Where an amendment is required to comply with applicable law, regulation, or any mandatory direction of a competent authority in India, each Party shall cooperate in good faith to execute such amendment promptly; if the amendment would have a material adverse economic effect on a Party, it shall not take effect unless agreed in writing by both Parties, without prejudice to either Party’s rights under Clause 8 (Termination).
+
+10. Delivery
+
+  10.1 Method  
+  Delivery of the Commodity shall be effected by cash settlement only, and no physical tender, shipment, or warehouse receipt delivery shall be required or permitted under this Contract. The Parties agree that this Contract is intended to be economically settled by reference to the Settlement Price (as defined in Clause 4 (Settlement)) and that any references to “delivery”, “loading”, “unloading”, “handover” or similar concepts shall be construed accordingly.
+
+  10.2 Delivery Window  
+  The delivery/settlement window shall be from 05/09/2026 to 17/09/2026 (inclusive) (the “Delivery Window”). If the final day of the Delivery Window is not a Business Day, the Delivery Window shall be deemed to end on the immediately preceding Business Day.
+
+  10.3 Delivery Locations  
+  No load location, discharge location or designated warehouse shall apply. Title, risk of loss, and possession shall not transfer by virtue of this Contract.
+
+  10.4 Settlement Mechanics in Lieu of Delivery  
+  Within the Delivery Window, the Seller shall be deemed to have “delivered” and the Buyer shall be deemed to have “received” the Contract Quantity (as specified in Clause 14 (Commodity)) solely for the purpose of determining the cash settlement amount. The cash settlement amount shall be calculated and paid in accordance with Clause 4 (Settlement) and Clause 16 (Pricing and Payment).
+
+  10.5 Exchange-Style Mark-to-Market and Daily Margin  
+  Notwithstanding Clause 13 (Margin), the Parties agree that the outstanding economic exposure under this Contract shall be marked-to-market on each Business Day during the Delivery Window, and variation margin shall be called and posted on a daily basis in INR by close of business on the next Business Day, in an amount equal to the change in the mark-to-market value as determined by the Buyer acting reasonably and in good faith by reference to the Settlement Price methodology in Clause 4 (Settlement). Any unpaid daily variation margin shall accrue interest at 10.50% per annum until paid.
+
+  10.6 Buyer Cash-Settlement Option  
+  The Buyer shall have the unilateral right to elect, by written notice to the Seller delivered at any time up to 3 (three) Business Days prior to the start of the Delivery Window, that the Contract be cash-settled on the Maturity Date rather than across the Delivery Window, in which case a single cash settlement amount shall be determined by reference to the Settlement Price on 17/09/2026 and shall be payable on the immediately following Business Day. If the Buyer does not make such election, cash settlement shall occur across the Delivery Window as provided in Clause 10.4.
+
+11. Force Majeure
+
+  11.1 Definition  
+  “Force Majeure Event” means the occurrence, after the Effective Date (05/04/2026), of any event or circumstance beyond the reasonable control of the affected Party which prevents or materially delays that Party’s performance of any obligation under this Contract (including, for avoidance of doubt, any delivery, receipt, payment, margin transfer, or settlement-related obligation as applicable by reference to Clauses 6 (Settlement), 10 (Delivery) and 13 (Margin)), and which could not have been avoided by the exercise of reasonable diligence, including: act of God; drought, flood, cyclone, lightning, or other severe weather; crop disease or pest infestation affecting the relevant growing region; fire or explosion; war (declared or undeclared), terrorism, riot, civil commotion, or sabotage; strikes, lockouts or other industrial disputes not limited to the affected Party’s workforce; interruption or failure of transport (rail/road), fuel, electricity, telecommunications, or port/terminal operations; breakdown of material handling or weighing infrastructure; epidemic/pandemic and related governmental measures; and any change in law, governmental order, export/import restriction, procurement order, stock-limit order, movement restriction, quarantine, embargo, or refusal/suspension of licence that renders performance unlawful or impossible.
+
+  11.2 Notice and Evidence  
+  The affected Party shall give the other Party written notice as soon as reasonably practicable and in any event within two (2) Business Days after becoming aware of the Force Majeure Event, describing (i) the nature of the Force Majeure Event, (ii) the obligations affected, (iii) the estimated duration, and (iv) the mitigation steps being taken. The affected Party shall provide reasonable supporting evidence on request (including government notifications, carrier notices, or other third-party confirmations) and shall provide periodic updates at reasonable intervals.
+
+  11.3 Suspension; Mitigation  
+  During the continuance of a Force Majeure Event, the affected obligations shall be suspended to the extent and for the period that performance is prevented or materially delayed. The affected Party shall use commercially reasonable efforts to mitigate the effects of the Force Majeure Event, including by sourcing alternative transportation or logistics and by proposing practicable adjustments consistent with Clause 10 (Delivery) and Clause 6 (Settlement), provided that neither Party shall be required to incur material additional cost or accept materially adverse commercial terms to overcome the Force Majeure Event.
+
+  11.4 Market Disruption; Mark-to-Market and Margin Continuity  
+  Notwithstanding Clause 11.3, the Parties agree that a Force Majeure Event shall not excuse or suspend (i) the determination of daily mark-to-market valuation for risk management purposes, or (ii) the calling, posting and transfer of daily variation margin (if any) and any other collateral movements required under Clause 13 (Margin). If a Force Majeure Event prevents a Party from making a margin transfer through normal banking channels, that Party shall use best efforts to effect payment via an alternate channel reasonably acceptable to the other Party, and any shortfall shall accrue interest at the rate specified in Clause 15 (Pricing and Payment) (or, if not specified, at 12% per annum) from the due date until paid.
+
+  11.5 Substitution and Cash Settlement Option  
+  If a Force Majeure Event continues for ten (10) consecutive days or is reasonably expected to continue beyond the Delivery Window referred to in Clause 10 (Delivery), the Buyer (Mahadev Agro Trading Corporation) shall have a one-time option, exercisable by written notice within three (3) Business Days, to elect cash settlement in lieu of physical delivery for the affected undelivered quantity (as specified in Clause 14 (Commodity)). Upon such election, cash settlement shall occur on the second Business Day after the election notice, and the cash settlement amount shall be the difference between (A) the Contract Price determined under Clause 15 (Pricing and Payment) and (B) the Settlement Price being the arithmetic average of the last three (3) trading days’ closing prices for wheat on the National Commodity & Derivatives Exchange Limited (NCDEX) nearest-to-maturity wheat contract that most closely corresponds to the relevant delivery month, multiplied by the affected undelivered quantity; positive amounts shall be payable by the Seller (Annapurna Farming Cooperative Society) to the Buyer, and negative amounts by the Buyer to the Seller. This Clause 11.5 is intended to apply only upon a valid election and shall not be construed as granting general optionality outside a Force Majeure Event.
+
+  11.6 Termination for Prolonged Force Majeure  
+  If a Force Majeure Event continues for thirty (30) consecutive days and no cash settlement election has been made under Clause 11.5, either Party may terminate the affected portion of this Contract by written notice with immediate effect. Upon such termination, the Parties shall (i) perform a final mark-to-market valuation as of the termination date, (ii) settle any resulting net amount in cash within two (2) Business Days, and (iii) return any excess collateral in accordance with Clause 13 (Margin), in each case without prejudice to rights accrued prior to termination.
+
+  11.7 Exclusions  
+  A Force Majeure Event does not include (i) lack of funds, deterioration in creditworthiness, or inability to obtain financing, (ii) changes in market price or basis, (iii) failure of a subcontractor or supplier unless such failure is itself caused by a Force Majeure Event and could not reasonably have been avoided by the affected Party, or (iv) any event caused by the negligence, wilful misconduct, or breach of this Contract by the Party seeking relief.
+
+  11.8 Consequences; No Double Relief  
+  Relief under this Clause 11 is the sole contractual relief for Force Majeure Events, and the affected Party shall not be entitled to claim damages for non-performance to the extent excused under this Clause 11. No Party may obtain both (i) suspension of physical performance under Clause 11.3 and (ii) avoid cash settlement or margin obligations under Clauses 11.4 and 11.5 for the same period.
+
+12. Dispute Resolution  
+12.1 Good Faith Consultation  
+Any dispute, controversy or claim arising out of or in connection with this Contract (including any question regarding its existence, validity, interpretation, performance, breach or termination) (a “Dispute”) shall, as a condition precedent to arbitration, be referred to senior representatives of Mahadev Agro Trading Corporation and Annapurna Farming Cooperative Society for good faith negotiations. Either Party may give written notice of the Dispute to the other Party, following which the Parties shall meet (in person or by video conference) within ten (10) Business Days and attempt to resolve the Dispute for a further period of fifteen (15) Business Days, unless extended by mutual written agreement.
+
+12.2 Arbitration  
+If the Dispute is not resolved under Clause 12.1, it shall be finally resolved by arbitration administered by the Mumbai Centre for International Arbitration (“MCIA”) in accordance with the MCIA Rules in force when the Notice of Arbitration is submitted. The seat and legal place of arbitration shall be Mumbai, India. The tribunal shall consist of three (3) arbitrators; each Party shall appoint one (1) arbitrator within fifteen (15) Business Days of receipt of the Notice of Arbitration, and the two (2) party-appointed arbitrators shall appoint the presiding arbitrator within fifteen (15) Business Days thereafter. The language of the arbitration shall be English. The award shall be final and binding, and judgment upon the award may be entered and enforced in any court of competent jurisdiction.
+
+12.3 Interim Relief and Courts  
+Nothing in this Clause 12 prevents either Party from seeking interim, conservatory or injunctive relief (including for preservation of goods, collateral, evidence, or to maintain the status quo) from (i) the arbitral tribunal (including emergency arbitrator relief, if available), and/or (ii) the courts at the seat of arbitration. Any application to such courts shall not be deemed incompatible with, or a waiver of, the agreement to arbitrate.
+
+12.4 Consolidation; Joinder  
+The tribunal may, upon application of a Party and after hearing both Parties, permit consolidation of arbitrations or joinder of additional parties only where (i) all parties to be bound have consented in writing, or (ii) the disputes arise out of the same contract and involve common questions of law or fact and consolidation would not materially prejudice any party. For the avoidance of doubt, no consolidation or joinder shall be ordered so as to alter the Parties’ respective rights and obligations under this Contract, including as to settlement mechanics and close-out consequences described in Clause 5 and Clause 8.
+
+12.5 Continuity of Performance  
+Pending final resolution of any Dispute, the Parties shall continue to perform their undisputed obligations under this Contract, including any payment, margining and mark-to-market obligations (if any) and any delivery or settlement-related steps, except to the extent (i) performance is impossible, (ii) performance is suspended under Clause 11, or (iii) the tribunal or a competent court orders otherwise.
+
+12.6 Costs  
+The tribunal shall have power to allocate the costs of the arbitration (including MCIA fees, tribunal fees, legal fees and expert costs) between the Parties, having regard to the outcome of the arbitration and the conduct of the Parties.
+
+12.7 Confidentiality  
+The existence of the arbitration, all pleadings, evidence, submissions and orders, and any award shall be kept confidential by the Parties, save to the extent disclosure is required for enforcement, by applicable law or regulation, to a Party’s auditors, insurers, professional advisers, or any competent regulatory authority, or as contemplated by Clause 7.
+
+13. Margin
+
+  13.1 Margin Type  
+  The Parties agree that this Contract (OTC-IN-2CD8E540) is subject to (a) Initial Margin and (b) Variation Margin, each to be provided in Indian Rupees (INR) as credit support for the performance of all obligations under this Contract, without prejudice to any rights and remedies under Clause 5 (Default and Remedies) and Clause 8 (Termination).
+
+  13.2 Mark-to-Market and Valuation  
+  Variation Margin shall be determined on a marked-to-market basis as of the close of business in Mumbai on each Business Day from (and including) 05/04/2026 until (and including) 17/09/2026. The daily mark-to-market amount shall be calculated by reference to the Settlement Price Reference specified in Clause 4 (Settlement), applied to the outstanding Contract quantity specified in Clause 14 (Commodity), less the Contract Price determined under Clause 16 (Pricing and Payment), with appropriate adjustment for any partial performance recorded under Clause 10 (Delivery). The Non-Defaulting Party’s good faith determination shall apply unless manifest error is shown.
+
+  13.3 Margin Frequency and Calls  
+  Variation Margin shall be called and transferred daily. A margin call may be issued by either Party by written notice (including email) no later than 11:00 a.m. (Mumbai time) on the relevant Business Day, and the called amount shall be transferred no later than 3:00 p.m. (Mumbai time) on the same Business Day. Initial Margin shall be posted by each Party in the amount of INR 25,00,000 per Party within one (1) Business Day following the Effective Date (05/04/2026) and shall remain in place until all obligations are fully discharged.
+
+  13.4 Eligible Collateral and Haircuts  
+  Eligible collateral shall be limited to: (i) cash in INR; and (ii) Indian Government securities (G-Secs) with residual maturity not exceeding 5 years. Haircuts shall apply as follows: cash—0%; G-Secs—3%. Non-cash collateral shall be valued at its clean price as published by FBIL (or, if unavailable, the Parties’ mutually agreed pricing source) as of the relevant valuation time.
+
+  13.5 Custody and Control  
+  All collateral transfers shall be effected by way of pledge and/or transfer to a segregated collateral account maintained with a scheduled commercial bank in India agreed between the Parties, in the name of the collateral taker, with the collateral provider retaining beneficial interest subject to the security interest created. Each Party shall execute such documents and provide such authorisations as are reasonably required to perfect and enforce the relevant security interest.
+
+  13.6 Threshold, Minimum Transfer Amount and Interest  
+  The Parties agree a zero threshold for Variation Margin. The minimum transfer amount is INR 1,00,000. Cash collateral shall accrue interest at the overnight MIBOR rate (as published by FBIL) minus 25 basis points, calculated on an actual/365 basis and payable monthly in arrears, unless otherwise netted into the next Variation Margin call.
+
+  13.7 Substitution and Return  
+  Collateral may be substituted with Eligible Collateral of equal or greater value (after haircuts) upon one (1) Business Day’s prior notice, subject to the collateral taker’s reasonable operational requirements. Following the final settlement of all obligations under this Contract (including any cash settlement amount under Clause 4 (Settlement), if applicable), the collateral taker shall return remaining collateral (net of any amounts validly applied) within two (2) Business Days.
+
+  13.8 Use and Application; Remedies  
+  Upon an Event of Default under Clause 5 (Default and Remedies) or an early termination under Clause 8 (Termination), the Non-Defaulting Party may (without prior notice to the extent permitted by applicable law) realise, set-off and/or apply collateral to satisfy any amounts due, including any close-out amount, costs of enforcement, and unpaid interest, with any surplus returned to the collateral provider.
+
+14. COMMODITY
+
+14.1 Product  
+The Commodity under this Contract (OTC-IN-2CD8E540) is wheat (Triticum aestivum), of Indian origin, sound, fair and merchantable, fit for human consumption and compliant with applicable food safety and phytosanitary requirements in India.
+
+14.2 Quantity  
+The Contract Quantity is 500 MT (Five hundred metric tonnes) of wheat, with delivery tolerance of (i) underfill up to 2.0% and (ii) overfill up to 2.0%, at Seller’s election within such tolerance, subject to corresponding price adjustment in accordance with Clause 16 (Pricing and Payment).
+
+14.3 Quality  
+Unless otherwise agreed in writing by the Parties, the wheat shall conform to the following quality parameters, tested in accordance with Clause 15 (Inspection): moisture not exceeding 12.0% (w/w); foreign matter not exceeding 1.0% (w/w); damaged/shriveled grains not exceeding 2.0% (w/w); weevilled grains not exceeding 1.0% (count/weight basis as per customary trade practice); and free from live infestation and objectionable odour. Any lots failing the foregoing may be subject to rejection, replacement or price adjustment as provided in Clause 15 (Inspection) and Clause 5 (Default and Remedies), as applicable.
+
+15. Inspection
+
+  15.1 Inspection Right  
+  The Buyer (Mahadev Agro Trading Corporation) shall have the right, at its election, to inspect and test the Wheat for conformity with the specifications and standards set out in Clause 14 (Commodity) at multiple stages, including (i) pre-loading and/or at-loading at the Seller’s nominated dispatch point and (ii) post-delivery at the Buyer’s receiving point. The Buyer may appoint an independent third-party inspector/laboratory of repute in India for sampling and testing. Sampling shall be conducted in accordance with commercially accepted methods for bulk agricultural commodities, using representative composite samples, with sealed counter-samples retained by each Party.
+
+  15.2 Standard and Method  
+  Unless otherwise agreed in writing, testing shall be performed against the contractual quality parameters and tolerances described in Clause 14 (Commodity) and, where relevant, by reference to applicable Agmark/FSSAI-aligned testing practices customarily used for wheat in India. The inspector shall record the sampling date, lot identification, seal numbers, and chain of custody.
+
+  15.3 Costs  
+  Inspection and testing costs shall be borne by the Buyer, provided that where the Goods are determined to be non-conforming, the Seller shall reimburse the Buyer for reasonable, properly evidenced inspection and testing costs incurred for the relevant lot(s).
+
+  15.4 Notice; Time for Objection  
+  The Buyer shall notify the Seller of any alleged non-conformity promptly and in any event within three (3) Business Days after the earlier of (i) completion of post-delivery inspection/testing or (ii) the date the Goods are made available for unloading/receipt under Clause 10 (Delivery). Failure to provide such notice within the stated period shall constitute acceptance for purposes of quality/condition, save for latent defects not reasonably discoverable by such inspection.
+
+  15.5 Finality and Dispute of Results  
+  The results of the independent third-party inspector appointed by the Buyer shall be final and binding for purposes of acceptance/rejection unless the Seller, within one (1) Business Day of receipt of the results, requests a re-test based on the sealed counter-sample. Any re-test shall be performed by a mutually agreed NABL-accredited laboratory in India; failing agreement within one (1) Business Day, the re-test shall be conducted by a NABL-accredited laboratory appointed by the Buyer from its panel. The re-test result shall be final and binding.
+
+  15.6 Remedies  
+  If the Goods fail to conform to Clause 14 (Commodity), the Buyer may, by notice to the Seller (and without prejudice to any other rights under Clause 5 (Default and Remedies)), elect one or more of the following remedies: (a) reject the non-conforming Goods (in whole or in part); (b) require replacement with conforming Goods within the delivery window under Clause 10 (Delivery) as may be extended by mutual agreement; (c) agree a price adjustment reflecting the non-conformity; and/or (d) claim damages. Where the Buyer rejects Goods, the Seller shall promptly arrange, at its cost and risk, for removal/collection of the rejected Goods and shall remain responsible for all related costs and losses.
+
+16. Pricing and Payment  
+  16.1 Price Determination  
+  The price for Wheat under Contract ID OTC-IN-2CD8E540 shall be determined on an index-linked basis as follows: the “Forward Price” shall equal the arithmetic average of the official daily settlement prices (in INR per MT) for the “NCDEX Wheat (Khal) Futures” contract for the relevant delivery month corresponding to the Maturity Date (17/09/2026), as published by the exchange, for the five (5) Exchange Business Days immediately preceding (but excluding) 17/09/2026 (the “Pricing Period”). If the relevant futures contract is not available for the Pricing Period, the Parties shall use the nearest-to-maturity NCDEX wheat futures contract that is actively traded during the Pricing Period, with a commercially reasonable adjustment to reflect the difference in contract months.
+
+  16.2 Invoice Amount; Settlement Amount  
+  The amount payable by Buyer to Seller on settlement (the “Invoice Amount”) shall be calculated as: Forward Price × the delivered quantity of Wheat (as finally determined under Clause 15 (Inspection) and Clause 14 (Commodity)). Notwithstanding any provision contemplating physical delivery elsewhere in this Agreement, the Parties agree that this transaction shall be cash-settled on the Maturity Date, and the net cash amount (the “Settlement Amount”) shall be: (Forward Price − Reference Spot Price) × the contract quantity (as specified in Clause 14 (Commodity)), where “Reference Spot Price” means the Agmarknet modal price for Wheat for the market yard nearest to the discharge location (as specified in Clause 10 (Delivery)) published for 17/09/2026; if no publication is available for that date, the most recent prior published price shall be used.
+
+  16.3 Payment Method; Timing  
+  All payments shall be made in Indian Rupees (INR) by electronic funds transfer to the account notified by the receiving Party in writing at least two (2) Business Days prior to the due date. Payment of the Settlement Amount shall be due on T+1 Business Day following 17/09/2026 (or, if later, one (1) Business Day after final determination of the Forward Price and Reference Spot Price in accordance with this Clause 16).
+
+  16.4 Mark-to-Market and Daily Margin  
+  The Parties agree that this Contract shall be marked-to-market daily from the Effective Date (05/04/2026) until settlement. Variation margin shall be calculated each Business Day by reference to the change in the relevant NCDEX Wheat (Khal) Futures daily settlement price (INR/MT) multiplied by the contract quantity (as specified in Clause 14 (Commodity)), and shall be exchanged on a net basis. The margin call amount (if any) shall be notified by 11:00 a.m. IST on the next Business Day and shall be paid by 5:00 p.m. IST on the same day; failure to pay shall be treated as a payment default for purposes of Clause 5 (Default and Remedies). No initial margin is required.
+
+  16.5 Optional Cash Settlement Election  
+  Buyer (as option holder) may elect, by written notice to Seller delivered no later than 5:00 p.m. IST on any Business Day falling within the period commencing ten (10) Business Days prior to 17/09/2026 and ending two (2) Business Days prior to 17/09/2026 (the “Election Window”), to cash-settle the Contract pursuant to Clause 16.2 in lieu of any physical delivery mechanics set out in Clause 10 (Delivery). Upon a valid election, the Parties shall have no obligation to tender or take delivery, and only the Settlement Amount shall be payable in accordance with Clause 16.3.
+
+  16.6 Taxes; Withholding  
+  Each Party shall be responsible for its own taxes arising from payments under this Clause 16. If any withholding is required by applicable law, the paying Party shall withhold and remit the required amount and provide reasonable evidence of such remittance; the Parties shall cooperate in good faith to apply any available withholding reductions or exemptions.
+
+  16.7 Late Payment  
+  Any amount not paid when due under this Clause 16 shall accrue interest from (and including) the due date to (but excluding) the date of actual payment at 12% per annum, calculated on a daily basis and compounded monthly, without prejudice to rights under Clause 5 (Default and Remedies).

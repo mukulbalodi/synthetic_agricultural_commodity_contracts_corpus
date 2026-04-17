@@ -1,0 +1,280 @@
+
+AGRICULTURAL OTC FORWARD CONTRACT
+Contract ID: OTC-IN-DC874280
+Jurisdiction: India
+Execution Venue: OTC
+Effective Date: 2026-03-19
+Maturity Date: 2026-08-03
+Commodity: Corn
+Buyer: Vindhya Agro Commodities LLP
+Seller: Vidarbha Soybean Producers Ltd
+
+1. Parties
+  1.1 Identification
+  This Agricultural OTC Forward Contract (Contract ID: OTC-IN-DC874280) is entered into on 19 March 2026 (Effective Date) between: (a) Vidarbha Soybean Producers Ltd, a company incorporated in India, as seller (party_id: P-S-001) (Seller); and (b) Vindhya Agro Commodities LLP, a limited liability partnership organised under the laws of India, as buyer (party_id: P-B-001) (Buyer). The Parties agree that this Contract is a bilateral OTC forward for the physical sale and purchase of corn with mandatory physical delivery and acceptance, with final performance no later than 03 August 2026 (Maturity Date). Each Party acts as principal and not as agent, broker or clearing member, and no part of this Contract is intended to be cleared or settled through any exchange or clearing corporation.
+
+2. Commodity
+
+  2.1 Commodity Specification  
+  The commodity under this Agricultural OTC Forward Contract (OTC-IN-DC874280) is corn (maize), Indian origin, current season crop, sound, fair and merchantable, fit for human and/or feed use and suitable for normal commercial handling and storage. Grade: FAQ (Fair Average Quality) maize, as commonly traded in India, meeting the quality parameters set out below.
+
+  2.2 Quantity and Unit  
+  Contract quantity: 500 MT (five hundred metric tonnes) of corn, with quantity tolerance of underfill up to 2.0% and overfill up to 2.0%, measured on a certified weighbridge at the delivery warehouse; any underfill/overfill within such tolerance shall be deemed due performance and shall be priced at the Contract Price in accordance with Clause 3 (Pricing and Payment).
+
+  2.3 Quality Parameters  
+  The corn tendered shall conform, at the point of delivery, to the following maximum limits (unless otherwise agreed in writing by both Parties): moisture 14.0% (w/w); foreign matter 2.0% (w/w); damaged grains (including weevilled, mouldy and heat-damaged) 5.0% (w/w). The corn shall be free from live infestation and shall not have abnormal odour, fungal contamination or visible toxic contamination; aflatoxin (B1) shall not exceed 20 ppb. Packaging: new/clean HDPE bags of 50 kg net each, machine stitched, or bulk, as mutually agreed not later than ten (10) Business Days prior to the start of the Delivery Window under Clause 4 (Delivery).
+
+3. Pricing and Payment  
+  3.1 Price and Price Reference  
+    The Parties agree that the Transaction is a physically deliverable OTC forward for Corn as described in Clause 2 (Commodity). The Contract Price is INR 22,450 per MT (Rupees twenty-two thousand four hundred fifty per metric tonne), fixed on the Effective Date (19 March 2026) and not subject to mark-to-market, daily re-pricing, or any exchange-based settlement mechanism. The total Contract Quantity is 500 MT with a quantity tolerance of ±2% (i.e., Seller shall deliver and Buyer shall take delivery of not less than 490 MT and not more than 510 MT), and the Contract Value shall be the delivered quantity (as determined under Clause 7 (Inspection)) multiplied by the Contract Price.
+
+  3.2 Invoicing and Payment Mechanics  
+    Payment method: NEFT/RTGS bank transfer in immediately available funds to the Seller’s nominated bank account (as notified in writing). Payment trigger: (i) completion of physical delivery at the Delivery Point and within the Delivery Window as set out in Clause 4 (Delivery), and (ii) receipt by Buyer of a valid tax invoice and customary delivery documents evidencing delivery (including weighbridge slip and e-way bill, as applicable). Payment timing: Net 3 Business Days from the Payment trigger. All payments shall be made in INR, free and clear of any set-off, counterclaim, or deduction, save as required by applicable law (including withholding), in which case the paying Party shall provide reasonable evidence of such deduction and the amount withheld.
+
+  3.3 Taxes and Statutory Charges  
+    Prices are exclusive of GST and any other indirect taxes applicable to the supply of goods in India. GST, if applicable, shall be charged in the Seller’s tax invoice and paid by Buyer together with the Contract Value against a valid invoice raised in accordance with applicable law. Any stamp duties or similar documentary levies (if any) on this Contract shall be borne equally by the Parties unless mandatory law requires otherwise.
+
+  3.4 Late Payment  
+    Any amount not paid when due shall accrue interest from (and including) the due date to (but excluding) the date of actual payment at 12% per annum, calculated on a daily basis and compounded monthly. Interest is payable on demand and is without prejudice to any other rights or remedies available to the non-defaulting Party under Clause 9 (Default and Remedies).
+
+4. Delivery
+
+  4.1 Incoterm  
+  Delivery shall be on DAP (Incoterms® 2020) basis to the Discharge Location specified in Clause 4.3.
+
+  4.2 Delivery Window  
+  The Seller shall tender, and the Buyer shall take, physical delivery of the Commodity during the period from 15-July-2026 to 03-Aug-2026 (inclusive) (the “Delivery Window”). Delivery outside the Delivery Window shall require the written agreement of both Parties.
+
+  4.3 Delivery Locations and Method  
+  Delivery method is physical delivery only. The Seller shall deliver the Commodity by road transport to: Shri Balaji Warehousing & Logistics, Nagpur—Bhandara Road, Mouza Besa, Nagpur, Maharashtra, India (the “Delivery Point”), being WDRA-accredited warehouse location. Warehouse ID: WDRA/MH/NGP/WH-019874. Warehouse accreditation: WDRA (Warehousing (Development and Regulation) Authority), India. Title and risk shall pass in accordance with the DAP term upon the Commodity being placed at the Buyer’s disposal at the Delivery Point, ready for unloading.
+
+  4.4 Quantity and Packaging  
+  The delivery quantity shall be 500 MT (five hundred metric tonnes) of Corn, with a quantity tolerance of underfill up to 2.0% and overfill up to 2.0% at the Seller’s election, measured on certified weighbridge weights at the Delivery Point. The Commodity shall be delivered in sound, clean, dry, sealed bulk trucks suitable for food/feed grains, with tarpaulin cover and without prior carriage of hazardous or odorous cargo.
+
+  4.5 Quality and Condition on Delivery  
+  The Commodity delivered shall conform to the contract quality specification for Corn and be of the current season crop, wholesome, free from live infestation and objectionable odour. Unless otherwise agreed in writing, the quality parameters as per Clause 2 shall apply on delivery at the Delivery Point. Sampling and testing shall be carried out at the Delivery Point in accordance with the inspection procedure referenced in Clause 7 (Inspection).
+
+  4.6 Delivery Documentation  
+  On each truckload, the Seller shall provide: (i) tax invoice; (ii) e-way bill as applicable; (iii) weighment slip(s); (iv) lorry receipt/consignment note; and (v) quality certificate issued by the warehouse/independent assayer (as applicable under Clause 7). The Buyer shall not be obliged to accept delivery unless the foregoing documents are tendered contemporaneously with delivery.
+
+  4.7 Scheduling; Notices  
+  The Seller shall give the Buyer at least three (3) Business Days’ prior written notice of the expected dispatch schedule, including number of vehicles, estimated arrival times, and approximate tonnage per vehicle. The Buyer shall provide reasonable unloading slots during normal warehouse receiving hours. Neither Party may unreasonably withhold or delay agreement to practical scheduling within the Delivery Window.
+
+  4.8 Partial Deliveries; Completion  
+  Delivery may be made in multiple lots/truckloads within the Delivery Window. Delivery shall be deemed completed only when the full Contract quantity (as adjusted by the tolerance in Clause 4.4) has been delivered at the Delivery Point, accepted (or deemed accepted) following inspection under Clause 7, and recorded by the warehouse inward/GRN (or equivalent) for each lot.
+
+  4.9 Failure to Deliver or Take Delivery  
+  Any failure by the Seller to deliver, or by the Buyer to take delivery, in accordance with this Clause 4 shall constitute a delivery default, subject to Force Majeure (Clause 8), and shall be dealt with under Clause 9 (Default and Remedies).
+
+5. Settlement
+
+  5.1 Settlement Type  
+  Settlement is by physical delivery only. Each Party’s obligations to deliver and to take delivery of the Commodity are absolute and bilateral, subject only to the express provisions of this Agreement, and neither Party has any right (whether by election, option, or otherwise) to require cash settlement in lieu of delivery.
+
+  5.2 Settlement Quantity and Quality  
+  The Contract Quantity to be settled by physical delivery is 500 MT of Corn, with a delivery tolerance of underfill up to 2% and overfill up to 2%, with any such permitted variance to be priced and paid in accordance with Clause 3 (Pricing and Payment). The Corn delivered in settlement shall conform to the contract specification set out in Clause 2 (Commodity), including (without limitation) moisture not exceeding 14.0% (w/w), foreign matter not exceeding 2.0% (w/w), damaged grain not exceeding 3.0% (w/w), and aflatoxin not exceeding 20 ppb, as determined in accordance with Clause 7 (Inspection).
+
+  5.3 Settlement Cycle and Documents  
+  Settlement shall occur on the Delivery Date(s) within the Delivery Window specified in Clause 4 (Delivery), by completion of physical delivery at the agreed delivery point and transfer of title and risk as provided in Clause 4. The Seller shall provide the customary documents evidencing delivery, including (as applicable) delivery challan/lorry receipt, weighbridge slip(s), tax invoice, and such quality/analysis certificate(s) issued under Clause 7 (Inspection) as are available for the relevant lot.
+
+  5.4 Settlement Location (Warehouse)  
+  Physical settlement shall be effected at WDRA-accredited warehouse as the Parties may mutually agree in writing in accordance with Clause 4 (Delivery).
+
+6. Margin
+
+  6.1 Margin and Collateral
+  No margin, security, collateral or other credit support shall be required or exchanged by either Party in respect of this Contract, and neither Party shall have any right to demand, call for or require any initial margin or variation margin (including any mark-to-market, top-up or maintenance margin) during the term of this Contract. For the avoidance of doubt, this Contract is a bilateral, physically deliverable OTC forward and shall not be cleared or supported through any clearing corporation, exchange mechanism or daily margining arrangement; performance is to be effected by physical delivery in accordance with Clause 4 (Delivery) and physical settlement in accordance with Clause 5 (Settlement).
+
+7. Inspection
+
+  7.1 Inspection Right and Stage  
+  Buyer shall have the right to inspect and test the Corn for compliance with the Contract Specification, and such inspection shall be carried out at multiple stages: (i) at the Seller’s loading point immediately prior to or during loading (At-Loading), and (ii) at the delivery warehouse upon receipt and prior to unloading/acceptance (Warehouse/Post-Delivery). For the avoidance of doubt, nothing in this Clause 7 relieves either Party from its physical delivery and acceptance obligations as set out in Clause 4 (Delivery) and Clause 5 (Settlement).
+
+  7.2 Quality Standard and Parameters  
+  The quality standard reference shall be the Contract Specification for Corn. Unless otherwise agreed in writing by both Parties, the Corn shall meet, at a minimum, the following parameters at the point of delivery: moisture not more than 14.0% (w/w); foreign matter not more than 2.0% (w/w); damaged grains not more than 5.0% (w/w); broken kernels not more than 4.0% (w/w); weevilled/insect-damaged grains not more than 2.0% (w/w); aflatoxin (B1) not more than 20 ppb; free from live infestation; and sound, fair merchantable quality fit for human/animal feed use.
+
+  7.3 Sampling and Testing Procedure  
+  Sampling shall be representative and conducted using standard grain sampling practice (lot-wise composite samples drawn across the consignment). Samples shall be sealed and labelled with Contract ID OTC-IN-DC874280, truck/lot identification, date and time of sampling, and signatures of both Parties’ representatives present. Testing shall be performed using calibrated moisture meter and sieve/hand-pick methods for foreign matter/broken/damaged, and laboratory testing for aflatoxin where invoked under Clause 7.4. Each Party shall be entitled to be present (or represented) during sampling and sealing; absence after reasonable notice shall not invalidate the sampling if the procedure above is followed.
+
+  7.4 Inspector; Costs  
+  Inspection and testing shall be conducted by an independent third-party inspector mutually appointed by the Parties from a panel of NABL-accredited laboratories/inspection agencies operating in India. The costs of routine inspection at loading and warehouse receipt shall be shared equally (Shared). If a non-conformance is established under Clause 7.5, the reasonable costs of confirmatory testing and the inspector’s fees shall be borne by the Non-Defaulting Party, recoverable from the Defaulting Party.
+
+  7.5 Non-Conformance; Remedies  
+  If inspection indicates that the Corn does not conform to Clause 7.2, Buyer may, acting reasonably and in good faith, elect one or more of the following remedies: (a) reject the non-conforming lot(s) (Reject Goods); (b) require Seller to replace the rejected quantity with conforming Corn within the delivery window set out in Clause 4 (Replacement); (c) agree a mutually documented price adjustment reflecting the quality deviation (Price Adjustment); and/or (d) claim damages in accordance with Clause 9 (Default and Remedies) to the extent not otherwise compensated (Damages). Any election under this Clause 7.5 shall be exercised promptly and, in any event, within twenty-four (24) hours of the relevant test report being issued at the warehouse stage, failing which the goods shall be deemed accepted for quality (without prejudice to latent defect claims limited to aflatoxin and contamination).
+
+  7.6 Finality of Results and Dispute Testing  
+  Test results shall be final and binding (finality_of_test_results = true) unless, within twelve (12) hours of receipt of the relevant report, the non-accepting Party requests a referee test on the sealed retained sample. The referee test shall be performed by a different NABL-accredited laboratory mutually selected within one (1) Business Day; the referee result shall be final and binding for the relevant parameter(s). Pending referee results, the Parties shall preserve the sealed retained sample and maintain the goods in a segregated condition at the warehouse.
+
+  7.7 Delivery Warehouse Identification (India)  
+  For purposes of inspection at the warehouse stage, delivery shall be inspected at the WDRA-accredited warehouse identified in Clause 4 (Delivery).
+
+8. Force Majeure
+
+  8.1 Definition
+  “Force Majeure Event” means the occurrence, after the Effective Date (19 March 2026), of any event or circumstance beyond the reasonable control of the Party affected which, despite that Party’s exercise of reasonable diligence and commercially reasonable efforts, prevents or materially delays the performance of its obligations under this Contract (including the physical delivery and acceptance obligations referenced in Clause 4 and the physical settlement structure referenced in Clause 5), including: (a) act of God, flood, drought, lightning, cyclone, earthquake or other natural calamity affecting the crop, storage or transportation; (b) epidemic or pandemic and related governmental restrictions; (c) war (declared or undeclared), terrorism, riot, civil commotion or sabotage; (d) fire, explosion or accidental breakdown at storage or handling facilities; (e) strike, lockout or other industrial disturbance (excluding disputes limited to the affected Party’s own workforce where reasonable alternatives exist); (f) failure or interruption of rail/road transport networks, port/terminal closures, or general shortage of wagons/trucks not caused by the affected Party; (g) any law, regulation, order, direction, embargo, export/import restriction, movement control order, seizure, requisition or other act of any Governmental Authority in India which renders performance unlawful or impossible; and (h) denial, suspension or material restriction of access to the delivery warehouse specified in Clause 4 (including where such restriction arises from governmental action or a casualty at the facility). Force Majeure Event does not include (i) lack of funds, adverse price movements, changes in market conditions, or economic hardship, (ii) a Party’s failure to obtain internal approvals, (iii) failure of a subcontractor or carrier unless itself caused by a Force Majeure Event, or (iv) any event that the affected Party could have avoided or overcome by reasonable alternative sourcing, routing or performance.
+
+  8.2 Notice and Evidence
+  The affected Party shall notify the other Party in writing as soon as practicable and, in any event, within two (2) Business Days after becoming aware of the Force Majeure Event, describing the nature of the Force Majeure Event, the obligations affected, the expected duration, and the mitigation steps being taken. The affected Party shall, upon reasonable request, provide supporting evidence (including governmental notifications, transport advisories, warehouse communications, or insurer/assessor reports, as applicable) and shall provide periodic updates at reasonable intervals.
+
+  8.3 Suspension; Mitigation
+  During the continuance of a Force Majeure Event, the affected obligations shall be suspended to the extent and for the period they are prevented or materially delayed. The affected Party shall use commercially reasonable efforts to mitigate the effects of the Force Majeure Event, including by adopting reasonable alternative means of performance consistent with the physical delivery structure in Clause 4 (for example, alternative routing, alternative loading/discharge arrangements, or rescheduling within the Delivery Window stated in Clause 4), provided that no Party shall be required to incur materially disproportionate cost or to accept materially different performance than contemplated by Clause 4.
+
+  8.4 Consequences for Delivery and Payment
+  If a Force Majeure Event affects delivery, loading, transport, receipt, sampling or inspection, the Parties shall cooperate in good faith to agree a revised delivery schedule within the Delivery Window under Clause 4, or, where the Force Majeure Event prevents completion within that window, a mutually agreed extension for the minimum period reasonably required to complete physical delivery. Any payment obligation under Clause 3 that is triggered by delivery (or documents linked to delivery) shall be correspondingly deferred to the extent such trigger has not occurred due to the Force Majeure Event; provided that no deferral shall apply to amounts properly due for any portion of Goods already delivered and accepted.
+
+  8.5 Prolonged Force Majeure; Termination by Mutual Process
+  If a Force Majeure Event continues (or is reasonably expected to continue) for more than fifteen (15) consecutive days and, as a result, physical delivery cannot be completed by the Maturity Date (03 August 2026) or within any mutually agreed extension under Clause 8.4, either Party may propose in writing a termination of the affected undelivered portion. Any such termination shall take effect only upon written agreement of both Parties on (i) the undelivered quantity to be cancelled and (ii) the resulting close-out logistics and accounting for any delivered quantities; and, for the avoidance of doubt, no cash-settlement substitution or unilateral conversion to a financial settlement shall apply.
+
+  8.6 No Excuse for Prior Non-Performance
+  A Party may not rely on a Force Majeure Event to excuse any failure to perform that occurred before the Force Majeure Event arose, nor to excuse obligations not affected by the Force Majeure Event.
+
+  8.7 Allocation
+  Where a Force Majeure Event affects only part of the Seller’s ability to perform deliveries of corn under this Contract, the Seller shall allocate available conforming goods to this Contract on a fair and reasonable basis, acting in good faith and consistent with its physical supply capabilities; provided that the Seller shall not allocate in a manner that prefers higher-priced sales to the detriment of this Contract.
+
+9. Default and Remedies
+
+9.1 Events of Default  
+An “Event of Default” occurs if, at any time on or after the Effective Date (19 March 2026) and prior to final discharge of all obligations under this Contract: (a) the Seller fails to tender for physical delivery the Contracted Corn in accordance with Clause 4 (Delivery) and Clause 5 (Settlement); (b) the Buyer fails to pay any amount when due under Clause 3 (Pricing and Payment) and such failure is not cured within two (2) Business Days after written notice from the Seller; (c) either Party repudiates, disclaims or otherwise evidences an intention not to perform any material obligation under this Contract; (d) either Party becomes insolvent, admits inability to pay debts as they fall due, enters into any arrangement or composition with creditors, is subject to a moratorium, or any analogous event occurs under applicable Indian law; (e) a resolution is passed or an order is made for winding up (other than a solvent amalgamation or reconstruction) or a receiver, administrator, liquidator or similar officer is appointed over a material part of a Party’s assets; or (f) any representation, undertaking or statement made by a Party in connection with this Contract is materially untrue or misleading when made and remains unremedied for five (5) Business Days after written notice.
+
+9.2 Notice and Cure  
+Except for a failure to pay under Clause 3 (Pricing and Payment) (for which the cure period is stated in Clause 9.1(b)) and except where cure is not reasonably capable, the Non-Defaulting Party shall give written notice specifying the Event of Default and allowing the Defaulting Party three (3) Business Days to cure, where capable of cure. Any cure shall be effective only if it results in full performance (including physical tender/acceptance steps, as applicable) and reimbursement of reasonable documented out-of-pocket costs caused by the default.
+
+9.3 Remedies  
+Upon the occurrence and continuation of an Event of Default, the Non-Defaulting Party may, by written notice to the Defaulting Party, exercise one or more of the following remedies (without creating any right of unilateral optionality as to settlement type and without affecting the continuing physical-delivery nature of this Contract):  
+(a) Specific Performance: require performance in kind, including tender and acceptance of physical delivery of Corn, to the extent available under applicable law, in addition to any other relief.  
+(b) Cover / Resale and Price Difference: if the Seller defaults, the Buyer may purchase substitute corn of comparable grade and specification (a “Cover Purchase”); if the Buyer defaults, the Seller may resell the Contracted Corn (a “Resale”). The Defaulting Party shall pay the Non-Defaulting Party the positive difference (if any) between (i) the contract price determined under Clause 3 (Pricing and Payment) for the undelivered/undischarged quantity and (ii) the bona fide cover/resale price obtained in a commercially reasonable manner, plus reasonable documented transport, handling, warehousing, inspection and financing costs incurred as a direct result of the default, less costs avoided.  
+(c) Liquidated Handling and Storage: where default causes the Non-Defaulting Party to incur warehouse, demurrage, detention, weighment, fumigation or similar charges at or in connection with the delivery point, the Defaulting Party shall reimburse such charges on an at-cost basis against supporting invoices.  
+(d) Interest on Late Payment: any overdue amount shall accrue interest from the due date to the date of actual payment (both before and after judgment, if any) at 12.0% per annum, calculated on a daily basis and compounded monthly.  
+(e) Set-off: to the extent permitted by applicable law, the Non-Defaulting Party may set off any undisputed amounts owed by it to the Defaulting Party against any amounts due from the Defaulting Party under this Contract.
+
+9.4 Determination of Loss  
+Any cover/resale and any loss determination under Clause 9.3 shall be made in good faith and in a commercially reasonable manner, using available market evidence for corn of comparable quality and delivery terms in India, and shall be supported by reasonable documentation (including purchase/sale invoices, freight/handling bills, and inspection/assay results where relevant). The Non-Defaulting Party shall use reasonable efforts to mitigate its losses.
+
+9.5 Quality and Quantity Disputes  
+Where a dispute arises as to quantity or quality upon tender or receipt, the Parties’ rights and remedies shall be exercised consistently with Clause 7 (Inspection) and Clause 4 (Delivery). Rejection, replacement, price adjustment (if agreed under Clause 7), or acceptance with reservation shall not, by itself, constitute a waiver of any Event of Default or any claim for damages arising from non-conformity.
+
+9.6 No Waiver; Cumulative Rights  
+No failure or delay by either Party in exercising any right or remedy under this Clause 9 operates as a waiver. Rights and remedies under this Clause 9 are cumulative and are in addition to any rights available under applicable law, provided that no remedy shall convert this Contract into a cash-settled instrument or otherwise negate the Parties’ physical delivery obligations under Clause 5 (Settlement).
+
+9.7 Delivery Location and Warehouse Continuity  
+All default remedies that involve tender, storage, resale or cover shall be performed by reference to the delivery location and warehouse arrangements specified in Clause 4 (Delivery), including the Warehouse ID and accreditation stated therein, and the Parties shall cooperate to issue or procure all warehouse, gate-pass and documentation required to effect physical movement and title transfer of the Corn notwithstanding the default.
+
+10. Termination
+
+10.1 Termination Events  
+  (a) An “Early Termination Event” occurs if, in respect of either Party: (i) a Default occurs and is continuing under Clause 9 (Default and Remedies); (ii) a Force Majeure event occurs and continues beyond the period (and subject to the consequences) set out in Clause 8 (Force Majeure); (iii) any governmental, regulatory or court action in India makes performance of the physical sale and purchase, storage, movement or delivery of the Corn unlawful (and such illegality is not cured within five (5) Business Days after notice); or (iv) the Parties mutually agree in writing to terminate this Contract (in whole or in part).  
+  (b) No termination may be effected by either Party at its sole discretion; any early termination must arise solely from an Early Termination Event or mutual written agreement under Clause 10.1(a)(iv).
+
+10.2 Notice and Designation  
+  (a) Upon the occurrence of an Early Termination Event, the Non-Defaulting Party (or, in the case of Clause 10.1(a)(ii) or (iii), either Party) may designate by written notice an early termination date (the “Early Termination Date”) not earlier than two (2) Business Days after such notice is deemed received.  
+  (b) The notice must identify the relevant Early Termination Event, the Early Termination Date, and the portion of the Contract (if any) being terminated.
+
+10.3 Effect on Physical Delivery Obligations  
+  (a) Termination under this Clause 10 applies only to the undelivered balance of the Corn as at the Early Termination Date; any quantity already delivered and accepted remains subject to payment and other accrued obligations.  
+  (b) The Parties confirm that this Contract is intended to be physically settled; nothing in this Clause 10 permits or creates a right for either Party to elect cash settlement in substitution for delivery, except to the limited extent of a damages/close-out amount determined under Clause 10.4 as a remedy for non-performance.
+
+10.4 Close-out and Amount Payable  
+  (a) Following a valid designation of an Early Termination Date, the Non-Defaulting Party shall determine, acting reasonably and in good faith, a single net amount (the “Termination Amount”) representing the direct loss or cost (as the case may be) incurred as a result of the termination in relation to the undelivered balance, including commercially reasonable costs of entering into one or more replacement physical purchase/sale transactions for corn of equivalent quality and delivery profile, and documented third-party costs unavoidably incurred (including transport cancellation charges, warehousing and handling charges).  
+  (b) The Termination Amount shall be expressed in Indian Rupees (INR) and shall be payable by the Party owing it within three (3) Business Days after receipt of a written statement setting out reasonable details of the calculation and supporting documents.  
+  (c) For avoidance of doubt, the Termination Amount is a compensatory remedy and is not a mark-to-market or daily-settled amount, and no daily variation margining is created or implied.
+
+10.5 Delivery Location and Warehouse Parameters (India)  
+  The Parties acknowledge that delivery is to be effected through an identifiable warehouse in India as specified in Clause 4 (Delivery). Any close-out determination under Clause 10.4 shall assume replacement performance on substantially similar warehouse delivery terms to those set out in Clause 4, unless such performance is not commercially practicable due to the relevant Early Termination Event.
+
+10.6 Survival  
+  Clauses 10.3 to 10.6 (inclusive), and any obligations which by their nature are intended to survive (including payment, confidentiality of pricing and settlement information, and dispute-related obligations), shall survive termination and/or expiry of this Contract.
+
+11. Regulatory
+
+11.1 Forward Classification and Delivery Intent  
+    The Parties confirm that this Agreement (OTC-IN-DC874280) is a bilateral, privately negotiated OTC forward contract for the purchase and sale of Corn, entered into for commercial purposes with the genuine intent and binding obligation of both Parties to make and take physical delivery in accordance with the Delivery and Settlement provisions (Clauses 4 and 5). The Parties further agree that no term of this Agreement grants either Party any unilateral right or option to avoid, defer, or elect against physical delivery, and that performance is not intended to be, and shall not be construed as, cash-settled or mark-to-market.
+
+11.2 Delivery Window; Identifiable Delivery Point (India)  
+    The Parties acknowledge and agree that physical delivery shall occur only within the delivery window specified in the Delivery clause (Clause 4) and that delivery shall be effected at the identified warehouse specified therein. For avoidance of doubt, title transfer and delivery documentation shall be consistent with a deliverable forward and shall not reference any exchange mechanism.
+
+11.3 Commodity Specification; Quantity and Quality  
+    The Parties confirm that the contract specifies a fixed deliverable quantity and unit, including tolerance, and commodity grade and quality parameters for Corn, as set out in the Commodity clause (Clause 2) and the Inspection clause (Clause 7). The Parties shall not amend the commodity specifications in a manner that would convert the transaction into a financially settled instrument.
+
+11.4 Pricing, Payment and Margining Characteristics  
+    The Parties confirm that the pricing method and payment terms are as stated in the Pricing and Payment clause (Clause 3) and are not based on daily mark-to-market settlement. Any credit support or collateral arrangements (if any) shall be strictly bilateral and shall not require, contemplate, or operate as daily variation margining, nor be structured to resemble exchange-style margining or clearing (see Clause 6).
+
+11.5 Regulatory Conduct; Records and Cooperation  
+    Each Party shall comply with all applicable Indian laws, rules, directions and guidelines relevant to OTC commodity forward transactions, including any applicable reporting, record retention, KYC/AML, and tax requirements. Each Party shall maintain complete and accurate records evidencing the commercial nature of this forward (including delivery scheduling, warehouse documents, weighment/assay results, invoices and transport documentation) for at least eight (8) years from the Maturity Date (03 August 2026), and shall promptly provide reasonable cooperation and information to the other Party to support regulatory enquiries, audits, or confirmations relating to this Agreement.
+
+12. Governing Law  
+  12.1 Applicable Law  
+    This Agricultural OTC Forward Contract (OTC-IN-DC874280) and any non-contractual obligations arising out of or in connection with it shall be governed by, and construed in accordance with, the laws of India.  
+
+  12.2 Courts and Interim Relief  
+    Subject to Clause 13 (Dispute Resolution), each Party irrevocably agrees that the courts at Mumbai, Maharashtra shall have jurisdiction to grant interim, conservatory or injunctive relief (including specific performance to support physical delivery of corn as contemplated under Clause 5 (Settlement) and Clause 4 (Delivery)), and each Party waives any objection to such courts on grounds of forum non conveniens.
+
+13. Dispute Resolution
+
+13.1 Good Faith Escalation  
+Any dispute, controversy or claim arising out of or in connection with this Contract (including any question regarding its existence, validity, interpretation, performance, breach or termination) shall first be referred to the Parties’ authorised representatives for good faith resolution. Either Party may give written notice describing the dispute in reasonable detail. The authorised representatives shall meet (in person or by video conference) within 5 (five) Business Days of such notice and shall attempt to resolve the dispute within 10 (ten) Business Days thereafter. Performance of undisputed obligations, including the physical delivery and acceptance obligations under Clause 4 and the physical settlement mechanics under Clause 5, shall continue pending resolution.
+
+13.2 Arbitration  
+If the dispute is not resolved within the period stated in Clause 13.1, it shall be finally resolved by arbitration seated at Mumbai, India, in accordance with the Arbitration and Conciliation Act, 1996. The tribunal shall consist of 3 (three) arbitrators: each Party shall appoint one arbitrator within 10 (ten) Business Days of a request to arbitrate, and the two appointed arbitrators shall appoint the presiding arbitrator within 10 (ten) Business Days thereafter; failing such appointment, the appointment shall be made in accordance with the Act. The arbitration shall be conducted in English. The tribunal may grant any interim or final relief available under applicable law, including specific performance and injunctive relief to preserve the Parties’ bargained-for physical delivery and acceptance obligations under Clause 4 and Clause 5. The award shall be final and binding, and judgment upon the award may be entered in any court of competent jurisdiction.
+
+13.3 Courts; Interim Measures  
+Nothing in this Clause 13 prevents either Party from seeking urgent interim, conservatory or injunctive relief from the courts at Mumbai, India, before the constitution of the tribunal (or thereafter, to the extent permitted by law), including to protect title, preserve goods, secure warehouse receipts and/or prevent or remedy interference with loading, transport, delivery, inspection or acceptance contemplated by Clause 4, Clause 5 and Clause 7.
+
+13.4 Costs and Confidentiality  
+The tribunal shall determine the allocation of arbitration costs and reasonable legal fees, having regard to the outcome and the conduct of the Parties. The existence of the arbitration, all pleadings, evidence, submissions and awards shall be kept confidential, except to the extent disclosure is required for enforcement, to comply with applicable law or regulatory process, or to protect a Party’s rights in connection with the physical delivery and settlement of the Corn contemplated by this Contract.
+
+14. Assignment
+
+  14.2 Transfer Restrictions
+  Neither Party may assign, transfer or otherwise dispose of any of its rights or obligations under this Contract, in whole or in part, without the prior written consent of the other Party (such consent not to be unreasonably withheld or delayed). Any attempted assignment or transfer in breach of this Clause 14 is void.
+
+  14.3 Permitted Affiliate Assignment (Rights Only)
+  A Party may, with prior written notice to the other Party, assign by way of security or assign to any of its Affiliates its right to receive payment under this Contract, provided that (i) no obligations (including any delivery obligation) are transferred, (ii) such assignment does not change the physical delivery nature of this Contract or the performance mechanics set out in Clause 3 (Pricing and Payment), Clause 4 (Delivery) and Clause 5 (Settlement), and (iii) the assigning Party remains fully liable for all of its obligations hereunder.
+
+  14.4 Security Interest
+  A Party may create a security interest over, or charge, its receivables under this Contract in favour of a bank or financial institution as security for financing, provided that (i) such security does not purport to transfer any performance obligation, (ii) enforcement shall be limited to the secured receivables, and (iii) the grantor remains responsible for due performance, including physical delivery (as applicable) in accordance with Clause 4 (Delivery) and Clause 5 (Settlement).
+
+  14.5 Novation; No Release
+  Any transfer of obligations (including any obligation to deliver or accept delivery of Corn and associated documents) shall be effected only by novation in writing among Seller, Buyer and the proposed transferee, and shall be subject to the non-transferring Party’s prior written consent and satisfactory counterparty credit assessment. No assignment or novation shall release the assigning Party from any obligation or liability accrued or arising under this Contract, whether before or after such assignment or novation, unless the non-assigning Party expressly agrees in writing.
+
+  14.6 Conditions to Consent
+  Without limiting Clause 14.2, a Party may condition its consent on (i) completion of KYC/AML and sanctions screening of the proposed transferee, (ii) evidence reasonably satisfactory to it that the proposed transferee has operational capability to perform physical delivery and receipt, including access to the delivery location and warehouse arrangements specified in Clause 4 (Delivery) (including the Warehouse ID), and (iii) execution and delivery of such ancillary documents as are reasonably required to preserve the Parties’ rights and the physical delivery character of this Contract.
+
+15. Amendment
+
+15.1 Form and Consent  
+No amendment, modification, supplement, waiver or consent in respect of this Contract (OTC-IN-DC874280) shall be effective unless it is made in writing and executed by duly authorised signatories of both Vindhya Agro Commodities LLP (Buyer) and Vidarbha Soybean Producers Ltd (Seller). No course of dealing, trade usage, oral statement, email chain lacking clear execution by both Parties, or acceptance of performance shall operate as an amendment or waiver.
+
+15.2 Scope; Material Terms  
+Any change to any economic or performance term shall be treated as a material amendment and shall require compliance with Clause 15.1, including any change to: (a) the Commodity, grade or quality parameters (Clause 2); (b) the Quantity (including any quantity tolerance embedded in the quantity specification) (Clause 2); (c) the Price, pricing method, currency, invoices or payment mechanics (Clause 3); (d) the delivery method, delivery window, load/discharge locations, Incoterm, mode of transport, warehouse identification or warehouse accreditation (Clause 4); and (e) the settlement type and any provision that could alter the Parties’ obligation to make and take physical delivery (Clause 5). Any purported amendment that would convert or permit conversion of settlement from physical to cash, or otherwise detract from physical delivery, shall be void and of no effect.
+
+15.3 No Unilateral Optionality; No Clearing or Daily Margining by Amendment  
+No amendment shall introduce any unilateral right (whether by option, election, discretion or similar construct) for either Party to avoid, defer or substitute the physical delivery obligation, nor introduce any exchange trading, clearing, novation to a clearing house, or daily margining mechanics. Any bilateral collateral arrangement (if any) shall remain subject to Clause 6 and shall not be amended to require daily variation margin.
+
+15.4 Effective Time; No Retroactivity  
+Unless the Parties expressly state otherwise in the executed amendment, any amendment shall take effect only from the date of last signature. No amendment shall operate retroactively to alter rights or obligations that have already accrued or been performed.
+
+15.5 Regulatory and Records  
+Each Party shall retain executed amendments and supporting authority documents for not less than eight (8) years from the Maturity Date (03-Aug-2026) and shall provide copies to the other Party upon reasonable request for audit, statutory, or regulatory purposes. Where an amendment affects any material term identified in Clause 15.2, the Parties shall cooperate in good faith to make any notifications or filings required under Applicable Law in India, without prejudice to the continuing obligation of physical delivery under Clauses 4 and 5.
+
+16. Risk
+
+16.1 Risk Allocation  
+The Parties acknowledge that this is a bilateral, non-cleared OTC forward for the purchase and sale of Corn requiring physical delivery and acceptance in accordance with the Delivery Clause (Clause 4) and the Settlement Clause (Clause 5). Except as expressly provided in the Default and Remedies Clause (Clause 9) and the Force Majeure Clause (Clause 8), each Party bears its own commercial risks arising from market price movements, funding costs, and opportunity costs between the Effective Date (19 March 2026) and the Maturity Date (03/08/2026), and neither Party is entitled to substitute cash settlement for delivery.
+
+16.2 Delivery Risk  
+Delivery and logistics risks (including availability of rail/road capacity, loading queues, transit delays, and ordinary handling losses) shall be allocated as set out in the Delivery Clause (Clause 4), including risk transfer and responsibilities tied to the agreed Incoterm and mode of transport. For avoidance of doubt, delivery shall be effected only by physical tender at the identified warehouse as stated in Clause 4, and any delivery shortfall or excess against the contract quantity (500 MT with tolerance: underfill up to 2.0% and overfill up to 2.0%) shall be managed strictly in accordance with the quantity tolerance and acceptance mechanics in the Commodity Clause (Clause 2) and Delivery Clause (Clause 4).
+
+16.3 Quality Risk  
+Quality and condition risk (including moisture migration, infestation, heating, mould, and contamination) shall be allocated in accordance with the inspection, sampling and rejection/price adjustment framework in the Inspection Clause (Clause 7). Without limiting Clause 7, the Seller remains responsible to tender Corn conforming to the agreed contract specifications at delivery, including: moisture not exceeding 14.0% (w/w); foreign matter not exceeding 1.0% (w/w); damaged grain not exceeding 3.0% (w/w); broken kernels not exceeding 4.0% (w/w); aflatoxin not exceeding 20 ppb; and absence of live infestation at the time of tender. Any dispute as to quality determination shall be handled through the testing finality and escalation mechanics (if any) stated in Clause 7.
+
+16.4 Title, Risk of Loss and Insurance  
+Title and risk of loss shall pass as stated in the Delivery Clause (Clause 4). Any insurance obligations (if agreed) shall be as stated in Clause 4, and no Party shall be liable for indirect or consequential loss arising from spoilage or deterioration occurring after risk has passed to the other Party, save in case of fraud, wilful misconduct, or breach of the tender specifications.
+
+16.5 Counterparty and Payment Risk  
+Each Party bears the risk of the other Party’s performance, subject to the contractual protections in the Default and Remedies Clause (Clause 9) and the payment protections in the Pricing and Payment Clause (Clause 3). No term of this Contract requires daily variation margining or mark-to-market collateral calls; any credit support (if any) is limited to the bilateral arrangements stated in the Margin Clause (Clause 6) and shall not be construed as clearing or exchange-style margining.
+
+16.6 Regulatory and Reclassification Risk  
+Each Party shall be responsible for its own regulatory status, registrations, approvals, and reporting (if any) applicable to it in India in connection with entering into and performing this OTC forward, as further addressed in the Regulatory Compliance Clause (Clause 11). The Parties intend and agree that this Contract is a physically deliverable forward and shall be performed as such; no interpretation shall be adopted that would convert it into an option, swap, or futures-style instrument, and no Party may elect to avoid delivery by tendering a cash difference or by imposing unilateral optionality.
+
+16.7 Documentation and Dispute Risk  
+The Parties accept that ambiguities in specifications, documents, and operational instructions increase dispute risk; accordingly, operational notices, delivery instructions, and documents shall be exchanged in the form and within the timelines set out in the Delivery Clause (Clause 4) and Pricing and Payment Clause (Clause 3). Any dispute shall be resolved in accordance with the Dispute Resolution Clause (Clause 13), and the governing law and forum provisions in the Governing Law Clause (Clause 12) shall apply to all risk-allocation questions under this Clause 16.

@@ -1,0 +1,264 @@
+
+AGRICULTURAL OTC FORWARD CONTRACT
+Contract ID: OTC-US-700507B2
+Jurisdiction: USA
+Execution Venue: OTC
+Effective Date: 2026-04-04
+Maturity Date: 2026-07-28
+Commodity: Wheat
+Buyer: GoldenField Trading Partners LLC
+Seller: Heartland Corn Growers Cooperative
+
+1. Parties  
+  1.1 Identification  
+  This Agricultural OTC Forward Contract (OTC-US-700507B2) is entered into as of 04 April 2026 (the “Effective Date”) by and between (i) GoldenField Trading Partners LLC, as buyer (“Buyer”); and (ii) Heartland Corn Growers Cooperative, as seller (“Seller”, and together with Buyer, the “Parties”). Each Party enters into this Contract as principal and not as agent or intermediary for any other person.  
+
+  1.2 Jurisdiction  
+  Each Party represents that it is duly organized, validly existing, and in good standing under the laws of the United States of America, and has full power and authority to enter into and perform its obligations under this Contract.
+
+2. Commodity  
+  2.1 Commodity Specification  
+  The Commodity is wheat, being U.S. origin Hard Red Winter wheat (2025/2026 crop), USDA Grade No. 2 or better, clean, sound, merchantable, and fit for ordinary milling use, free from live infestation and objectionable odors. Contract quantity is 250,000 BU (one hundred thousand bushels), with a delivery quantity tolerance of -2.0% underfill and +2.0% overfill, to be physically delivered by Seller to Buyer in accordance with Clause 4 (Delivery) and physically settled in accordance with Clause 5 (Settlement).
+
+  2.2 Quality Parameters  
+  Unless otherwise agreed in writing by both Parties, the wheat shall meet the following quality parameters at time of delivery: moisture not more than 13.5% (w/w); foreign matter not more than 1.0% (w/w); damaged kernels not more than 3.0% (w/w); test weight minimum 58.0 lb/bu; falling number minimum 250 seconds; and protein minimum 11.5% (12% moisture basis).
+
+3. Pricing and Payment  
+  3.1 Price  
+    (a) Pricing Method: Fixed.  
+    (b) Price Reference: USD 6.42 per bushel (US$6.42/BU).  
+    (c) Currency: United States Dollars (USD).  
+    (d) Contract Quantity: 250,000 BU of Wheat, with a quantity tolerance of (i) underfill up to 2.0% and (ii) overfill up to 2.0%, with the Contract Price applying to the quantity actually delivered and accepted in accordance with Clause 4 (Delivery) and Clause 7 (Inspection).  
+    (e) Notional Value: USD 1,605,000 (based on 250,000 BU at USD 6.42/BU), subject to adjustment for the actual delivered quantity within the tolerance in Clause 3.1(d).
+
+  3.2 Invoicing and Payment Terms  
+    Payment Method: Net Days (wire transfer). Payment Timing: Net 5. Payment Due Days: 5. Payment Trigger: Seller’s issuance of a correct invoice following completion of physical delivery and transfer of title and risk as provided in Clause 4 (Delivery), supported by customary shipping and weight documentation reasonably sufficient to evidence delivered quantity. Buyer shall pay the invoiced amount in immediately available funds to the account designated by Seller on the invoice.
+
+  3.3 Taxes; Withholding  
+    Each Party shall be responsible for its own income and franchise taxes. Any sales, use, excise, gross receipts, or similar transaction taxes imposed by a governmental authority on the sale and purchase of the Commodity shall be allocated as provided in Clause 4 (Delivery) to the extent such taxes follow the delivery term stated there. If any withholding is required by applicable law from a payment under this Contract, the paying Party shall (i) timely remit the withheld amount to the applicable authority and (ii) provide reasonable evidence of such remittance to the receiving Party.
+
+  3.4 Late Payment  
+    Late Payment Penalty: 1.5% per month (or, if lower, the maximum rate permitted under applicable law), accruing daily on any undisputed amount not paid when due, from the due date until paid in full.
+
+4. Delivery
+
+  4.1 Incoterm  
+  Delivery shall be DAP (Incoterms® 2020) Buyer’s nominated facility at the Discharge Location.
+
+  4.2 Delivery Method  
+  Delivery is by physical tender of the Wheat by Seller and physical receipt by Buyer; the Parties intend actual delivery and not cash settlement.
+
+  4.3 Load Location  
+  Seller shall make the Wheat available for loading at Seller’s origination elevator located in Saline County, Kansas, USA.
+
+  4.4 Discharge Location  
+  Delivery shall be made to Buyer at GoldenField Trading Partners LLC, 1120 Riverport Drive, Unit B, Kansas City, Missouri 64120, USA (the “Discharge Location”).
+
+  4.5 Delivery Window  
+  Delivery shall occur during the period from July 10, 2026 through July 24, 2026, inclusive (the “Delivery Window”). Seller shall provide Buyer not less than five (5) Business Days’ prior written notice of the proposed delivery date within the Delivery Window, and Buyer shall confirm receiving hours and unloading instructions within two (2) Business Days after receipt of such notice.
+
+  4.6 Mode of Transport  
+  Mode of transport shall be rail in covered hopper cars, unless the Parties mutually agree in writing to substitute road transport.
+
+  4.7 Inspection Procedure  
+  Sampling and grading shall be performed at the Discharge Location by an independent inspector mutually acceptable to the Parties, applying USDA Official Grain Standards. The delivery lot shall be U.S. No. 2 Hard Red Winter wheat; moisture not exceeding 13.5% (w/w), foreign material not exceeding 1.0% (w/w), and damaged kernels not exceeding 3.0% (w/w). Title and risk of loss shall pass upon completion of unloading at the Discharge Location and issuance of the receiver’s signed delivery receipt, subject to the inspection outcomes addressed in Clause 7 (Inspection).
+
+  Seller shall deliver 250,000 BU of Wheat, with quantity tolerance of up to two percent (2%) underfill or two percent (2%) overfill at Seller’s election, by one or more lots during the Delivery Window; partial deliveries are permitted, provided each lot is not less than 10,000 bushels. Seller shall, at its cost, arrange and pay for transportation to the Discharge Location and provide customary shipping documents (rail bill of lading, weight certificate, and certificate of grade/analysis). Buyer shall provide timely access for unloading during normal receiving hours and shall not unreasonably delay receipt. If Buyer fails to take delivery of conforming Wheat tendered in accordance with this Clause 4, Seller may place the Wheat in public storage near the Discharge Location at Buyer’s risk and expense pending pickup, without prejudice to Seller’s other rights and remedies under Clause 9 (Default and Remedies).
+
+5. Settlement
+
+  5.1 Settlement Type  
+  Settlement is by physical delivery only. The Parties intend and agree that this Contract is a bilateral commercial forward for the purchase and sale of Wheat, and that performance shall be completed solely through delivery of the Commodity by Seller to Buyer and payment of the Contract Price by Buyer to Seller in accordance with Clause 3 (Pricing and Payment) and Clause 4 (Delivery). No cash settlement, close-out by reference price, or other financial settlement mechanism shall apply other than damages and other remedies following an Event of Default as provided in Clause 9 (Default and Remedies).
+
+  5.2 Settlement Cycle  
+  Settlement shall occur upon completion of delivery and transfer of title and risk at the Delivery Point within the delivery window specified in Clause 4 (Delivery), against Seller’s invoice and the customary delivery documentation for U.S. domestic wheat movements (including, as applicable, scale weights, grade/quality certificate(s), and bill of lading or other carrier receipt). Buyer shall pay the full invoiced amount in the currency and on the timing terms specified in Clause 3 (Pricing and Payment).
+
+6. Margin
+
+  6.1 Margin Type  
+  The Parties agree a bilateral initial margin arrangement applies to this Contract only. No variation margin shall be due or called, and nothing in this Clause 6 is intended to create, replicate, or be administered as a mark-to-market or exchange-style margining regime.
+
+  6.2 Margin Calculation  
+  Initial margin shall be a fixed amount of USD 150,000, determined by the Parties as a good-faith credit support amount having regard to the Contract quantity and delivery exposure. The initial margin is not a price adjustment and shall not affect the Contract Price or the Parties’ obligation to make or take physical delivery in accordance with Clause 4 (Delivery) and Clause 5 (Settlement).
+
+  6.3 Collateral Type  
+  Eligible collateral is limited to (a) USD cash, or (b) U.S. Treasury bills (U.S. Government obligations) with remaining maturity of not more than 12 months as of the delivery date of collateral. Haircuts: cash 0%; U.S. Treasury bills 2.0% of market value. No other collateral is eligible unless agreed in writing by both Parties.
+
+  6.4 Margin Frequency  
+  Initial margin shall be posted once, no later than 5:00 p.m. Central Time on the third Business Day following the Effective Date (04/04/2026). No daily margining applies. Thereafter, no additional margin shall be required except upon a written, mutually executed amendment signed by both Parties.
+
+  6.5 Posting Mechanics  
+  Collateral shall be delivered by the posting Party to an account designated in writing by the receiving Party at least one (1) Business Day prior to the due time stated in Clause 6.4. Title to posted collateral shall transfer to the receiving Party upon receipt, subject to the return obligation in Clause 6.6. Each Party represents that any collateral it posts is free and clear of liens and that it has full right to transfer such collateral.
+
+  6.6 Return of Initial Margin  
+  Subject to Clause 6.7, the receiving Party shall return the initial margin (or equivalent collateral of the same type, in the case of securities) within three (3) Business Days after the later of (i) completion of physical delivery and acceptance under Clause 4 (Delivery) and Clause 5 (Settlement), and (ii) payment of all amounts then due under this Contract. Any cash collateral returned shall be returned in USD.
+
+  6.7 Use; Set-off; No Unilateral Discretion  
+  The receiving Party may apply (by set-off) all or any portion of the initial margin only against amounts that are due and unpaid following an Event of Default determined in accordance with Clause 9 (Default and Remedies), and only to the extent of such finally determined amounts. Neither Party may unilaterally increase, decrease, substitute, or re-rate collateral requirements under this Clause 6. Any substitution of collateral must be agreed by both Parties in writing and effected on a like-for-like value basis after application of the haircuts in Clause 6.3.
+
+  6.8 No Clearing; Physical Performance Preserved  
+  The margin and collateral arrangements in this Clause 6 are strictly bilateral between GoldenField Trading Partners LLC and Heartland Corn Growers Cooperative and shall not be submitted for clearing or guaranteed by any clearing organization. The Parties confirm that the purpose of this Contract is the purchase and sale of Wheat for physical delivery, and margin is intended solely as credit support for performance of those physical obligations.
+
+7. Inspection
+
+  7.1 Inspection Right and Stage  
+  The Parties grant the Buyer the right to cause inspection and sampling of the Wheat at multiple stages, namely (i) at-loading at the Seller’s load location and (ii) post-delivery at the delivery/discharge location, in each case in connection with the physical delivery obligations under Clause 5 (Settlement) and Clause 4 (Delivery).
+
+  7.2 Standard; Sampling and Testing Protocol  
+  Quality and condition shall be determined by reference to USDA Grain Standards for wheat, supplemented by the contract quality specification. Sampling shall be by a mutually acceptable, commercially reasonable method consistent with industry practice for bulk grain (including use of a grain probe or continuous-stream sampler, as applicable), with samples sealed and labeled at the time and place of sampling. Unless otherwise agreed in writing, analyses shall include, at a minimum: test weight (minimum 58.0 lb/bu), moisture (maximum 13.5%), foreign material (maximum 1.0%), damaged kernels total (maximum 3.0%), and falling number (minimum 250 seconds).
+
+  7.3 Inspector; Appointment and Access  
+  Inspection shall be performed by an independent grain inspection service licensed under the United States Grain Standards Act (e.g., an official USDA/FGIS service provider) selected by mutual agreement of the Parties not later than five (5) Business Days prior to the first day of the Delivery Window specified in Clause 4 (Delivery). Each Party shall provide reasonable access, safe working conditions, and such cooperation as the inspector reasonably requests to perform sampling, weighing observations, and testing.
+
+  7.4 Costs  
+  Inspection and testing costs for the at-loading inspection shall be borne by the Seller; inspection and testing costs for the post-delivery inspection shall be borne by the Buyer. Any re-inspection or appeal inspection requested by a Party shall be at the requesting Party’s cost, unless the re-inspection confirms a non-conformance, in which case the costs of such re-inspection shall be borne by the Seller.
+
+  7.5 Certificates; Finality of Results  
+  The inspector’s certificate(s) stating grade/condition and the tested parameters shall be issued promptly and, absent manifest error or fraud, shall be final and binding on the Parties for purposes of determining conformity with the contract quality specification and administering the remedies in this Clause 7. If both at-loading and post-delivery certificates are issued, the at-loading certificate shall govern quality conformity, and the post-delivery certificate shall govern any transit-related condition issues to the extent risk of loss has transferred as provided in Clause 4 (Delivery).
+
+  7.6 Non-Conformance; Remedies  
+  If the Wheat fails to conform to the quality specification determined under Clause 7.2 and evidenced under Clause 7.5, the Parties shall apply the following remedies, without creating any unilateral right to elect cash settlement and without impairing the obligation of physical delivery: (a) rejection of the non-conforming lot (in whole or, where practicable, in part) with return/redirection logistics handled consistently with Clause 4 (Delivery); (b) replacement by the Seller with conforming Wheat within the Delivery Window (or, if the Parties mutually agree in writing, within a short mutually agreed extension that does not alter the physical settlement nature of the transaction); (c) a mutually agreed price adjustment reflecting the non-conformance against the contract specification; and/or (d) damages as provided in Clause 9 (Default and Remedies) to the extent applicable. Any remedy applied shall be implemented in a commercially reasonable manner to preserve completion by physical delivery.
+
+8. Force Majeure
+
+  8.1 Definition and Scope  
+  “Force Majeure Event” means the occurrence, after the Effective Date (04 April 2026), of any event or circumstance beyond the reasonable control of the affected Party which, despite the exercise of commercially reasonable efforts, prevents or materially delays that Party’s performance of its obligations under this Contract, including: act of God; flood; drought; fire; earthquake; severe weather; epidemic or pandemic; war (declared or undeclared), terrorism, riot, or civil commotion; sabotage; embargo; sanctions or other trade restrictions; any change in law or governmental order (including quarantine, export or import restriction, or allocation order) that makes performance unlawful; labor strike or lockout not limited to the affected Party’s workforce; breakdown, explosion, or extended outage at grain elevator, storage, handling, or milling facilities not caused by the affected Party’s negligence; interruption or unavailability of rail, truck, barge, or other transportation services; and closure or inaccessibility of ports, terminals, bridges, or roads. For avoidance of doubt, lack of funds, adverse market movements, changes in price, or the affected Party’s inability to purchase replacement wheat at a desired price do not constitute a Force Majeure Event.
+
+  8.2 Notice and Mitigation  
+  The affected Party shall give the other Party written notice as soon as practicable, and in any event within two (2) Business Days after becoming aware of the Force Majeure Event, describing (i) the nature of the Force Majeure Event, (ii) the obligations affected (including any loading, shipment, or receipt steps under Clause 4), (iii) the estimated duration, and (iv) the mitigation steps being undertaken. The affected Party shall use commercially reasonable efforts to mitigate the effects of the Force Majeure Event, including by procuring reasonable alternative transportation, routing, or handling arrangements, and shall provide reasonable updates upon request.
+
+  8.3 Suspension; No Excuse for Payment Already Due  
+  To the extent and for the period that performance is prevented or materially delayed by a Force Majeure Event, and subject to compliance with Clause 8.2, the affected Party’s corresponding performance obligation shall be suspended (and not excused) without liability for damages for non-performance during such period. Any payment obligation that became due prior to the Force Majeure Event, including for wheat already delivered and accepted pursuant to Clauses 4 and 5, shall not be suspended.
+
+  8.4 Delivery Window Adjustment; Physical Delivery Preserved  
+  If a Force Majeure Event affects the Seller’s ability to tender, or the Buyer’s ability to take, physical delivery of the wheat, the delivery window specified in Clause 4 shall be extended day-for-day for the duration of the Force Majeure Event, up to a maximum aggregate extension of fourteen (14) calendar days, with the remaining performance to occur on the earliest practicable dates thereafter. The Parties acknowledge and agree that this Contract is intended to be performed by physical delivery and acceptance of wheat; accordingly, no Force Majeure Event shall give either Party any right to elect cash settlement or otherwise convert the settlement method described in Clause 5.
+
+  8.5 Allocation and Partial Performance  
+  Where the Seller’s performance is partially prevented due to a Force Majeure Event impacting production, storage, handling, or transportation, the Seller may allocate available conforming wheat among its similarly situated customers in a fair and reasonable manner, and shall deliver to the Buyer the allocated portion during the extended delivery window under Clause 8.4. The Buyer shall accept such partial deliveries to the extent tendered in accordance with Clause 4, without prejudice to delivery of any remaining balance when the Force Majeure Event ceases, subject to Clause 8.6.
+
+  8.6 Prolonged Force Majeure; Termination for Undelivered Balance  
+  If the Force Majeure Event continues for more than twenty-one (21) consecutive calendar days and, as a result, prevents completion of delivery and acceptance of the undelivered balance by the Maturity Date (July 28, 2026), either Party may terminate this Contract solely with respect to the undelivered balance by written notice to the other Party. Upon such termination, neither Party shall have liability to the other for failure to deliver or accept that undelivered balance due to the Force Majeure Event; provided that (i) rights and obligations accrued prior to termination (including for quantities already delivered/accepted and related payments under Clauses 4 and 5) remain in full force, and (ii) this Clause 8 does not limit remedies for any non-performance not caused by a Force Majeure Event.
+
+9. Default and Remedies
+
+  9.1 Events of Default  
+  Each of the following constitutes an “Event of Default” with respect to a Party (the “Defaulting Party”): (a) failure to make any payment when due under Clause 3 (Pricing and Payment) and such failure continues for two (2) Business Days after written notice from the other Party; (b) failure by Seller to tender the Contract Wheat for physical delivery in accordance with Clause 4 (Delivery) or failure by Buyer to take delivery and accept the Contract Wheat in accordance with Clause 4, in each case not cured within two (2) Business Days after written notice; (c) any representation or statement made (or deemed made) by a Party in connection with this Contract proves materially untrue when made and is not cured within five (5) Business Days after written notice (to the extent capable of cure); (d) a Party (i) becomes insolvent, admits in writing its inability to pay debts as they become due, makes a general assignment for the benefit of creditors, or (ii) has a receiver, trustee, or similar official appointed over substantially all of its assets, or (iii) is the subject of a voluntary or involuntary bankruptcy or similar proceeding that is not dismissed within thirty (30) days; or (e) a Party repudiates this Contract or disclaims in writing its obligations to perform the physical delivery/taking of delivery contemplated by Clause 5 (Settlement) and Clause 4 (Delivery).
+
+  9.2 Notice; Cure; Mitigation  
+  Any notice of an alleged Event of Default must describe the default in reasonable detail. The Non-Defaulting Party shall act in a commercially reasonable manner to mitigate losses and to avoid unnecessary costs, including by arranging cover purchases or substitute sales as contemplated by Clause 9.4, where practicable.
+
+  9.3 Suspension of Performance  
+  Upon the occurrence and during the continuance of an Event of Default, the Non-Defaulting Party may, by written notice, suspend its own affected performance obligations under this Contract to the extent commercially reasonable, without prejudice to any other rights or remedies. Any suspension shall not be used to convert the Parties’ obligations into cash settlement; the Parties’ intent remains physical settlement as set out in Clause 5 (Settlement), except to the extent monetary remedies are expressly provided in this Clause 9 for breach.
+
+  9.4 Remedies for Failure to Deliver or Take Delivery (Physical Forward)  
+  (a) Seller Failure to Deliver. If Seller fails to deliver the Contract Wheat as required under Clause 4 (Delivery), Buyer may, in addition to any other remedy available at law, purchase substitute wheat in the market (“Cover Purchase”). Seller shall be liable for (i) the positive difference, if any, between the commercially reasonable cost of the Cover Purchase (including reasonable transportation and handling to the discharge location specified in Clause 4) and the Contract Price payable for the undelivered quantity, plus (ii) reasonable, documented incremental costs incurred by Buyer directly resulting from Seller’s non-delivery (including demurrage or storage charges actually incurred and not avoided), less (iii) any costs avoided.  
+  (b) Buyer Failure to Take Delivery. If Buyer fails to take delivery or accept the Contract Wheat as required under Clause 4 (Delivery), Seller may, in addition to any other remedy available at law, sell the affected quantity in a commercially reasonable manner (“Substitute Sale”). Buyer shall be liable for (i) the positive difference, if any, between the Contract Price for the affected quantity and the net proceeds of the Substitute Sale, plus (ii) reasonable, documented incremental costs incurred by Seller directly resulting from Buyer’s failure to take delivery (including storage, handling, and re-routing costs actually incurred and not avoided), less (iii) any costs avoided.  
+  (c) Timing and Evidence. Any Cover Purchase or Substitute Sale shall be executed within a commercially reasonable time after the scheduled delivery date(s) within the delivery window specified in Clause 4 (Delivery). The Non-Defaulting Party shall provide reasonable documentation of the transaction(s) and associated incremental costs.  
+  (d) No Unilateral Optionality. The remedies in this Clause 9.4 apply only upon an Event of Default and do not grant either Party a unilateral right to elect cash settlement in lieu of performance when not in default.
+
+  9.5 Remedies for Non-Conforming Wheat  
+  Quality, grade, and inspection mechanics are governed by Clause 7 (Inspection) and the commodity specifications in Clause 2 (Commodity). If, following the inspection and testing process under Clause 7, the wheat is determined to be non-conforming, the remedies available shall be limited to those specified in Clause 7 (Inspection) (including rejection, replacement, price adjustment, and/or damages, as applicable), and any associated payment adjustments shall be made through the invoicing and payment process in Clause 3 (Pricing and Payment).
+
+  9.6 Payment Default; Interest; Set-Off  
+  Any undisputed amount not paid when due under Clause 3 (Pricing and Payment) shall accrue interest from (and including) the due date to (but excluding) the date of actual payment at a rate equal to the Prime Rate published in The Wall Street Journal plus three percent (3.00%) per annum, calculated on the basis of a 360-day year for the actual number of days elapsed. Each Party may set off any undisputed, due and payable amounts owed to it under this Contract against any undisputed, due and payable amounts it owes under this Contract, provided that the setting-off Party gives prior written notice reasonably describing the basis and calculation of the set-off.
+
+  9.7 Limitation; Consequential Damages  
+  Except for (i) amounts payable under Clause 9.4, (ii) interest under Clause 9.6, and (iii) costs and expenses expressly recoverable under this Clause 9, neither Party shall be liable to the other for special, indirect, punitive, or consequential damages (including lost profits), arising out of or relating to this Contract, whether in contract, tort, or otherwise, except to the extent such limitation is prohibited by applicable law.
+
+  9.8 Costs and Attorneys’ Fees  
+  The Defaulting Party shall reimburse the Non-Defaulting Party for its reasonable, documented out-of-pocket costs (including reasonable attorneys’ fees) incurred in enforcing this Contract following an Event of Default, provided such costs are proportionate to the amounts at issue and the enforcement steps taken.
+
+  9.9 Cumulative Rights  
+  The rights and remedies in this Clause 9 are cumulative and in addition to any rights and remedies available at law or in equity, subject to the limitations expressly stated in this Contract.
+
+10. Termination
+
+  10.1 Termination Events  
+  This Contract (OTC-US-700507B2) may be terminated prior to the Maturity Date (28 July 2026) only upon the occurrence of any of the following events (each, a “Termination Event”): (a) an Event of Default by a Party, as set out in Clause 9 (Default and Remedies), which is continuing after expiry of any applicable cure period specified therein; (b) a Force Majeure Event affecting performance of the Delivery obligations under Clause 4 (Delivery) which continues beyond the period specified in Clause 8 (Force Majeure) and results in a failure of performance that is not excused thereunder; or (c) any representation or undertaking given by a Party in connection with this Contract proving materially inaccurate or materially breached, where such breach is not cured within ten (10) Business Days after written notice from the non-breaching Party.
+
+  10.2 Notice and Effective Time  
+  A Party invoking a Termination Event shall give the other Party written notice describing the Termination Event in reasonable detail and specifying the proposed termination date, which shall be no earlier than two (2) Business Days after receipt of such notice. Termination shall be effective at 5:00 p.m. New York time on the stated termination date (the “Termination Effective Time”), provided the Termination Event is continuing at such time.
+
+  10.3 Effects of Termination; No Optionality; Preservation of Physical Character  
+  Termination under this Clause 10 is a remedy for a Termination Event and is not an option exercisable at the discretion of either Party. Upon the Termination Effective Time, all further performance obligations for physical delivery of Wheat under Clause 4 and physical settlement under Clause 5 shall cease with respect to any undelivered quantity, without converting the transaction into a cash-settled instrument. Any quantity already delivered and accepted prior to the Termination Effective Time shall remain subject to the payment obligations and invoicing mechanics set out in Clause 3 (Pricing and Payment).
+
+  10.4 Close-Out Amount and Method  
+  Following termination, the non-defaulting Party (or, in the case of Force Majeure under Clause 8, the Party not affected, if entitled thereunder) shall determine in good faith a commercially reasonable close-out amount reflecting the economic loss or cost (as applicable) incurred as a direct result of the termination in respect of the undelivered balance of the Contract quantity of Wheat (being 250,000 BU with a quantity tolerance of underfill 2% and overfill 2%, as specified in Clause 2 (Commodity)), taking into account (i) the contract price mechanics in Clause 3, (ii) the cost of entering into a replacement physical purchase or sale for a comparable quantity and quality for delivery in the same delivery window and to the same discharge location described in Clause 4, and (iii) any reasonable, documented transportation, storage, inspection, and handling costs that are avoided or incurred as a direct consequence of termination. The determining Party shall provide reasonable supporting detail upon request. Any amount payable as a result of such determination shall be due and payable in USD within five (5) Business Days after delivery of a written statement of the calculation.
+
+  10.5 Survival  
+  Termination shall not affect (a) accrued rights and obligations as of the Termination Effective Time, (b) any payment obligation for delivered and accepted Wheat under Clause 3, or (c) any rights, indemnities, limitations, and dispute mechanisms intended to survive termination, including Clause 12 (Governing Law) and Clause 13 (Dispute Resolution).
+
+11. Regulatory Compliance
+
+  11.1 Forward Character; Physical Delivery. The Parties confirm that this Transaction is a bona fide commercial forward contract entered into bilaterally in the OTC market for the purchase and sale of Wheat for physical delivery and acceptance, and not for speculative or investment purposes. Settlement is by physical delivery only as provided in Clause 5 (Settlement) and Clause 4 (Delivery); neither Party has any right to elect cash settlement, offset, or “book-out” in lieu of delivery except by a written amendment executed by both Parties in accordance with Clause 15 (Amendment). The Parties intend that the delivery and acceptance obligations are binding and enforceable through the Delivery Window ending no later than July 28, 2026 (the Maturity Date).
+
+  11.2 No Optionality; No Clearing; No Daily Margining. The economic terms of this Transaction do not include, and shall not be construed to create, any unilateral optionality (including any call, put, or cash-settlement option) in favor of either Party. The Parties further agree that this Transaction shall not be submitted for clearing, novation, or performance guarantee by any clearing organization or central counterparty, and no term of this Agreement requires exchange-style daily variation margin; any collateral or credit support (if any) is strictly bilateral and governed solely by Clause 6 (Margin).
+
+  11.3 Regulatory Status; Representations and Covenants. Each Party represents, as of the Effective Date (April 4, 2026) and on each day until completion of delivery and payment, that (a) it is entering into this Transaction in connection with its line of business as a commercial participant in the physical wheat supply chain, (b) it has the capacity and intent to make (Seller) or take (Buyer) delivery of the Contract Quantity as specified in Clause 2 (Commodity), including the stated quantity tolerance, at the Discharge Location specified in Clause 4 (Delivery), and (c) it will not take any action, or omit to take any action, that would cause this Transaction to be recharacterized as a futures contract, option, or swap under applicable United States law or regulation.
+
+  11.4 Compliance Cooperation; Records. The Parties shall cooperate in good faith to provide one another, promptly upon reasonable request, such customary confirmations, delivery notices, invoices, shipping documents, scale tickets, warehouse receipts (if used), and other records as are reasonably necessary to evidence the commercial nature of this Transaction and the fact of physical delivery and acceptance as contemplated by Clauses 4 (Delivery), 5 (Settlement), and 8 (Inspection). Each Party shall maintain its own books and records relating to this Transaction in accordance with its internal policies and applicable law.
+
+12. Governing Law  
+  12.1 Governing Law. This Contract (OTC-US-700507B2) and any non-contractual obligations arising out of or relating to it shall be governed by, and construed in accordance with, the laws of the State of New York, without giving effect to any choice-of-law or conflict-of-laws rule that would result in the application of the laws of any other jurisdiction. For the avoidance of doubt, the Parties’ mutual obligations to make and take physical delivery of Wheat are as set out in Clause 5 (Settlement) and Clause 4 (Delivery).
+
+13. Dispute Resolution  
+  13.1 Good Faith Escalation  
+    Any dispute, controversy, or claim arising out of or relating to this Contract (including any question regarding its existence, validity, interpretation, performance, breach, or termination) shall first be referred for good faith resolution by each Party’s designated commercial representative. If not resolved within ten (10) Business Days after a written notice of dispute is delivered by one Party to the other, the dispute shall be escalated to a senior officer of each Party with authority to settle the dispute, who shall meet (in person or by video conference) within five (5) Business Days after escalation.
+
+  13.2 Mediation  
+    If the dispute has not been resolved within fifteen (15) Business Days after escalation under Clause 13.1, either Party may submit the dispute to non-binding mediation administered by the American Arbitration Association under its Commercial Mediation Procedures. The mediation shall take place in Chicago, Illinois, and shall be conducted in English. The Parties shall share the mediator’s fees and administrative costs equally, and each Party shall bear its own attorneys’ fees and internal costs.
+
+  13.3 Arbitration  
+    If the dispute is not resolved by mediation within thirty (30) Business Days after the mediator is appointed (or if the mediation is not commenced within ten (10) Business Days after a request for mediation), the dispute shall be finally resolved by binding arbitration administered by the American Arbitration Association under its Commercial Arbitration Rules. The seat (legal place) of arbitration shall be Chicago, Illinois; the arbitration shall be conducted in English by a panel of three (3) arbitrators, each experienced in U.S. agricultural merchandising and physical grain delivery contracts. The tribunal shall have authority to award monetary damages, specific performance, and injunctive relief to preserve the status quo, but shall not award punitive or exemplary damages except to the extent they are non-waivable under applicable law.
+
+  13.4 Interim Measures; Continued Performance  
+    Either Party may seek interim or conservatory relief (including a temporary restraining order or preliminary injunction) from any court of competent jurisdiction to protect its rights pending constitution of the tribunal or pending the tribunal’s determination, without waiving arbitration. Pending final resolution, the Parties shall continue to perform their undisputed obligations, including the physical delivery and acceptance obligations under Clause 4 (Delivery) and Clause 5 (Settlement), and payment of undisputed amounts under Clause 3 (Pricing and Payment).
+
+  13.5 Evidence; Time Limits  
+    The tribunal may order reasonable document production and may take testimony by affidavit or live examination. Any claim for breach must be commenced within one (1) year after the date the claiming Party knew or reasonably should have known of the facts giving rise to the claim, failing which such claim is time-barred, to the fullest extent permitted by applicable law.
+
+  13.6 Confidentiality  
+    The existence of the dispute, the arbitration (or mediation), all submissions, evidence, and awards shall be treated as confidential by the Parties, except to the extent disclosure is required by law, regulation, or a competent governmental authority, or is necessary to enforce an award or to preserve or pursue a legal right.
+
+  13.7 Costs and Fees  
+    The tribunal shall allocate arbitration costs and arbitrators’ fees between the Parties in the award as it deems appropriate. Each Party shall bear its own attorneys’ fees unless the tribunal determines that a Party acted in bad faith, in which case the tribunal may award reasonable attorneys’ fees and expenses against that Party.
+
+  13.8 No Exchange Clearing; Physical Performance Preserved  
+    The dispute resolution process under this Clause 13 shall not be construed to convert this Contract into an exchange-traded or cleared instrument, nor to permit substitution of cash settlement for the physical delivery obligations expressly set out in Clause 4 (Delivery) and Clause 5 (Settlement).
+
+14. Assignment
+
+  14.1 Consent; No Transfer of Delivery Obligations  
+  Neither Party may assign, transfer, novate or otherwise dispose of any of its rights or obligations under this Contract (whether by operation of law or otherwise) without the prior written consent of the other Party, such consent not to be unreasonably withheld, conditioned or delayed. Any purported assignment, transfer or novation made in breach of this Clause 14 is void. For the avoidance of doubt, no assignment or transfer will be effective to shift or split the Parties’ physical delivery and acceptance obligations for the Wheat, which shall remain bilateral and enforceable as provided in Clause 2 (Commodity) and Clause 4 (Delivery), unless the other Party expressly agrees in writing to a novation.
+
+  14.2 Permitted Security Interests  
+  Notwithstanding Clause 14.1, a Party may create a security interest, pledge or other encumbrance over its receivables arising under this Contract in favor of a bank or other financing provider in the ordinary course of financing, provided that (a) such encumbrance does not purport to transfer performance of any obligation to deliver or accept the Wheat, (b) the granting Party remains fully liable for all of its obligations under this Contract, and (c) the secured party shall have no right to direct, interfere with, or take delivery under this Contract.
+
+  14.3 Effect of Assignment; No Release  
+  Unless the non-assigning Party expressly agrees in writing, no assignment, transfer or permitted encumbrance shall release or discharge the assigning Party from any duty, liability or responsibility under this Contract, and the assigning Party shall remain responsible for due performance through the Maturity Date (July 28, 2026). The non-assigning Party may require reasonable evidence of the assignee’s or transferee’s authority and capacity to perform before recognizing any assigned payment right.
+
+15. Amendment
+
+  15.1 Form; Mutual Consent. Any modification, amendment, supplement or waiver of this Agreement (including Contract OTC-US-700507B2) shall be effective only if made in a written instrument (including PDF or other electronically signed writing) executed by duly authorized representatives of both GoldenField Trading Partners LLC and Heartland Corn Growers Cooperative. No course of dealing, prior communications, purchase orders, invoices, delivery tickets or similar operational documents shall amend this Agreement unless expressly stated to be an amendment and signed by both Parties.
+
+  15.2 Material Terms; No Unilateral Optionality. For purposes of this Clause 15, “Material Terms” include, without limitation, the commodity description and quality specifications, the Contract Quantity (including any quantity tolerance stated with such quantity), the Price and payment mechanics, the delivery method and delivery window, the delivery/discharge locations, and the settlement type. No amendment shall introduce any unilateral option, election or discretion in favor of either Party (including any cash-settlement option, put/call-style feature, or other optionality) or convert the Parties’ obligations away from physical delivery and physical settlement as set out in Clause 4 (Delivery) and Clause 5 (Settlement).
+
+  15.3 Effective Time; No Retroactive Changes. Unless the amendment expressly states a later effective date, an amendment becomes effective on the date of the last signature. No amendment shall apply retroactively to alter rights or obligations that have already accrued or been performed prior to such effective time.
+
+  15.4 Regulatory and Classification Safeguard. The Parties intend that this Agreement remain a bona fide bilateral OTC forward contract providing for physical delivery in the United States. Accordingly, no amendment shall (a) provide for exchange trading, clearing or central counterparty involvement, or (b) introduce daily variation margining or mark-to-market settlement mechanics. If a proposed change would reasonably be expected to affect the regulatory characterization of this Agreement, the Parties shall first document, in the amendment itself, the basis on which the Agreement continues to provide for physical delivery and physical settlement consistent with Clause 4 (Delivery) and Clause 5 (Settlement).
+
+16. Risk
+
+  16.1 Physical Forward Character; No Optionality. The Parties acknowledge and agree that this Contract (OTC-US-700507B2) is a bilateral, non-cleared, OTC forward entered into for the purchase and sale of Wheat for physical delivery and acceptance, and not for cash settlement, netting as a substitute for delivery, or exchange-style trading. Except as expressly set out in the Delivery Clause (Clause 4) and Settlement Clause (Clause 5), neither Party has any unilateral right or option to (a) elect cash settlement in lieu of delivery, (b) unilaterally extend, accelerate, cancel, or defer delivery, or (c) convert this Contract into an option, swap, or futures-style instrument.
+
+  16.2 Delivery Risk. Delivery and title/possession transfer risks are allocated as provided in the Delivery Clause (Clause 4), including the identified discharge location and delivery window. Each Party bears the risk of its own logistics, permits, personnel, and operational readiness to perform its delivery or receipt obligations within the delivery window, and neither Party shall be relieved from performance due solely to adverse price movements, basis changes, freight cost movements, or market illiquidity.
+
+  16.3 Quantity and Quality Risk. The quantity and unit, including the agreed quantity tolerance (underfill/overfill), and the commodity quality specifications (including applicable Wheat quality parameters) are as set out in the Commodity Clause (Clause 2) and the Inspection Clause (Clause 7). The Seller bears the risk that the delivered Wheat conforms to the agreed grade/quality parameters at the contractual inspection point; the Buyer bears the risk that its receiving facilities and handling do not contaminate, commingle, or otherwise degrade the Wheat after risk transfers in accordance with Clause 4. Any dispute as to conformity, sampling, or test results shall be handled exclusively under Clause 7 and the remedies in the Default and Remedies Clause (Clause 9), without implying any right of either Party to elect cash settlement.
+
+  16.4 Price and Payment Risk. Price exposure, currency exposure, and timing of payment are allocated as set out in the Pricing and Payment Clause (Clause 3). The Parties accept that the Contract price is not subject to mark-to-market true-ups, daily settlement, or other exchange-style variation mechanisms, and neither Party may demand daily margining or daily collateral calls. Any agreed credit support (if any) shall be bilateral and applied only as provided in the Margin Clause (Clause 6).
+
+  16.5 Counterparty Credit Risk. Each Party assumes the risk of the other Party’s non-performance and insolvency, subject to the Events of Default, cure periods (if any), and remedies (including cover and damages) set out in Clause 9 and any early termination mechanics in the Termination Clause (Clause 10). No set-off, netting, or close-out shall be applied in a manner that replaces the primary obligation of physical delivery except to the extent expressly permitted under Clauses 9 and 10 following an Event of Default or termination event.
+
+  16.6 Regulatory and Reclassification Risk. Each Party represents that it is entering into this Contract for commercial purposes associated with the production, merchandising, processing, or consumption of Wheat, and not for speculative trading on an organized market. The Parties shall administer and, if necessary, amend non-economic operational terms (without introducing unilateral optionality, exchange clearing, or daily margining) to preserve the intended characterization of this Contract as an OTC physically-deliverable forward under applicable U.S. law, consistent with the Regulatory Compliance Clause (Clause 11).
+
+  16.7 Force Majeure Interface. The allocation of agricultural production, transportation, and other supervening-event risks, and the consequences for delayed or prevented performance, are governed solely by the Force Majeure Clause (Clause 8). For the avoidance of doubt, any relief granted under Clause 8 shall be limited to the relief expressly stated therein and shall not create a right for either Party to elect cash settlement or otherwise avoid physical delivery absent termination under Clause 10.

@@ -1,0 +1,248 @@
+
+AGRICULTURAL OTC COMMODITY SWAP AGREEMENT
+Contract ID: SWP-US-1C59CE3F
+Jurisdiction: USA
+Execution Venue: OTC
+Commodity: Soybean
+Notional Quantity: 44698
+Fixed Price: USD 5.6
+Floating Reference: CME Soybean Settlement Price
+Payment Frequency: quarterly
+Effective Date: 2026-03-04
+Termination Date: 2027-10-06
+
+1. **ISDA Incorporation; Transaction Terms; Cash Settlement; Netting; Collateral Support.** This Confirmation (Contract ID: **SWP-US-1C59CE3F**) evidences an **OTC commodity swap transaction** (the “Transaction”) between the parties and is entered into pursuant to, and incorporates by reference, the **ISDA Master Agreement** between the parties (the “Agreement”), as supplemented by any Schedule thereto, each as in effect as of the Trade Date. This Confirmation constitutes a “Confirmation” and the Transaction constitutes a “Transaction” for purposes of the Agreement. In the event of any inconsistency between this Confirmation and the Agreement, this Confirmation will prevail for purposes of the Transaction. The parties acknowledge and agree that the Transaction is a **swap** and **not** a forward contract, and is **not** an exchange-traded futures contract.
+
+   (a) **Commodity Reference; No Physical Delivery.** The Commodity Reference is **Soybean** and the notional quantity is **44,698** (the “Notional Quantity”). The Transaction is **cash-settled only**; **no physical delivery** of any commodity shall occur and no term of this Confirmation shall be construed to require, permit or effect physical delivery or transfer of title to any commodity.
+
+   (b) **Fixed and Floating Legs.** The Transaction consists of (i) a fixed price payment stream (the “Fixed Leg”) and (ii) a floating price payment stream (the “Floating Leg”), each calculated by the Calculation Agent in accordance with the Agreement and this Confirmation. The **Fixed Price** is **USD 5.60**. The **Floating Price Reference** is the **CME Soybean Settlement Price** (as published for the relevant pricing dates). Payments shall be made in cash and in accordance with the **quarterly** payment frequency specified herein, with calculations performed by the **Calculation Agent: Party A**.
+
+   (c) **Cash Settlement Mechanics.** For each quarterly calculation period, the Calculation Agent shall determine the Floating Leg amount by reference to the Floating Price Reference for the applicable pricing dates and shall determine the Fixed Leg amount by reference to the Fixed Price. The net cash settlement amount for such period shall be the difference between the amounts payable under the Fixed Leg and the Floating Leg for such period, multiplied by the Notional Quantity (and subject to any applicable unit conventions under the relevant ISDA commodity definitions incorporated under the Agreement). All amounts due under the Transaction shall be payable in cash and no set of terms shall be interpreted as providing for any delivery, shipping, storage, inspection, quality, grade, origin or similar physical commodity provisions.
+
+   (d) **Payment Dates; Term.** The Transaction is effective from **4 March 2026** (the “Effective Date”) and terminates on **6 October 2027** (the “Termination Date”), subject to early termination and close-out provisions of the Agreement. Quarterly payment dates shall be as determined under the Agreement for the Transaction consistent with the quarterly payment frequency.
+
+   (e) **Netting.** **Close-out netting is enabled.** Without limiting Section 2(c) (Netting) and Section 6(e) (Payments on Early Termination) of the Agreement, the parties agree that amounts payable on the same date in the same currency in respect of the Fixed Leg and the Floating Leg (and, upon an Early Termination Date, all amounts payable in respect of the Transaction) shall be **netted** so that only a single net amount is payable by one party to the other in accordance with the Agreement.
+
+   (f) **Collateral Support Annex; Margin Mechanics.** A **Credit Support Annex** (the “CSA”) is **applicable** and is incorporated by reference as part of the Agreement for purposes of the Transaction. The parties agree that the Transaction constitutes a “Covered Transaction” (or equivalent term) under the CSA and is subject to the CSA’s **margin and collateral mechanics**, including (as applicable) the calculation and exchange of **Variation Margin**, the timing and frequency of margin calls, eligible collateral, haircuts/valuations, interest (if any), dispute resolution, and rights of reuse/segregation (if any), in each case as set forth in the CSA. The obligations to post and return collateral under the CSA are independent of, and in addition to, the payment and netting obligations under the Agreement and this Confirmation, and shall apply during the term of the Transaction and, to the extent provided in the CSA, following an Early Termination Date.
+
+   (g) **Regulatory Character; Reporting.** The parties acknowledge that the Transaction is an OTC swap subject to applicable U.S. commodities and swaps regulation. The parties shall comply with the reporting and recordkeeping requirements applicable to the Transaction under the Agreement and applicable law, and each party shall provide to the other such information and cooperation as is reasonably necessary to facilitate required regulatory reporting in respect of the Transaction.
+
+**2. Definitions**
+
+For purposes of this Confirmation (Contract ID: **SWP-US-1C59CE3F**) and the Transaction evidenced hereby (this “**Transaction**”), the following terms shall have the meanings set forth below. This Confirmation supplements, forms part of, and is subject to the **ISDA Master Agreement** (including the Schedule thereto) entered into between the parties (the “**Agreement**”). In the event of any inconsistency between this Confirmation and the Agreement, this Confirmation shall prevail for purposes of the Transaction. Capitalized terms used but not defined herein have the meanings given to them in the Agreement.
+
+**“Agreement”** has the meaning given in the immediately preceding paragraph.
+
+**“Business Day”** and **“Business Day Convention”** have the meanings specified in the Agreement; if not specified in the Agreement, “Business Day” means a day on which commercial banks are open for general business in New York, New York, and the Business Day Convention shall be **Modified Following**.
+
+**“Calculation Agent”** means **Party A**.
+
+**“Calculation Period”** means, in respect of a Payment Date, each period commencing on (and including) the Effective Date or a Payment Date and ending on (but excluding) the next succeeding Payment Date; provided that the final Calculation Period shall end on (but exclude) the Termination Date.
+
+**“Cash Settlement”** means settlement solely by payment of a net cash amount in accordance with this Confirmation and the Agreement. For the avoidance of doubt, the Transaction provides for **no physical delivery** of any Commodity and does not constitute, and shall not be construed as, a forward contract or an exchange-traded futures contract.
+
+**“Close-out Netting”** means the netting and set-off mechanics applicable under Section 6(e) (Payments on Early Termination) of the Agreement and any other applicable netting provisions of the Agreement, as supplemented by “Net Settlement” and “Payment Netting” as defined below.
+
+**“Commodity”** means **Soybean**.
+
+**“Contract Notional Quantity”** means **44,698** (units of Soybean as referenced by the Price Source), used solely for calculation of amounts payable and not for delivery.
+
+**“Effective Date”** means **4 March 2026**.
+
+**“Exchange”** means the exchange on which the Price Source is published, being **CME** (or any successor thereto).
+
+**“Fixed Leg”** means the payment stream under which the Fixed Price is applied to the Contract Notional Quantity for each Calculation Period to determine the Fixed Amount.
+
+**“Fixed Amount”** means, in respect of a Calculation Period, an amount in **USD** equal to:  
+**Fixed Price × Contract Notional Quantity**.  
+If the Agreement specifies a multiplier, rounding convention or unit conversion for commodity transactions, such terms shall apply; otherwise, standard market conventions for the Price Source shall apply as determined by the Calculation Agent acting in good faith and in a commercially reasonable manner.
+
+**“Fixed Price”** means **USD 5.60** per unit of the Commodity (as referenced by the Price Source).
+
+**“Floating Leg”** means the payment stream under which the Floating Price is applied to the Contract Notional Quantity for each Calculation Period to determine the Floating Amount.
+
+**“Floating Amount”** means, in respect of a Calculation Period, an amount in **USD** equal to:  
+**Floating Price × Contract Notional Quantity**.
+
+**“Floating Price”** means, in respect of a Calculation Period, the arithmetic average of the **CME Soybean Settlement Price** for each Scheduled Trading Day falling within such Calculation Period (or, if market practice for the Price Source is to use a different averaging convention for the relevant tenor, such convention as determined by the Calculation Agent acting in good faith and in a commercially reasonable manner).
+
+**“Market Disruption Event”** means, with respect to the Price Source on any day, the occurrence of any event or circumstance (including, without limitation, the failure of the Exchange or any relevant price reporting service to publish the Price Source) that, in the determination of the Calculation Agent acting in good faith and in a commercially reasonable manner, materially affects the determination of the Floating Price for such day.
+
+**“Net Settlement”** means that, for each Payment Date, the amounts otherwise payable by each party in respect of the Fixed Leg and the Floating Leg for the relevant Calculation Period shall be netted, and only the net amount (if any) shall be payable by the party owing the greater amount to the other party on such Payment Date.
+
+**“Payment Date”** means each date falling on a **quarterly** basis, commencing on the first date that is three months after the Effective Date and ending on the Termination Date (subject, in each case, to adjustment in accordance with the Business Day Convention). If a schedule of Payment Dates is maintained by the Calculation Agent, such schedule shall be conclusive absent manifest error.
+
+**“Payment Frequency”** means **quarterly**.
+
+**“Payment Netting”** means the payment netting provisions of Section 2(c) (Netting) of the Agreement apply to all payments under the Transaction.
+
+**“Price Source”** means the **CME Soybean Settlement Price** (or any successor index or successor publication thereto).
+
+**“Scheduled Trading Day”** means any day on which the Exchange is scheduled to be open for trading for the relevant contract month used in connection with the Price Source.
+
+**“Settlement Amount”** means, in respect of each Payment Date, an amount in **USD** equal to:  
+**(Floating Amount − Fixed Amount)**, as determined by the Calculation Agent; provided that if the result is positive, **Party A** shall pay such amount to **Party B**, and if negative, **Party B** shall pay the absolute value of such amount to **Party A**, unless the parties have specified the opposite payment direction in the Agreement or this Confirmation.
+
+**“Settlement Type”** means **Cash Settlement**.
+
+**“Termination Date”** means **6 October 2027**.
+
+**“Transaction”** has the meaning given in the opening paragraph of this Clause 2.
+
+**“USD”** means lawful currency of the United States of America.
+
+**“Variation Margin”** means, if and to the extent applicable, the collateral (including cash and/or eligible credit support) required to be delivered under the **Credit Support Annex** (the “**CSA**”) to the Agreement to reflect changes in the mark-to-market value of the Transaction.
+
+**“CSA Margin Mechanics”** means the following: (i) the CSA is **applicable** to the Transaction; (ii) collateral calls, deliveries, returns, valuation, dispute resolution, interest, eligibility and haircuts (if any), thresholds, minimum transfer amounts, and timing shall be as set forth in the CSA; and (iii) for purposes of the CSA, the exposure attributable to the Transaction shall be determined by the Calculation Agent (or such other party as the CSA specifies) using commercially reasonable valuation methods consistent with the Agreement and the CSA.
+
+**3. Fixed Leg.**  
+(a) **Incorporation; Transaction.** This Transaction (Contract ID: **SWP-US-1C59CE3F**) constitutes a “Transaction” and a “Swap Transaction” under, and is governed by and subject to, the **ISDA Master Agreement** between the parties (including the Schedule thereto) (the “Agreement”), as supplemented by this Confirmation. In the event of any inconsistency between this Confirmation and the Agreement, this Confirmation shall prevail for purposes of this Transaction only. This Transaction is an **over-the-counter commodity swap** and **not** a forward contract or an exchange-traded futures contract.  
+
+(b) **Fixed Rate Payer / Fixed Amount.** For each Calculation Period, the Fixed Amount shall be calculated by the Calculation Agent as:  
+**Fixed Amount = Fixed Price × Notional Quantity**  
+where:  
+(i) **Fixed Price:** **USD 5.60** per unit of Soybean;  
+(ii) **Notional Quantity:** **44,698** (Soybean units); and  
+(iii) **Commodity Reference:** **Soybean**.  
+
+(c) **Fixed Leg Payment Dates; Frequency.** Fixed Leg payments shall be due **quarterly** in arrears on each Payment Date during the period from and including the **Effective Date (2026-03-04)** to and including the **Termination Date (2027-10-06)**, or, if earlier, the Early Termination Date (if any) determined under the Agreement. Payment Dates shall be as specified or, if not specified, as determined by the Calculation Agent consistent with quarterly payment frequency and the Agreement.  
+
+(d) **Payment Obligation.** On each Payment Date, the party designated in this Confirmation as the **Fixed Price Payer** shall pay the Fixed Amount to the other party, subject to netting under paragraph (g) below and subject to Section 2(a)(iii) of the Agreement (as applicable).  
+
+(e) **Cash Settlement; No Physical Delivery.** All payments under the Fixed Leg are **cash-settled** in U.S. dollars. No physical delivery of Soybeans shall occur under this Transaction, and no term of this Confirmation shall be construed to require, permit, or evidence any sale, purchase, shipment, delivery, storage, inspection, or acceptance of any commodity.  
+
+(f) **Calculation Agent.** **Party A** shall be the Calculation Agent for purposes of the Fixed Leg and shall determine the Fixed Amounts and any related calculations in a commercially reasonable manner and in accordance with the Agreement.  
+
+(g) **Netting of Fixed and Floating Legs.** For each Payment Date, the Fixed Amount payable under this Clause 3 shall be **netted** against the corresponding Floating Amount payable under the floating leg of this Transaction, and only the net amount (if any) shall be payable by the party owing the greater amount, in accordance with Section 2(c) (Netting) of the Agreement and the close-out netting provisions applicable under the Agreement.  
+
+(h) **Collateral Support Annex; Margin Mechanics.** The parties acknowledge that a **Credit Support Annex/Deed** (the “CSA”) applies to the Agreement and is applicable to this Transaction. All obligations to deliver, return, hold, value and/or substitute collateral (including **variation margin**, and any initial margin if specified in the CSA) in respect of exposures arising from the Fixed Leg (together with the Floating Leg) shall be governed exclusively by the CSA, including (without limitation) the CSA provisions regarding Valuation Dates, Valuation Time, the calculation of Exposure and Credit Support Amount (or equivalent), Eligible Collateral, haircuts/valuation percentages, Minimum Transfer Amount, Threshold, Independent Amount (if any), delivery timing and dispute resolution. The parties agree that collateral posted under the CSA secures the net obligations of the parties under the Agreement, including this Transaction, and operates in conjunction with the netting provisions referenced in paragraph (g) above.
+
+**4. Floating Leg (Soybean) — Price, Calculation and Cash Settlement; Netting; CSA Margin Mechanics.**
+
+(a) **Incorporation; Transaction Status.** This Transaction (Contract ID: **SWP-US-1C59CE3F**) is entered into as an **OTC commodity swap** and shall be governed by, and constitutes a “Transaction” under, the **ISDA Master Agreement** between the parties (as supplemented by the Schedule and this Confirmation). For the avoidance of doubt, this Transaction is **not** a forward contract and is **not** an exchange-traded futures contract.
+
+(b) **Floating Leg Definitions.** For purposes of this Transaction:
+
+(i) **Commodity Reference:** Soybean.
+
+(ii) **Notional Quantity:** **44,698** (the “Notional Quantity”) (for pricing and cash settlement only; no physical delivery).
+
+(iii) **Floating Price Reference:** **CME Soybean Settlement Price** (the “Floating Price”).
+
+(iv) **Pricing Source / Determination:** The Floating Price for each Pricing Date shall be the official settlement price for the relevant CME soybean contract as published by CME (or its successor) for such Pricing Date.
+
+(v) **Pricing Dates; Pricing Period:** For each quarterly Calculation Period, the “Pricing Dates” shall be each day on which the relevant CME settlement price is published during such Calculation Period (or such other set of dates as the parties may specify in the applicable Confirmation economics), and the “Floating Price” for such Calculation Period shall be the arithmetic average of the Floating Prices for all Pricing Dates in such Calculation Period (the “Average Floating Price”).
+
+(vi) **Calculation Agent:** **Party A**.
+
+(vii) **Disruption / Fallback:** If the Floating Price is not published for any Pricing Date, the Calculation Agent shall determine the Floating Price for such Pricing Date in good faith and in a commercially reasonable manner, having regard to (A) the most recently published settlement price, (B) any replacement price source or successor publication, and (C) prevailing market practice for comparable OTC commodity swaps, and shall notify the other party of the determination and the basis therefor.
+
+(c) **Floating Amount.** For each Calculation Period, the “Floating Amount” shall be an amount in **USD** equal to:
+
+**Floating Amount = Notional Quantity × Average Floating Price.**
+
+(d) **Fixed Leg Cross-Reference (for Difference Payment).** The parties acknowledge that this Transaction also includes a fixed leg at a fixed price of **USD 5.60** per unit (the “Fixed Price”), and the fixed amount for each Calculation Period shall be:
+
+**Fixed Amount = Notional Quantity × Fixed Price.**
+
+(e) **Cash Settlement; No Physical Delivery.** All payments under this Transaction shall be **cash-settled** only. No physical delivery of any commodity shall occur, no party shall have any obligation to deliver or receive soybeans, and no term of this Transaction shall be construed to create any right or obligation of physical delivery.
+
+(f) **Quarterly Difference Payment; Netting of Legs.** On each quarterly payment date (each, a “Payment Date”), the parties shall determine a single net cash amount for the relevant Calculation Period (the “Difference Amount”) equal to:
+
+**Difference Amount = Floating Amount − Fixed Amount.**
+
+If the Difference Amount is positive, Party B shall pay the Difference Amount to Party A; if the Difference Amount is negative, Party A shall pay the absolute value of the Difference Amount to Party B. The parties intend that the Fixed Amount and Floating Amount for the same Calculation Period shall be **netted** and only the resulting Difference Amount shall be payable on the applicable Payment Date, subject to Section 2(c) (Netting) of the ISDA Master Agreement and the close-out netting provisions thereof.
+
+(g) **Payment Frequency; Dates.** Payment Frequency is **quarterly**. Payment Dates shall be the dates specified for quarterly payments under this Transaction, commencing on the first quarterly date following the Effective Date (**2026-03-04**) and ending on (or the first quarterly date on or following) the Termination Date (**2027-10-06**), in each case as adjusted in accordance with the Business Day Convention specified in the ISDA Master Agreement/Schedule (or, if none is specified, as determined by the Calculation Agent acting in good faith and in a commercially reasonable manner).
+
+(h) **Close-Out Netting.** The parties confirm that **close-out netting is enabled** and that all payment obligations arising under this Floating Leg (and the related fixed leg) constitute obligations under a single agreement for purposes of the ISDA Master Agreement, including Section 6 (Early Termination) and Section 2(a)(iii), and shall be subject to close-out netting upon an Event of Default or Termination Event.
+
+(i) **CSA Margin Mechanics (Applicable).** The parties agree that a **Credit Support Annex is applicable** to this Transaction. Accordingly:
+
+(i) **Covered Transaction / Exposure:** This Transaction constitutes a “Covered Transaction” (or equivalent term) under the CSA, and the mark-to-market value of this Transaction (including the Floating Amount, Fixed Amount and any unpaid Difference Amounts) shall be included in the calculation of “Exposure” (or equivalent term) for purposes of determining collateral requirements.
+
+(ii) **Variation Margin:** Variation margin shall be called, delivered, held, valued and returned in accordance with the CSA, including applicable thresholds, minimum transfer amounts, eligible collateral, haircuts, valuation time, dispute procedures and interest (if any), and any such collateral obligations shall be independent of, and in addition to, payment of the Difference Amounts under this Transaction.
+
+(iii) **No Set-Off Against Posted Collateral Except as Permitted:** No party may set off any payment due under this Transaction against collateral held under the CSA except to the extent expressly permitted under the CSA and the ISDA Master Agreement (including upon close-out and application of collateral in accordance with the CSA).
+
+**5. Payment Netting; Cash Settlement; Margin (CSA).**  
+
+(a) **Incorporation of ISDA; Single Agreement; Cash Settlement Only.** This Transaction (Contract ID: **SWP-US-1C59CE3F**) is entered into under, and forms part of, the **ISDA Master Agreement** between the parties (together with the Schedule, each Confirmation and any **Credit Support Annex (CSA)**, the “Agreement”). The parties agree that the Agreement constitutes a “single agreement” between them. All obligations under this Transaction are **cash-settled only**; **no physical delivery** of Soybeans (or any other commodity) shall be required or permitted under this Transaction.
+
+(b) **Payment Obligations; Fixed and Floating Legs.** For each quarterly Calculation Period during the period from the **Effective Date (2026-03-04)** to the **Termination Date (2027-10-06)** (each, a “Payment Period”), the parties shall determine:  
+(i) the **Fixed Amount**, calculated by the Calculation Agent as: **Notional Quantity (44,698)** × **Fixed Price (USD 5.60)** (subject to any applicable day count/period proration as specified in the Confirmation); and  
+(ii) the **Floating Amount**, calculated by the Calculation Agent as: **Notional Quantity (44,698)** × the **CME Soybean Settlement Price** (or such price as determined in accordance with the price source and disruption provisions, if any, specified in the Confirmation) (subject to any applicable day count/period proration as specified in the Confirmation).  
+The Calculation Agent for this Transaction is **Party A**.
+
+(c) **Netting of Fixed and Floating Amounts; Single Net Payment.** On each Payment Date (as determined in accordance with the Agreement for quarterly payments), the Fixed Amount and the Floating Amount for the relevant Payment Period shall be **netted**, and only the **net** amount (if any) shall be payable:  
+(i) if the Floating Amount exceeds the Fixed Amount, **Party A shall pay Party B** the difference; and  
+(ii) if the Fixed Amount exceeds the Floating Amount, **Party B shall pay Party A** the difference.  
+If the Fixed Amount equals the Floating Amount, no payment shall be due for that Payment Period. The parties intend that this clause constitutes “netting” for purposes of Section 2(c) (Netting) of the ISDA Master Agreement (or equivalent provision, as applicable).
+
+(d) **Payment Netting Across Transactions.** Without limiting Section 2(c) of the ISDA Master Agreement, and to the extent permitted under applicable law, the parties agree that all amounts payable on the same date in the same currency under this Transaction and any other Transactions under the Agreement may be **netted** to produce a single net amount payable by one party to the other on such date, as determined by the Calculation Agent in accordance with the Agreement.
+
+(e) **Close-out Netting.** Upon the occurrence and continuation of an Event of Default or Termination Event and the designation or occurrence of an Early Termination Date, the parties’ payment obligations in respect of this Transaction shall be subject to **close-out netting** and calculation of a single net payable amount in accordance with Section 6(e) of the ISDA Master Agreement (or equivalent provision, as applicable), and such net amount shall be payable in cash in the Settlement Currency.
+
+(f) **CSA Margin Mechanics; Interaction with Payment Netting.** The parties confirm that a **CSA is applicable** to the Agreement and that collateral/margin obligations (including, as applicable, **Variation Margin**) will be calculated, called, transferred, held and returned strictly in accordance with the CSA. Any Exposure, Independent Amounts (if any), Credit Support Amount and Delivery/Return Amounts under the CSA shall be determined by reference to the mark-to-market value of this Transaction (and any other covered Transactions) and shall be subject to the CSA’s valuation time, notification time, dispute resolution and eligible collateral provisions. Amounts due under this clause and collateral/margin transfers under the CSA are separate obligations; however, to the extent the CSA and applicable law permit, the parties agree that cash collateral and cash payment obligations in the same currency and due on the same date may be **set off and/or netted** to the extent provided in the CSA and the Agreement.
+
+(g) **No Physical Delivery; No Other Settlement Method.** Notwithstanding any reference to a commodity, index, exchange or settlement price, the parties agree that this Transaction is a **swap** and **not** a forward contract or an exchange-traded futures contract, and settlement shall occur solely by the payment of cash amounts determined pursuant to this clause and the Agreement.
+
+**6. Margin and Collateral.**
+
+6.1 **Incorporation; Relationship to ISDA Master Agreement and CSA.** This Transaction (Contract ID: **SWP-US-1C59CE3F**) is entered into pursuant to, and is a “Transaction” under, the ISDA Master Agreement between the parties (the **“Master Agreement”**), which is incorporated herein by reference. Collateral support for this Transaction shall be provided in accordance with the Credit Support Annex (the **“CSA”**) specified by the parties as applicable, which is incorporated herein by reference. In the event of any inconsistency between this Confirmation and the CSA solely with respect to collateral mechanics, the CSA shall prevail; in the event of any inconsistency between this Confirmation and the Master Agreement, the Master Agreement shall prevail.
+
+6.2 **Cash-Settled Swap; No Physical Delivery.** The parties acknowledge and agree that this Transaction is an over-the-counter commodity swap (and not a forward contract and not an exchange-traded futures contract) and is **cash-settled only**. No physical delivery of Soybeans shall occur and no obligation to deliver, receive, tender, transport, store or take delivery of any commodity is created by this Transaction.
+
+6.3 **Fixed and Floating Payment Obligations; Exposure for Margin Purposes.** For each quarterly Calculation Period from the Effective Date (**4 March 2026**) to the Termination Date (**6 October 2027**), the parties’ payment obligations shall be determined by reference to: (a) a fixed price leg at **USD 5.60** applied to the Notional Quantity (**44,698**) (the **“Fixed Amount”**), and (b) a floating price leg based on the **CME Soybean Settlement Price** (the **“Floating Amount”**), each as further specified in the relevant Confirmation economics. The parties agree that, for purposes of determining “Exposure”, “Credit Support Amount”, “Delivery Amount”, “Return Amount”, “Independent Amount” (if any) and any analogous concepts under the CSA, the mark-to-market of this Transaction shall reflect the net present value (or other valuation measure specified in the CSA) of the difference between the Fixed Amount and the Floating Amount for remaining payment dates, as determined by the Calculation Agent (Party A) acting in good faith and in a commercially reasonable manner and consistent with the Master Agreement and CSA.
+
+6.4 **Variation Margin; Calls and Transfers.** Variation margin is **applicable** to this Transaction and shall be exchanged in accordance with the CSA. Unless otherwise specified in the CSA, the Valuation Agent (if not specified, the Calculation Agent) shall calculate the applicable Exposure and issue margin calls (Delivery Amounts/Return Amounts) at the frequency and by the time specified in the CSA. All transfers of collateral shall be made in the manner, to the accounts, and subject to the Minimum Transfer Amount, Threshold, Eligible Credit Support, Valuation Percentages, haircuts and other terms set out in the CSA.
+
+6.5 **Initial Margin / Independent Amount.** Any initial margin and/or independent amount requirements (including whether any such amounts are applicable, the amount(s), and the party(ies) required to post) shall be as specified in the CSA (or, if applicable, any regulatory initial margin documentation referenced therein). If no initial margin/independent amount is specified as applicable in the CSA, none shall be required solely by virtue of this Confirmation.
+
+6.6 **Eligible Collateral; Substitution; Interest/Distributions.** Eligible collateral, concentration limits (if any), substitution rights, valuation methodology, dispute procedures, and the treatment of interest, price alignment interest, and distributions on posted collateral shall be as set forth in the CSA. Collateral posted in respect of this Transaction shall secure all “Obligations” (or equivalent term) covered by the CSA, including obligations arising under this Transaction and any other Transactions covered by the CSA.
+
+6.7 **Netting of Payment Amounts and Collateral Amounts.**  
+(a) **Payment Netting.** The parties agree that Section 2(c) (Netting) of the Master Agreement applies to this Transaction. Accordingly, on any date on which amounts are payable by each party in the same currency in respect of this Transaction (including any periodic cash settlement amounts determined by reference to the Fixed Amount and Floating Amount), such amounts shall be netted and only the net amount shall be payable by the party owing the larger amount.  
+(b) **Close-Out Netting.** Close-out netting is enabled and, upon the designation or occurrence of an Early Termination Date, the close-out amount (or equivalent) for this Transaction shall be determined and netted with other amounts under the Master Agreement in accordance with Section 6(e) of the Master Agreement.  
+(c) **Collateral Netting/Set-off.** To the extent permitted by the CSA and applicable law, the parties agree that collateral balances and any unpaid amounts (including any interest/distributions on collateral) may be taken into account and netted in the calculation of the net amount payable upon Early Termination pursuant to the CSA and the Master Agreement.
+
+6.8 **No Limitation on Rights.** Nothing in this Clause 6 limits any right of a party under the Master Agreement or CSA to demand, withhold, apply, realize, set off or otherwise enforce collateral in accordance with their terms, nor does it create any obligation inconsistent with the cash-settled nature of this Transaction.
+
+**7. Termination Events.**
+
+7.1 **Incorporation; Relationship to ISDA Master Agreement.** This Transaction (Contract ID: **SWP-US-1C59CE3F**) is entered into under, and is subject to, the ISDA Master Agreement between the parties (the “Agreement”), including the Schedule thereto and the Credit Support Annex (the “CSA”), each as in effect between the parties from time to time. Capitalized terms used but not defined herein have the meanings given in the Agreement and the CSA. The parties acknowledge that this Transaction is an **OTC commodity swap** and **not** a forward contract and **not** an exchange-traded futures contract.
+
+7.2 **No Physical Delivery; Cash Settlement Only.** Notwithstanding any other provision of the Agreement, this Transaction is **cash-settled only**. No delivery, receipt, tender, shipping, storage, warehousing, title transfer or other physical settlement obligation shall arise under or in connection with this Transaction. The parties’ obligations are limited to payment of amounts determined by reference to (i) the **Fixed Price** and (ii) the **Floating Price Reference**, in each case as specified in this Confirmation.
+
+7.3 **Transaction Economics (Fixed and Floating Legs) for Purposes of Close-out.** For purposes of determining amounts payable upon the occurrence of an Event of Default or Termination Event and the designation of an Early Termination Date, the parties agree that the Transaction comprises:
+  (a) a **Fixed Leg** based on a fixed price of **USD 5.60** applied to a notional quantity of **44,698** (Soybean) for the relevant Calculation Periods; and  
+  (b) a **Floating Leg** based on the **CME Soybean Settlement Price** for the relevant Calculation Periods,  
+with payments calculated and payable **quarterly**, and with **Party A as Calculation Agent**, all as further set out in the applicable Confirmation terms.
+
+7.4 **Additional Termination Events.** The following shall each constitute an “Additional Termination Event” in respect of this Transaction (each, an “ATE”):
+
+  (a) **Index Disruption / Price Source Unavailability.** The Floating Price Reference is not published, is permanently discontinued, or is not available for a period of **five (5) consecutive Scheduled Trading Days** (or such other relevant publication days as apply to the CME Soybean Settlement Price) and, in the reasonable determination of the Calculation Agent, no commercially reasonable substitute price source or successor index is available on terms that preserve the original economic intent of the Transaction.  
+
+  (b) **Illegality / Regulatory Change (Commodity Reference).** Due to any change in applicable law, regulation, rule, order, interpretation or guidance of any governmental, regulatory, self-regulatory or exchange authority in the **United States**, it becomes unlawful (or, in the reasonable opinion of counsel to the affected party, materially impracticable) for a party to perform its obligations under this Transaction, including (without limitation) maintaining, valuing, or settling the Floating Leg by reference to the CME Soybean Settlement Price, or to comply with applicable swap regulatory requirements in connection with this Transaction.
+
+  (c) **Tax Event Upon Merger / Tax Event (as applied to this Transaction).** Any event that constitutes a Tax Event or Tax Event Upon Merger under the Agreement in respect of payments under this Transaction.
+
+  (d) **CSA Failure / Credit Support Failure (Transaction-Specific).** The CSA is applicable to this Transaction. The failure by a party to comply with any material obligation under the CSA relating to this Transaction (including any failure to deliver Eligible Credit Support, any failure to transfer Variation Margin when due, or any failure to return credit support when required) that is not cured within any applicable grace period specified in the CSA shall constitute an ATE with respect to this Transaction (in addition to any Event of Default that may arise under Section 5(a)(iii) of the Agreement).
+
+7.5 **Affected Party; Affected Transactions.** For each ATE in Section 7.4:
+  (a) the **Affected Party** shall be the party whose performance is prevented, made unlawful, or materially impracticable (or, in the case of Section 7.4(d), the party failing to perform under the CSA); and  
+  (b) the **Affected Transaction** shall be this Transaction only (unless the relevant circumstance also affects other Transactions, in which case such other Transactions may be Affected Transactions to the extent so impacted).
+
+7.6 **Consequences of Termination; Cash Close-out; Netting.** Upon the occurrence of an Event of Default or Termination Event under the Agreement (including any ATE under this Clause 7) and the effective designation of an Early Termination Date:
+  (a) the Close-out Amount (or equivalent termination measure specified in the Agreement as applicable between the parties) shall be determined in respect of this Transaction by the Calculation Agent in accordance with the Agreement, taking into account the Fixed Leg and Floating Leg structure described in Section 7.3 and the fact that settlement is **cash only**;  
+  (b) all amounts payable in respect of this Transaction upon early termination shall be payable in cash in the Settlement Currency specified for this Transaction (or, if not specified, **U.S. dollars**); and  
+  (c) **netting** shall apply in accordance with Section 2(c) of the Agreement and the close-out netting provisions of Section 6(e) of the Agreement, so that a single net amount (if any) shall be payable by one party to the other in respect of this Transaction together with all other Transactions that are terminated and included in the netting set under the Agreement.
+
+7.7 **Interaction with CSA; Application of Credit Support to Termination Amounts.** Following the designation of an Early Termination Date:
+  (a) the parties agree that any Exposure, Independent Amount (if any), and Variation Margin (as applicable) in respect of this Transaction shall be determined and settled under the CSA;  
+  (b) any credit support held under the CSA may be applied, set off and/or realized and applied to satisfy the net termination amount determined under Section 6(e) of the Agreement, in each case in accordance with (and subject to) the terms of the CSA; and  
+  (c) the parties intend that the Agreement and the CSA operate as a single integrated arrangement providing for collateralization and close-out netting in respect of this Transaction.
+
+7.8 **Reporting (United States).** Each party shall, and shall cause its agents and service providers to, comply with applicable swap data recordkeeping and reporting requirements under the U.S. Commodity Exchange Act and CFTC regulations (including Parts 43, 45 and 46, as applicable) in connection with any termination (including early termination) of this Transaction, and each party shall provide such information and cooperation as is reasonably necessary to enable timely and accurate reporting.
+
+**8. Governing Law; ISDA Master Agreement; Cash Settlement; Netting; Collateral.** This Transaction (Contract ID: **SWP-US-1C59CE3F**) and any non-contractual obligations arising out of or in connection with it shall be governed by and construed in accordance with the laws of the **State of New York**, without giving effect to any choice of law or conflict of laws principles that would result in the application of the laws of any other jurisdiction. This Transaction constitutes a “Transaction” under, and is entered into pursuant to and subject to, the **ISDA Master Agreement** between the parties (as amended and supplemented from time to time, the “Master Agreement”), and this clause and the related Confirmation form part of the Master Agreement. The parties acknowledge and agree that this Transaction is an **OTC commodity swap** and **not** a forward contract and **not** an exchange-traded futures contract; it is **cash-settled only** and **no physical delivery** of Soybeans shall occur. The economic terms are structured as a **fixed price leg** (Fixed Price: **USD 5.60**) versus a **floating price leg** (Floating Price Reference: **CME Soybean Settlement Price**), with payments calculated and payable **quarterly**, as determined by the **Calculation Agent (Party A)** in accordance with the Master Agreement and the applicable definitions. All payment obligations in respect of the fixed and floating legs, and any other amounts payable in respect of this Transaction, shall be subject to **netting and set-off** as provided in the Master Agreement, including (without limitation) Section 2(c) (Netting) and the close-out and payment mechanics applicable upon an Event of Default or Termination Event, and the parties intend that a **single net amount** (if any) will be payable in respect of the amounts due on any payment date and upon early termination, to the fullest extent permitted by applicable law. This Transaction is subject to the parties’ **Credit Support Annex** (the “CSA”), which is applicable and incorporated by reference; the parties shall exchange **margin/collateral** (including **variation margin**, as applicable) and make calls, transfers, substitutions, interest/price alignment (if any), and returns of collateral strictly in accordance with the CSA, and any collateral posted thereunder shall secure all obligations of the parties under the Master Agreement, including obligations arising under this Transaction.
